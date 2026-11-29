@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "error": null,
+  "attempts": 2,
+  "correction": "removed a trailing comma from CREATE TABLE",
+  "checks": [
+    "Created 1 expected tables",
+    "Loaded 1 rows with expected per-table counts",
+    "PostgreSQL accepted constraints during all schema/seed operations",
+    "All changes rolled back (ephemeral schema)"
+  ],
+  "database": "dba_agent_sandbox",
+  "original_error": "schema.sql, statement 1: syntax error at or near \")\"\nLINE 1: ...onus_demo\" (\"id\" INTEGER PRIMARY KEY, \"name\" TEXT NOT NULL,)\n                                                                      ^",
+  "note": "This tests one known repair type; it is not proof all SQL defects can be repaired."
+}
