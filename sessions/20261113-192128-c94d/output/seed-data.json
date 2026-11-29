@@ -1,0 +1,762 @@
+{
+  "design_fingerprint": "6497f365a08d69553325cf56196275ebb4f04ca42e8044ed2079b9b9f36a7494",
+  "schema_sha256": "b8d0fc04eade8b2fca9f5c1a893e781884fc8fe8a8503b5c01ad3365198190a1",
+  "dbms_id": "sqlite",
+  "generated_at": "2026-11-14T06:05:54+00:00",
+  "records": {
+    "books": [
+      {
+        "isbn": "978-0131103627",
+        "title": "The C Programming Language",
+        "publisher": "Prentice Hall",
+        "publication_year": 1988,
+        "edition": "2nd Edition",
+        "language": "English",
+        "description": "Classic programming guide by Kernighan and Ritchie."
+      },
+      {
+        "isbn": "978-0201633610",
+        "title": "Design Patterns",
+        "publisher": "Addison-Wesley",
+        "publication_year": 1994,
+        "edition": "1st Edition",
+        "language": "English",
+        "description": null
+      },
+      {
+        "isbn": "978-0132350884",
+        "title": "Clean Code",
+        "publisher": "Prentice Hall",
+        "publication_year": 2008,
+        "edition": "1st Edition",
+        "language": null,
+        "description": "A Handbook of Agile Software Craftsmanship."
+      },
+      {
+        "isbn": "978-0262033848",
+        "title": "Introduction to Algorithms",
+        "publisher": "MIT Press",
+        "publication_year": null,
+        "edition": "3rd Edition",
+        "language": "English",
+        "description": "Comprehensive textbook on algorithm design."
+      },
+      {
+        "isbn": "978-0596007126",
+        "title": "Head First Design Patterns",
+        "publisher": null,
+        "publication_year": 2004,
+        "edition": "1st Edition",
+        "language": "English",
+        "description": "Brain-friendly guide to design patterns."
+      },
+      {
+        "isbn": "978-0321573513",
+        "title": "Algorithms",
+        "publisher": "Addison-Wesley",
+        "publication_year": 2011,
+        "edition": "4th Edition",
+        "language": null,
+        "description": null
+      },
+      {
+        "isbn": "978-1449331818",
+        "title": "Learning Python",
+        "publisher": null,
+        "publication_year": null,
+        "edition": "5th Edition",
+        "language": "English",
+        "description": "Comprehensive introduction to Python."
+      },
+      {
+        "isbn": "978-0134494166",
+        "title": "Clean Architecture",
+        "publisher": "Prentice Hall",
+        "publication_year": 2017,
+        "edition": "1st Edition",
+        "language": null,
+        "description": null
+      }
+    ],
+    "authors": [
+      {
+        "author_id": "AUTH-001",
+        "author_name": "Brian W. Kernighan"
+      },
+      {
+        "author_id": "AUTH-002",
+        "author_name": "Dennis M. Ritchie"
+      },
+      {
+        "author_id": "AUTH-003",
+        "author_name": "Erich Gamma"
+      },
+      {
+        "author_id": "AUTH-004",
+        "author_name": "Richard Helm"
+      },
+      {
+        "author_id": "AUTH-005",
+        "author_name": "Robert C. Martin"
+      },
+      {
+        "author_id": "AUTH-006",
+        "author_name": "Thomas H. Cormen"
+      },
+      {
+        "author_id": "AUTH-007",
+        "author_name": "Robert Sedgewick"
+      },
+      {
+        "author_id": "AUTH-008",
+        "author_name": "Eric Freeman"
+      }
+    ],
+    "categories": [
+      {
+        "category_id": "CAT-001",
+        "category_name": "Computer Science"
+      },
+      {
+        "category_id": "CAT-002",
+        "category_name": "Software Engineering"
+      },
+      {
+        "category_id": "CAT-003",
+        "category_name": "Programming Languages"
+      },
+      {
+        "category_id": "CAT-004",
+        "category_name": "Algorithms & Data Structures"
+      },
+      {
+        "category_id": "CAT-005",
+        "category_name": "Software Architecture"
+      },
+      {
+        "category_id": "CAT-006",
+        "category_name": "Object-Oriented Design"
+      },
+      {
+        "category_id": "CAT-007",
+        "category_name": "Web Development"
+      },
+      {
+        "category_id": "CAT-008",
+        "category_name": "Database Systems"
+      }
+    ],
+    "physical_copies": [
+      {
+        "copy_id": "COPY-001",
+        "condition": "good",
+        "shelf_location": "A1-01",
+        "book_isbn": "978-0131103627"
+      },
+      {
+        "copy_id": "COPY-002",
+        "condition": "good",
+        "shelf_location": "A1-02",
+        "book_isbn": "978-0131103627"
+      },
+      {
+        "copy_id": "COPY-003",
+        "condition": "damaged",
+        "shelf_location": "B2-05",
+        "book_isbn": "978-0201633610"
+      },
+      {
+        "copy_id": "COPY-004",
+        "condition": "under_repair",
+        "shelf_location": "REPAIR-01",
+        "book_isbn": "978-0132350884"
+      },
+      {
+        "copy_id": "COPY-005",
+        "condition": "lost",
+        "shelf_location": "C1-12",
+        "book_isbn": "978-0262033848"
+      },
+      {
+        "copy_id": "COPY-006",
+        "condition": "withdrawn",
+        "shelf_location": "ARCHIVE-01",
+        "book_isbn": "978-0596007126"
+      },
+      {
+        "copy_id": "COPY-007",
+        "condition": "good",
+        "shelf_location": "A2-03",
+        "book_isbn": "978-0321573513"
+      },
+      {
+        "copy_id": "COPY-008",
+        "condition": "good",
+        "shelf_location": "D3-08",
+        "book_isbn": "978-1449331818"
+      }
+    ],
+    "members": [
+      {
+        "member_id": "MEM-001",
+        "member_name": "Alice Smith",
+        "email": "alice.smith@example.com",
+        "phone_number": "555-0101",
+        "account_status": "active",
+        "account_closed_date": null,
+        "anonymized_at": null
+      },
+      {
+        "member_id": "MEM-002",
+        "member_name": "Bob Jones",
+        "email": "bob.jones@example.com",
+        "phone_number": "555-0102",
+        "account_status": "active",
+        "account_closed_date": null,
+        "anonymized_at": null
+      },
+      {
+        "member_id": "MEM-003",
+        "member_name": "Charlie Brown",
+        "email": "charlie.b@example.com",
+        "phone_number": null,
+        "account_status": "active",
+        "account_closed_date": null,
+        "anonymized_at": null
+      },
+      {
+        "member_id": "MEM-004",
+        "member_name": "Diana Prince",
+        "email": null,
+        "phone_number": "555-0104",
+        "account_status": "active",
+        "account_closed_date": null,
+        "anonymized_at": null
+      },
+      {
+        "member_id": "MEM-005",
+        "member_name": "Edward Elric",
+        "email": "edward@example.com",
+        "phone_number": "555-0105",
+        "account_status": "inactive",
+        "account_closed_date": "2023-11-15",
+        "anonymized_at": null
+      },
+      {
+        "member_id": "MEM-006",
+        "member_name": null,
+        "email": null,
+        "phone_number": null,
+        "account_status": "inactive",
+        "account_closed_date": "2021-05-10",
+        "anonymized_at": "2023-05-11 10:00:00"
+      },
+      {
+        "member_id": "MEM-007",
+        "member_name": "Fiona Gallagher",
+        "email": "fiona@example.com",
+        "phone_number": "555-0107",
+        "account_status": "active",
+        "account_closed_date": null,
+        "anonymized_at": null
+      },
+      {
+        "member_id": "MEM-008",
+        "member_name": "George Clark",
+        "email": "george.c@example.com",
+        "phone_number": null,
+        "account_status": "inactive",
+        "account_closed_date": "2023-12-01",
+        "anonymized_at": null
+      }
+    ],
+    "borrowing_records": [
+      {
+        "borrowing_record_id": "BR-001",
+        "borrowing_date": "2024-01-10",
+        "due_date": "2024-01-24",
+        "return_date": null,
+        "status": "active",
+        "voided_at": null,
+        "voided_by_username": null,
+        "void_reason": null,
+        "member_id": "MEM-001",
+        "copy_id": "COPY-001"
+      },
+      {
+        "borrowing_record_id": "BR-002",
+        "borrowing_date": "2024-01-05",
+        "due_date": "2024-01-19",
+        "return_date": "2024-01-18",
+        "status": "returned",
+        "voided_at": null,
+        "voided_by_username": null,
+        "void_reason": null,
+        "member_id": "MEM-002",
+        "copy_id": "COPY-002"
+      },
+      {
+        "borrowing_record_id": "BR-003",
+        "borrowing_date": "2024-01-01",
+        "due_date": "2024-01-15",
+        "return_date": "2024-01-14",
+        "status": "returned",
+        "voided_at": null,
+        "voided_by_username": null,
+        "void_reason": null,
+        "member_id": "MEM-003",
+        "copy_id": "COPY-003"
+      },
+      {
+        "borrowing_record_id": "BR-004",
+        "borrowing_date": "2023-12-20",
+        "due_date": "2024-01-03",
+        "return_date": "2024-01-04",
+        "status": "returned",
+        "voided_at": null,
+        "voided_by_username": null,
+        "void_reason": null,
+        "member_id": "MEM-004",
+        "copy_id": "COPY-004"
+      },
+      {
+        "borrowing_record_id": "BR-005",
+        "borrowing_date": "2023-11-01",
+        "due_date": "2023-11-15",
+        "return_date": null,
+        "status": "lost",
+        "voided_at": null,
+        "voided_by_username": null,
+        "void_reason": null,
+        "member_id": "MEM-005",
+        "copy_id": "COPY-005"
+      },
+      {
+        "borrowing_record_id": "BR-006",
+        "borrowing_date": "2024-01-12",
+        "due_date": "2024-01-26",
+        "return_date": null,
+        "status": "voided",
+        "voided_at": "2024-01-12 14:30:00",
+        "voided_by_username": "admin_lib",
+        "void_reason": "Issued to wrong member by mistake",
+        "member_id": "MEM-007",
+        "copy_id": "COPY-006"
+      },
+      {
+        "borrowing_record_id": "BR-007",
+        "borrowing_date": "2024-01-08",
+        "due_date": "2024-01-22",
+        "return_date": null,
+        "status": "active",
+        "voided_at": null,
+        "voided_by_username": null,
+        "void_reason": null,
+        "member_id": "MEM-001",
+        "copy_id": "COPY-007"
+      },
+      {
+        "borrowing_record_id": "BR-008",
+        "borrowing_date": "2023-10-01",
+        "due_date": "2023-10-15",
+        "return_date": "2023-10-12",
+        "status": "returned",
+        "voided_at": null,
+        "voided_by_username": null,
+        "void_reason": null,
+        "member_id": "MEM-008",
+        "copy_id": "COPY-008"
+      }
+    ],
+    "damage_incidents": [
+      {
+        "damage_incident_id": "DMG-001",
+        "damage_description": "Water damage on back cover and pages 100-150.",
+        "discovery_date": "2024-01-14",
+        "librarian_username": "admin_lib",
+        "copy_id": "COPY-003",
+        "borrowing_record_id": "BR-003"
+      },
+      {
+        "damage_incident_id": "DMG-002",
+        "damage_description": "Torn spine and loose binding.",
+        "discovery_date": "2024-01-04",
+        "librarian_username": "admin_lib",
+        "copy_id": "COPY-004",
+        "borrowing_record_id": "BR-004"
+      },
+      {
+        "damage_incident_id": "DMG-003",
+        "damage_description": "Crayon markings throughout chapter 2.",
+        "discovery_date": "2023-12-10",
+        "librarian_username": "admin_lib",
+        "copy_id": "COPY-001",
+        "borrowing_record_id": null
+      },
+      {
+        "damage_incident_id": "DMG-004",
+        "damage_description": "Missing pages 45 to 52.",
+        "discovery_date": "2023-11-20",
+        "librarian_username": "admin_lib",
+        "copy_id": "COPY-006",
+        "borrowing_record_id": null
+      },
+      {
+        "damage_incident_id": "DMG-005",
+        "damage_description": "Severe coffee stain on front cover.",
+        "discovery_date": "2023-10-12",
+        "librarian_username": "admin_lib",
+        "copy_id": "COPY-008",
+        "borrowing_record_id": "BR-008"
+      },
+      {
+        "damage_incident_id": "DMG-006",
+        "damage_description": "Dog-eared and chewed corner of softcover.",
+        "discovery_date": "2023-09-05",
+        "librarian_username": "admin_lib",
+        "copy_id": "COPY-002",
+        "borrowing_record_id": null
+      },
+      {
+        "damage_incident_id": "DMG-007",
+        "damage_description": "Cover detached completely.",
+        "discovery_date": "2023-08-15",
+        "librarian_username": "admin_lib",
+        "copy_id": "COPY-004",
+        "borrowing_record_id": null
+      },
+      {
+        "damage_incident_id": "DMG-008",
+        "damage_description": "Highlighted text in ink across multiple chapters.",
+        "discovery_date": "2023-07-22",
+        "librarian_username": "admin_lib",
+        "copy_id": "COPY-007",
+        "borrowing_record_id": null
+      }
+    ],
+    "copy_recoveries": [
+      {
+        "copy_recovery_id": "REC-001",
+        "recovery_date": "2023-06-01",
+        "condition_after_inspection": "good",
+        "copy_id": "COPY-001"
+      },
+      {
+        "copy_recovery_id": "REC-002",
+        "recovery_date": "2023-07-15",
+        "condition_after_inspection": "damaged",
+        "copy_id": "COPY-003"
+      },
+      {
+        "copy_recovery_id": "REC-003",
+        "recovery_date": "2023-08-20",
+        "condition_after_inspection": "under_repair",
+        "copy_id": "COPY-004"
+      },
+      {
+        "copy_recovery_id": "REC-004",
+        "recovery_date": "2023-09-10",
+        "condition_after_inspection": "good",
+        "copy_id": "COPY-002"
+      },
+      {
+        "copy_recovery_id": "REC-005",
+        "recovery_date": "2023-10-05",
+        "condition_after_inspection": "damaged",
+        "copy_id": "COPY-007"
+      },
+      {
+        "copy_recovery_id": "REC-006",
+        "recovery_date": "2023-11-12",
+        "condition_after_inspection": "good",
+        "copy_id": "COPY-008"
+      },
+      {
+        "copy_recovery_id": "REC-007",
+        "recovery_date": "2023-12-01",
+        "condition_after_inspection": "under_repair",
+        "copy_id": "COPY-005"
+      },
+      {
+        "copy_recovery_id": "REC-008",
+        "recovery_date": "2024-01-02",
+        "condition_after_inspection": "good",
+        "copy_id": "COPY-006"
+      }
+    ],
+    "audit_entries": [
+      {
+        "audit_entry_id": "AUD-001",
+        "affected_entity_type": "Book",
+        "affected_record_id": "978-0131103627",
+        "operation_type": "create",
+        "changed_fields": "isbn,title,edition",
+        "previous_values": null,
+        "new_values": "{\"isbn\":\"978-0131103627\",\"title\":\"The C Programming Language\"}",
+        "occurred_at": "2023-01-05 09:00:00",
+        "reason": null,
+        "actor_username": "admin_lib",
+        "actor_role": "Librarian"
+      },
+      {
+        "audit_entry_id": "AUD-002",
+        "affected_entity_type": "Book",
+        "affected_record_id": "978-0201633610",
+        "operation_type": "edit",
+        "changed_fields": "publisher",
+        "previous_values": "{\"publisher\":null}",
+        "new_values": "{\"publisher\":\"Addison-Wesley\"}",
+        "occurred_at": "2023-01-10 11:15:00",
+        "reason": null,
+        "actor_username": "admin_lib",
+        "actor_role": "Librarian"
+      },
+      {
+        "audit_entry_id": "AUD-003",
+        "affected_entity_type": "BorrowingRecord",
+        "affected_record_id": "BR-001",
+        "operation_type": "loan",
+        "changed_fields": "status",
+        "previous_values": null,
+        "new_values": "{\"status\":\"active\"}",
+        "occurred_at": "2024-01-10 10:00:00",
+        "reason": null,
+        "actor_username": "admin_lib",
+        "actor_role": "Librarian"
+      },
+      {
+        "audit_entry_id": "AUD-004",
+        "affected_entity_type": "BorrowingRecord",
+        "affected_record_id": "BR-002",
+        "operation_type": "return",
+        "changed_fields": "return_date,status",
+        "previous_values": "{\"status\":\"active\"}",
+        "new_values": "{\"status\":\"returned\"}",
+        "occurred_at": "2024-01-18 16:20:00",
+        "reason": null,
+        "actor_username": "admin_lib",
+        "actor_role": "Librarian"
+      },
+      {
+        "audit_entry_id": "AUD-005",
+        "affected_entity_type": "BorrowingRecord",
+        "affected_record_id": "BR-005",
+        "operation_type": "status_change",
+        "changed_fields": "status",
+        "previous_values": "{\"status\":\"active\"}",
+        "new_values": "{\"status\":\"lost\"}",
+        "occurred_at": "2023-11-16 09:30:00",
+        "reason": null,
+        "actor_username": "admin_lib",
+        "actor_role": "Librarian"
+      },
+      {
+        "audit_entry_id": "AUD-006",
+        "affected_entity_type": "PhysicalCopy",
+        "affected_record_id": "COPY-003",
+        "operation_type": "condition_change",
+        "changed_fields": "condition",
+        "previous_values": "{\"condition\":\"good\"}",
+        "new_values": "{\"condition\":\"damaged\"}",
+        "occurred_at": "2024-01-14 14:00:00",
+        "reason": null,
+        "actor_username": "admin_lib",
+        "actor_role": "Librarian"
+      },
+      {
+        "audit_entry_id": "AUD-007",
+        "affected_entity_type": "Member",
+        "affected_record_id": "MEM-005",
+        "operation_type": "deactivation",
+        "changed_fields": "account_status",
+        "previous_values": "{\"account_status\":\"active\"}",
+        "new_values": "{\"account_status\":\"inactive\"}",
+        "occurred_at": "2023-11-15 17:00:00",
+        "reason": null,
+        "actor_username": "admin_lib",
+        "actor_role": "Librarian"
+      },
+      {
+        "audit_entry_id": "AUD-008",
+        "affected_entity_type": "Member",
+        "affected_record_id": "MEM-006",
+        "operation_type": "anonymization",
+        "changed_fields": "member_name,email,phone_number",
+        "previous_values": "{\"member_name\":\"John Doe\"}",
+        "new_values": null,
+        "occurred_at": "2023-05-11 10:00:00",
+        "reason": "Data retention policy compliance two years after closure",
+        "actor_username": "admin_lib",
+        "actor_role": "Librarian"
+      },
+      {
+        "audit_entry_id": "AUD-009",
+        "affected_entity_type": "BorrowingRecord",
+        "affected_record_id": "BR-006",
+        "operation_type": "void",
+        "changed_fields": "status",
+        "previous_values": "{\"status\":\"active\"}",
+        "new_values": "{\"status\":\"voided\"}",
+        "occurred_at": "2024-01-12 14:30:00",
+        "reason": "Issued to wrong member by mistake",
+        "actor_username": "admin_lib",
+        "actor_role": "Librarian"
+      },
+      {
+        "audit_entry_id": "AUD-010",
+        "affected_entity_type": "BorrowingRecord",
+        "affected_record_id": "BR-004",
+        "operation_type": "correction",
+        "changed_fields": "due_date",
+        "previous_values": "{\"due_date\":\"2024-01-03\"}",
+        "new_values": "{\"due_date\":\"2024-01-05\"}",
+        "occurred_at": "2024-01-02 11:00:00",
+        "reason": "Corrected system calculation error",
+        "actor_username": "admin_lib",
+        "actor_role": "Librarian"
+      }
+    ],
+    "library_policies": [
+      {
+        "policy_id": "POL-001",
+        "loan_period_days": 14,
+        "maximum_active_loans": 3,
+        "anonymization_retention_years": 2
+      },
+      {
+        "policy_id": "POL-002",
+        "loan_period_days": 21,
+        "maximum_active_loans": 5,
+        "anonymization_retention_years": 3
+      },
+      {
+        "policy_id": "POL-003",
+        "loan_period_days": 7,
+        "maximum_active_loans": 2,
+        "anonymization_retention_years": 1
+      },
+      {
+        "policy_id": "POL-004",
+        "loan_period_days": 30,
+        "maximum_active_loans": 4,
+        "anonymization_retention_years": 2
+      },
+      {
+        "policy_id": "POL-005",
+        "loan_period_days": 14,
+        "maximum_active_loans": 3,
+        "anonymization_retention_years": 5
+      },
+      {
+        "policy_id": "POL-006",
+        "loan_period_days": 28,
+        "maximum_active_loans": 6,
+        "anonymization_retention_years": 2
+      },
+      {
+        "policy_id": "POL-007",
+        "loan_period_days": 10,
+        "maximum_active_loans": 3,
+        "anonymization_retention_years": 2
+      },
+      {
+        "policy_id": "POL-008",
+        "loan_period_days": 14,
+        "maximum_active_loans": 10,
+        "anonymization_retention_years": 0
+      }
+    ],
+    "book_authors": [
+      {
+        "book_isbn": "978-0131103627",
+        "author_id": "AUTH-001"
+      },
+      {
+        "book_isbn": "978-0131103627",
+        "author_id": "AUTH-002"
+      },
+      {
+        "book_isbn": "978-0201633610",
+        "author_id": "AUTH-003"
+      },
+      {
+        "book_isbn": "978-0201633610",
+        "author_id": "AUTH-004"
+      },
+      {
+        "book_isbn": "978-0132350884",
+        "author_id": "AUTH-005"
+      },
+      {
+        "book_isbn": "978-0262033848",
+        "author_id": "AUTH-006"
+      },
+      {
+        "book_isbn": "978-0596007126",
+        "author_id": "AUTH-008"
+      },
+      {
+        "book_isbn": "978-0596007126",
+        "author_id": "AUTH-003"
+      },
+      {
+        "book_isbn": "978-0321573513",
+        "author_id": "AUTH-007"
+      },
+      {
+        "book_isbn": "978-0321573513",
+        "author_id": "AUTH-001"
+      },
+      {
+        "book_isbn": "978-1449331818",
+        "author_id": "AUTH-007"
+      },
+      {
+        "book_isbn": "978-0134494166",
+        "author_id": "AUTH-005"
+      }
+    ],
+    "book_categories": [
+      {
+        "book_isbn": "978-0131103627",
+        "category_id": "CAT-001"
+      },
+      {
+        "book_isbn": "978-0131103627",
+        "category_id": "CAT-003"
+      },
+      {
+        "book_isbn": "978-0201633610",
+        "category_id": "CAT-002"
+      },
+      {
+        "book_isbn": "978-0201633610",
+        "category_id": "CAT-006"
+      },
+      {
+        "book_isbn": "978-0132350884",
+        "category_id": "CAT-002"
+      },
+      {
+        "book_isbn": "978-0262033848",
+        "category_id": "CAT-004"
+      },
+      {
+        "book_isbn": "978-0596007126",
+        "category_id": "CAT-006"
+      },
+      {
+        "book_isbn": "978-0321573513",
+        "category_id": "CAT-004"
+      },
+      {
+        "book_isbn": "978-1449331818",
+        "category_id": "CAT-003"
+      },
+      {
+        "book_isbn": "978-0134494166",
+        "category_id": "CAT-005"
+      }
+    ]
+  }
+}

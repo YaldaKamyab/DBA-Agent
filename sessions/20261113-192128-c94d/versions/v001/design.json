@@ -1,0 +1,3019 @@
+{
+  "schema_version": 1,
+  "project_name": "Small Library Management System",
+  "dbms": {
+    "id": "sqlite",
+    "name": "SQLite"
+  },
+  "conceptual": {
+    "entities": [
+      {
+        "id": "book",
+        "name": "Book",
+        "description": "A catalog entry for one specific book edition identified by its ISBN.",
+        "kind": "strong",
+        "attributes": [
+          {
+            "name": "isbn",
+            "description": "ISBN identifying the specific book edition.",
+            "type": "string",
+            "required": true,
+            "unique": true,
+            "derived": false
+          },
+          {
+            "name": "title",
+            "description": "Title of the book edition.",
+            "type": "string",
+            "required": true,
+            "unique": false,
+            "derived": false
+          },
+          {
+            "name": "publisher",
+            "description": "Publisher, when available.",
+            "type": "string",
+            "required": false,
+            "unique": false,
+            "derived": false
+          },
+          {
+            "name": "publication_year",
+            "description": "Year of publication, when available.",
+            "type": "integer",
+            "required": false,
+            "unique": false,
+            "derived": false
+          },
+          {
+            "name": "edition",
+            "description": "Edition information for the ISBN-specific book edition.",
+            "type": "string",
+            "required": true,
+            "unique": false,
+            "derived": false
+          },
+          {
+            "name": "language",
+            "description": "Language of the book, when available.",
+            "type": "string",
+            "required": false,
+            "unique": false,
+            "derived": false
+          },
+          {
+            "name": "description",
+            "description": "Optional catalog description.",
+            "type": "text",
+            "required": false,
+            "unique": false,
+            "derived": false
+          }
+        ],
+        "identifiers": [
+          {
+            "attributes": [
+              "isbn"
+            ],
+            "primary": true
+          }
+        ]
+      },
+      {
+        "id": "author",
+        "name": "Author",
+        "description": "A person or other named author associated with one or more books.",
+        "kind": "strong",
+        "attributes": [
+          {
+            "name": "author_id",
+            "description": "Stable identifier for the author.",
+            "type": "uuid",
+            "required": true,
+            "unique": true,
+            "derived": false
+          },
+          {
+            "name": "author_name",
+            "description": "Recorded name of the author.",
+            "type": "string",
+            "required": true,
+            "unique": false,
+            "derived": false
+          }
+        ],
+        "identifiers": [
+          {
+            "attributes": [
+              "author_id"
+            ],
+            "primary": true
+          }
+        ]
+      },
+      {
+        "id": "category",
+        "name": "Category",
+        "description": "A catalog category that may classify multiple books.",
+        "kind": "strong",
+        "attributes": [
+          {
+            "name": "category_id",
+            "description": "Stable identifier for the category.",
+            "type": "uuid",
+            "required": true,
+            "unique": true,
+            "derived": false
+          },
+          {
+            "name": "category_name",
+            "description": "Name of the category.",
+            "type": "string",
+            "required": true,
+            "unique": false,
+            "derived": false
+          }
+        ],
+        "identifiers": [
+          {
+            "attributes": [
+              "category_id"
+            ],
+            "primary": true
+          }
+        ]
+      },
+      {
+        "id": "physical_copy",
+        "name": "Physical Copy",
+        "description": "An individual physical copy of a specific book edition held by the library.",
+        "kind": "strong",
+        "attributes": [
+          {
+            "name": "copy_id",
+            "description": "Unique physical-copy identity or barcode.",
+            "type": "string",
+            "required": true,
+            "unique": true,
+            "derived": false
+          },
+          {
+            "name": "condition",
+            "description": "Current physical condition and collection status of the copy.",
+            "type": "enum",
+            "required": true,
+            "unique": false,
+            "derived": false,
+            "allowed_values": [
+              "good",
+              "damaged",
+              "under_repair",
+              "lost",
+              "withdrawn"
+            ]
+          },
+          {
+            "name": "shelf_location",
+            "description": "Current shelf location of the physical copy.",
+            "type": "string",
+            "required": true,
+            "unique": false,
+            "derived": false
+          },
+          {
+            "name": "availability_status",
+            "description": "Derived borrowing availability of the physical copy.",
+            "type": "enum",
+            "required": true,
+            "unique": false,
+            "derived": true,
+            "derivation": "Available only when the copy condition is good and the copy has no active Borrowing Record; otherwise unavailable.",
+            "allowed_values": [
+              "available",
+              "unavailable"
+            ]
+          }
+        ],
+        "identifiers": [
+          {
+            "attributes": [
+              "copy_id"
+            ],
+            "primary": true
+          }
+        ]
+      },
+      {
+        "id": "member",
+        "name": "Member",
+        "description": "A library member who may borrow physical copies and whose historical borrowing records are retained.",
+        "kind": "strong",
+        "attributes": [
+          {
+            "name": "member_id",
+            "description": "Automatically generated permanent non-identifying member identifier.",
+            "type": "uuid",
+            "required": true,
+            "unique": true,
+            "derived": false
+          },
+          {
+            "name": "member_name",
+            "description": "Member name, absent or replaced after anonymization according to retention policy.",
+            "type": "string",
+            "required": false,
+            "unique": false,
+            "derived": false
+          },
+          {
+            "name": "email",
+            "description": "Optional member email address, unique when present for non-anonymized members.",
+            "type": "string",
+            "required": false,
+            "unique": true,
+            "derived": false
+          },
+          {
+            "name": "phone_number",
+            "description": "Optional member phone number.",
+            "type": "string",
+            "required": false,
+            "unique": false,
+            "derived": false
+          },
+          {
+            "name": "account_status",
+            "description": "Whether the member account is active or closed/inactive.",
+            "type": "enum",
+            "required": true,
+            "unique": false,
+            "derived": false,
+            "allowed_values": [
+              "active",
+              "inactive"
+            ]
+          },
+          {
+            "name": "account_closed_date",
+            "description": "Date on which the member account was made inactive.",
+            "type": "date",
+            "required": false,
+            "unique": false,
+            "derived": false
+          },
+          {
+            "name": "anonymized_at",
+            "description": "Timestamp at which member personal information was anonymized.",
+            "type": "datetime",
+            "required": false,
+            "unique": false,
+            "derived": false
+          }
+        ],
+        "identifiers": [
+          {
+            "attributes": [
+              "member_id"
+            ],
+            "primary": true
+          }
+        ]
+      },
+      {
+        "id": "borrowing_record",
+        "name": "Borrowing Record",
+        "description": "A retained record of one loaned physical copy to one member.",
+        "kind": "strong",
+        "attributes": [
+          {
+            "name": "borrowing_record_id",
+            "description": "Unique identifier for the borrowing record.",
+            "type": "uuid",
+            "required": true,
+            "unique": true,
+            "derived": false
+          },
+          {
+            "name": "borrowing_date",
+            "description": "Date on which the physical copy was borrowed.",
+            "type": "date",
+            "required": true,
+            "unique": false,
+            "derived": false
+          },
+          {
+            "name": "due_date",
+            "description": "Stored due date, calculated from the loan policy when created unless exceptionally adjusted.",
+            "type": "date",
+            "required": true,
+            "unique": false,
+            "derived": false
+          },
+          {
+            "name": "return_date",
+            "description": "Actual date the physical copy was returned.",
+            "type": "date",
+            "required": false,
+            "unique": false,
+            "derived": false
+          },
+          {
+            "name": "status",
+            "description": "Current borrowing-record status.",
+            "type": "enum",
+            "required": true,
+            "unique": false,
+            "derived": false,
+            "allowed_values": [
+              "active",
+              "returned",
+              "lost",
+              "voided"
+            ]
+          },
+          {
+            "name": "overdue_status",
+            "description": "Derived overdue status that cannot be manually assigned.",
+            "type": "boolean",
+            "required": true,
+            "unique": false,
+            "derived": true,
+            "derivation": "True when status is active and the current date is later than due_date; otherwise false."
+          },
+          {
+            "name": "days_overdue",
+            "description": "Derived number of days overdue for reporting.",
+            "type": "integer",
+            "required": true,
+            "unique": false,
+            "derived": true,
+            "derivation": "For an overdue active borrowing record, the number of calendar days between the current date and due_date; otherwise zero or not applicable."
+          },
+          {
+            "name": "voided_at",
+            "description": "Timestamp at which the borrowing record was voided.",
+            "type": "datetime",
+            "required": false,
+            "unique": false,
+            "derived": false
+          },
+          {
+            "name": "voided_by_username",
+            "description": "Windows account username of the Librarian who voided the record.",
+            "type": "string",
+            "required": false,
+            "unique": false,
+            "derived": false
+          },
+          {
+            "name": "void_reason",
+            "description": "Required reason when a borrowing record is voided.",
+            "type": "text",
+            "required": false,
+            "unique": false,
+            "derived": false
+          }
+        ],
+        "identifiers": [
+          {
+            "attributes": [
+              "borrowing_record_id"
+            ],
+            "primary": true
+          }
+        ]
+      },
+      {
+        "id": "damage_incident",
+        "name": "Damage Incident",
+        "description": "A recorded damage incident or required damage note for a physical copy.",
+        "kind": "strong",
+        "attributes": [
+          {
+            "name": "damage_incident_id",
+            "description": "Unique identifier for the damage incident.",
+            "type": "uuid",
+            "required": true,
+            "unique": true,
+            "derived": false
+          },
+          {
+            "name": "damage_description",
+            "description": "Description of the damage.",
+            "type": "text",
+            "required": true,
+            "unique": false,
+            "derived": false
+          },
+          {
+            "name": "discovery_date",
+            "description": "Date on which the damage was discovered.",
+            "type": "date",
+            "required": true,
+            "unique": false,
+            "derived": false
+          },
+          {
+            "name": "librarian_username",
+            "description": "Windows account username of the Librarian recording or confirming the damage.",
+            "type": "string",
+            "required": true,
+            "unique": false,
+            "derived": false
+          }
+        ],
+        "identifiers": [
+          {
+            "attributes": [
+              "damage_incident_id"
+            ],
+            "primary": true
+          }
+        ]
+      },
+      {
+        "id": "copy_recovery",
+        "name": "Copy Recovery",
+        "description": "A record that a previously lost physical copy was found and inspected.",
+        "kind": "strong",
+        "attributes": [
+          {
+            "name": "copy_recovery_id",
+            "description": "Unique identifier for the recovery record.",
+            "type": "uuid",
+            "required": true,
+            "unique": true,
+            "derived": false
+          },
+          {
+            "name": "recovery_date",
+            "description": "Date on which the lost copy was found.",
+            "type": "date",
+            "required": true,
+            "unique": false,
+            "derived": false
+          },
+          {
+            "name": "condition_after_inspection",
+            "description": "Condition determined after Librarian inspection of the recovered copy.",
+            "type": "enum",
+            "required": true,
+            "unique": false,
+            "derived": false,
+            "allowed_values": [
+              "good",
+              "damaged",
+              "under_repair"
+            ]
+          }
+        ],
+        "identifiers": [
+          {
+            "attributes": [
+              "copy_recovery_id"
+            ],
+            "primary": true
+          }
+        ]
+      },
+      {
+        "id": "audit_entry",
+        "name": "Audit Entry",
+        "description": "An immutable append-only audit-trail entry for a relevant record operation or sensitive action.",
+        "kind": "strong",
+        "attributes": [
+          {
+            "name": "audit_entry_id",
+            "description": "Unique identifier for the audit entry.",
+            "type": "uuid",
+            "required": true,
+            "unique": true,
+            "derived": false
+          },
+          {
+            "name": "affected_entity_type",
+            "description": "Type of record affected by the audited operation.",
+            "type": "string",
+            "required": true,
+            "unique": false,
+            "derived": false
+          },
+          {
+            "name": "affected_record_id",
+            "description": "Identifier of the affected record.",
+            "type": "string",
+            "required": true,
+            "unique": false,
+            "derived": false
+          },
+          {
+            "name": "operation_type",
+            "description": "Type of audited operation.",
+            "type": "enum",
+            "required": true,
+            "unique": false,
+            "derived": false,
+            "allowed_values": [
+              "create",
+              "edit",
+              "correction",
+              "loan",
+              "return",
+              "status_change",
+              "condition_change",
+              "deactivation",
+              "anonymization",
+              "void"
+            ]
+          },
+          {
+            "name": "changed_fields",
+            "description": "Fields changed by the operation.",
+            "type": "json",
+            "required": false,
+            "unique": false,
+            "derived": false
+          },
+          {
+            "name": "previous_values",
+            "description": "Previous values where applicable.",
+            "type": "json",
+            "required": false,
+            "unique": false,
+            "derived": false
+          },
+          {
+            "name": "new_values",
+            "description": "New values where applicable.",
+            "type": "json",
+            "required": false,
+            "unique": false,
+            "derived": false
+          },
+          {
+            "name": "occurred_at",
+            "description": "Timestamp of the audited operation.",
+            "type": "datetime",
+            "required": true,
+            "unique": false,
+            "derived": false
+          },
+          {
+            "name": "reason",
+            "description": "Reason for a correction, voiding, anonymization, or other sensitive action.",
+            "type": "text",
+            "required": false,
+            "unique": false,
+            "derived": false
+          },
+          {
+            "name": "actor_username",
+            "description": "Current Windows account username of the actor.",
+            "type": "string",
+            "required": true,
+            "unique": false,
+            "derived": false
+          },
+          {
+            "name": "actor_role",
+            "description": "Role of the actor, which is Librarian in the initial system.",
+            "type": "enum",
+            "required": true,
+            "unique": false,
+            "derived": false,
+            "allowed_values": [
+              "Librarian"
+            ]
+          }
+        ],
+        "identifiers": [
+          {
+            "attributes": [
+              "audit_entry_id"
+            ],
+            "primary": true
+          }
+        ]
+      },
+      {
+        "id": "library_policy",
+        "name": "Library Policy",
+        "description": "Configurable library policy values used for loans and member-data retention.",
+        "kind": "strong",
+        "attributes": [
+          {
+            "name": "policy_id",
+            "description": "Identifier for the library policy configuration.",
+            "type": "uuid",
+            "required": true,
+            "unique": true,
+            "derived": false
+          },
+          {
+            "name": "loan_period_days",
+            "description": "Standard number of calendar days in a loan period.",
+            "type": "integer",
+            "required": true,
+            "unique": false,
+            "derived": false
+          },
+          {
+            "name": "maximum_active_loans",
+            "description": "Maximum number of active physical-copy loans allowed for one member.",
+            "type": "integer",
+            "required": true,
+            "unique": false,
+            "derived": false
+          },
+          {
+            "name": "anonymization_retention_years",
+            "description": "Number of years after account closure before inactive-member personal information should normally be anonymized.",
+            "type": "integer",
+            "required": true,
+            "unique": false,
+            "derived": false
+          }
+        ],
+        "identifiers": [
+          {
+            "attributes": [
+              "policy_id"
+            ],
+            "primary": true
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "id": "book_physical_copy",
+        "name": "has copy",
+        "description": "A book edition may have multiple physical copies, and every physical copy represents exactly one book edition.",
+        "participants": [
+          {
+            "entity": "book",
+            "role": "book_edition",
+            "cardinality": {
+              "min": 1,
+              "max": 1
+            }
+          },
+          {
+            "entity": "physical_copy",
+            "role": "physical_copy",
+            "cardinality": {
+              "min": 0,
+              "max": "N"
+            }
+          }
+        ],
+        "attributes": [],
+        "identifying": false,
+        "type": "one_to_many",
+        "one_side": "book",
+        "many_side": "physical_copy",
+        "implemented_by": {
+          "kind": "foreign_key",
+          "table": "physical_copies",
+          "foreign_keys": [
+            "fk_physical_copies_books"
+          ],
+          "columns": [
+            "book_isbn"
+          ]
+        }
+      },
+      {
+        "id": "book_author",
+        "name": "is authored by",
+        "description": "A book may be associated with multiple authors, and an author may be associated with multiple books.",
+        "participants": [
+          {
+            "entity": "book",
+            "role": "book",
+            "cardinality": {
+              "min": 0,
+              "max": "N"
+            }
+          },
+          {
+            "entity": "author",
+            "role": "author",
+            "cardinality": {
+              "min": 0,
+              "max": "N"
+            }
+          }
+        ],
+        "attributes": [],
+        "identifying": false,
+        "type": "many_to_many",
+        "implemented_by": {
+          "kind": "junction_table",
+          "table": "book_authors",
+          "foreign_keys": [
+            "fk_book_authors_books",
+            "fk_book_authors_authors"
+          ]
+        }
+      },
+      {
+        "id": "book_category",
+        "name": "is classified as",
+        "description": "A book may have multiple categories, and a category may classify multiple books.",
+        "participants": [
+          {
+            "entity": "book",
+            "role": "book",
+            "cardinality": {
+              "min": 0,
+              "max": "N"
+            }
+          },
+          {
+            "entity": "category",
+            "role": "category",
+            "cardinality": {
+              "min": 0,
+              "max": "N"
+            }
+          }
+        ],
+        "attributes": [],
+        "identifying": false,
+        "type": "many_to_many",
+        "implemented_by": {
+          "kind": "junction_table",
+          "table": "book_categories",
+          "foreign_keys": [
+            "fk_book_categories_books",
+            "fk_book_categories_categories"
+          ]
+        }
+      },
+      {
+        "id": "member_borrowing_record",
+        "name": "has borrowing record",
+        "description": "Each Borrowing Record belongs to exactly one Member, while a Member may have multiple historical Borrowing Records.",
+        "participants": [
+          {
+            "entity": "member",
+            "role": "borrower",
+            "cardinality": {
+              "min": 1,
+              "max": 1
+            }
+          },
+          {
+            "entity": "borrowing_record",
+            "role": "member_borrowing_record",
+            "cardinality": {
+              "min": 0,
+              "max": "N"
+            }
+          }
+        ],
+        "attributes": [],
+        "identifying": false,
+        "type": "one_to_many",
+        "one_side": "member",
+        "many_side": "borrowing_record",
+        "implemented_by": {
+          "kind": "foreign_key",
+          "table": "borrowing_records",
+          "foreign_keys": [
+            "fk_borrowing_records_members"
+          ],
+          "columns": [
+            "member_id"
+          ]
+        }
+      },
+      {
+        "id": "physical_copy_borrowing_record",
+        "name": "is loaned through",
+        "description": "Each Borrowing Record concerns exactly one Physical Copy, and a Physical Copy may appear in multiple historical Borrowing Records.",
+        "participants": [
+          {
+            "entity": "physical_copy",
+            "role": "loaned_copy",
+            "cardinality": {
+              "min": 1,
+              "max": 1
+            }
+          },
+          {
+            "entity": "borrowing_record",
+            "role": "copy_borrowing_record",
+            "cardinality": {
+              "min": 0,
+              "max": "N"
+            }
+          }
+        ],
+        "attributes": [],
+        "identifying": false,
+        "type": "one_to_many",
+        "one_side": "physical_copy",
+        "many_side": "borrowing_record",
+        "implemented_by": {
+          "kind": "foreign_key",
+          "table": "borrowing_records",
+          "foreign_keys": [
+            "fk_borrowing_records_physical_copies"
+          ],
+          "columns": [
+            "copy_id"
+          ]
+        }
+      },
+      {
+        "id": "physical_copy_damage_incident",
+        "name": "has damage incident",
+        "description": "Each Damage Incident concerns exactly one Physical Copy, and a Physical Copy may have multiple damage incidents over time.",
+        "participants": [
+          {
+            "entity": "physical_copy",
+            "role": "damaged_copy",
+            "cardinality": {
+              "min": 1,
+              "max": 1
+            }
+          },
+          {
+            "entity": "damage_incident",
+            "role": "damage_incident",
+            "cardinality": {
+              "min": 0,
+              "max": "N"
+            }
+          }
+        ],
+        "attributes": [],
+        "identifying": false,
+        "type": "one_to_many",
+        "one_side": "physical_copy",
+        "many_side": "damage_incident",
+        "implemented_by": {
+          "kind": "foreign_key",
+          "table": "damage_incidents",
+          "foreign_keys": [
+            "fk_damage_incidents_physical_copies"
+          ],
+          "columns": [
+            "copy_id"
+          ]
+        }
+      },
+      {
+        "id": "borrowing_record_damage_incident",
+        "name": "may have reported damage",
+        "description": "A Damage Incident may be reported in the context of one Borrowing Record, including while that loan remains active.",
+        "participants": [
+          {
+            "entity": "borrowing_record",
+            "role": "related_loan",
+            "cardinality": {
+              "min": 0,
+              "max": 1
+            }
+          },
+          {
+            "entity": "damage_incident",
+            "role": "loan_damage_incident",
+            "cardinality": {
+              "min": 0,
+              "max": "N"
+            }
+          }
+        ],
+        "attributes": [],
+        "identifying": false,
+        "type": "one_to_many",
+        "one_side": "borrowing_record",
+        "many_side": "damage_incident",
+        "implemented_by": {
+          "kind": "foreign_key",
+          "table": "damage_incidents",
+          "foreign_keys": [
+            "fk_damage_incidents_borrowing_records"
+          ],
+          "columns": [
+            "borrowing_record_id"
+          ]
+        }
+      },
+      {
+        "id": "physical_copy_copy_recovery",
+        "name": "is recovered through",
+        "description": "Each Copy Recovery concerns exactly one previously lost Physical Copy, and a Physical Copy may have recovery history.",
+        "participants": [
+          {
+            "entity": "physical_copy",
+            "role": "recovered_copy",
+            "cardinality": {
+              "min": 1,
+              "max": 1
+            }
+          },
+          {
+            "entity": "copy_recovery",
+            "role": "recovery_event",
+            "cardinality": {
+              "min": 0,
+              "max": "N"
+            }
+          }
+        ],
+        "attributes": [],
+        "identifying": false,
+        "type": "one_to_many",
+        "one_side": "physical_copy",
+        "many_side": "copy_recovery",
+        "implemented_by": {
+          "kind": "foreign_key",
+          "table": "copy_recoveries",
+          "foreign_keys": [
+            "fk_copy_recoveries_physical_copies"
+          ],
+          "columns": [
+            "copy_id"
+          ]
+        }
+      }
+    ]
+  },
+  "physical": {
+    "tables": [
+      {
+        "name": "books",
+        "description": "Catalog entries for ISBN-specific book editions.",
+        "source": {
+          "type": "entity",
+          "id": "book"
+        },
+        "kind": "entity",
+        "columns": [
+          {
+            "name": "isbn",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": "isbn",
+            "description": "ISBN primary identifier."
+          },
+          {
+            "name": "title",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": "title",
+            "description": "Book title."
+          },
+          {
+            "name": "publisher",
+            "data_type": "TEXT",
+            "nullable": true,
+            "default": null,
+            "identity": false,
+            "source_attribute": "publisher",
+            "description": "Publisher."
+          },
+          {
+            "name": "publication_year",
+            "data_type": "INTEGER",
+            "nullable": true,
+            "default": null,
+            "identity": false,
+            "source_attribute": "publication_year",
+            "description": "Publication year."
+          },
+          {
+            "name": "edition",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": "edition",
+            "description": "Edition information."
+          },
+          {
+            "name": "language",
+            "data_type": "TEXT",
+            "nullable": true,
+            "default": null,
+            "identity": false,
+            "source_attribute": "language",
+            "description": "Publication language."
+          },
+          {
+            "name": "description",
+            "data_type": "TEXT",
+            "nullable": true,
+            "default": null,
+            "identity": false,
+            "source_attribute": "description",
+            "description": "Catalog description."
+          }
+        ],
+        "primary_key": [
+          "isbn"
+        ],
+        "primary_key_name": "pk_books",
+        "foreign_keys": [],
+        "unique_constraints": [],
+        "check_constraints": [
+          {
+            "name": "ck_books_isbn_not_blank",
+            "expression": "length(trim(isbn)) > 0",
+            "description": "ISBN cannot be blank."
+          },
+          {
+            "name": "ck_books_title_not_blank",
+            "expression": "length(trim(title)) > 0",
+            "description": "Title cannot be blank."
+          },
+          {
+            "name": "ck_books_edition_not_blank",
+            "expression": "length(trim(edition)) > 0",
+            "description": "Edition cannot be blank."
+          },
+          {
+            "name": "ck_books_publication_year",
+            "expression": "publication_year IS NULL OR publication_year BETWEEN 1000 AND 9999",
+            "description": "Publication year is a four-digit historical or current year value."
+          }
+        ],
+        "indexes": [
+          {
+            "name": "ix_books_title",
+            "columns": [
+              "title"
+            ],
+            "unique": false,
+            "purpose": "Supports title search and catalog reports."
+          }
+        ]
+      },
+      {
+        "name": "authors",
+        "description": "Named authors associated with catalog books.",
+        "source": {
+          "type": "entity",
+          "id": "author"
+        },
+        "kind": "entity",
+        "columns": [
+          {
+            "name": "author_id",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": "author_id",
+            "description": "Application-generated stable UUID identifier."
+          },
+          {
+            "name": "author_name",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": "author_name",
+            "description": "Recorded author name."
+          }
+        ],
+        "primary_key": [
+          "author_id"
+        ],
+        "primary_key_name": "pk_authors",
+        "foreign_keys": [],
+        "unique_constraints": [],
+        "check_constraints": [
+          {
+            "name": "ck_authors_name_not_blank",
+            "expression": "length(trim(author_name)) > 0",
+            "description": "Author name cannot be blank."
+          }
+        ],
+        "indexes": [
+          {
+            "name": "ix_authors_author_name",
+            "columns": [
+              "author_name"
+            ],
+            "unique": false,
+            "purpose": "Supports author lookup."
+          }
+        ]
+      },
+      {
+        "name": "categories",
+        "description": "Catalog categories assigned to books.",
+        "source": {
+          "type": "entity",
+          "id": "category"
+        },
+        "kind": "entity",
+        "columns": [
+          {
+            "name": "category_id",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": "category_id",
+            "description": "Application-generated stable UUID identifier."
+          },
+          {
+            "name": "category_name",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": "category_name",
+            "description": "Category name."
+          }
+        ],
+        "primary_key": [
+          "category_id"
+        ],
+        "primary_key_name": "pk_categories",
+        "foreign_keys": [],
+        "unique_constraints": [],
+        "check_constraints": [
+          {
+            "name": "ck_categories_name_not_blank",
+            "expression": "length(trim(category_name)) > 0",
+            "description": "Category name cannot be blank."
+          }
+        ],
+        "indexes": [
+          {
+            "name": "ix_categories_category_name",
+            "columns": [
+              "category_name"
+            ],
+            "unique": false,
+            "purpose": "Supports category filtering and lookup."
+          }
+        ]
+      },
+      {
+        "name": "physical_copies",
+        "description": "Individual physical holdings of book editions.",
+        "source": {
+          "type": "entity",
+          "id": "physical_copy"
+        },
+        "kind": "entity",
+        "columns": [
+          {
+            "name": "copy_id",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": "copy_id",
+            "description": "Unique barcode or physical-copy identifier."
+          },
+          {
+            "name": "condition",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": "condition",
+            "description": "Current physical condition and collection status."
+          },
+          {
+            "name": "shelf_location",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": "shelf_location",
+            "description": "Current shelf location."
+          },
+          {
+            "name": "book_isbn",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": null,
+            "description": "ISBN of the represented book edition."
+          }
+        ],
+        "primary_key": [
+          "copy_id"
+        ],
+        "primary_key_name": "pk_physical_copies",
+        "foreign_keys": [
+          {
+            "name": "fk_physical_copies_books",
+            "columns": [
+              "book_isbn"
+            ],
+            "ref_table": "books",
+            "ref_columns": [
+              "isbn"
+            ],
+            "on_delete": "RESTRICT",
+            "on_update": "CASCADE",
+            "relationship": "book_physical_copy"
+          }
+        ],
+        "unique_constraints": [],
+        "check_constraints": [
+          {
+            "name": "ck_physical_copies_copy_id_not_blank",
+            "expression": "length(trim(copy_id)) > 0",
+            "description": "Copy identifier cannot be blank."
+          },
+          {
+            "name": "ck_physical_copies_condition",
+            "expression": "condition IN ('good','damaged','under_repair','lost','withdrawn')",
+            "description": "Condition is a permitted physical-copy condition."
+          },
+          {
+            "name": "ck_physical_copies_shelf_location_not_blank",
+            "expression": "length(trim(shelf_location)) > 0",
+            "description": "Shelf location cannot be blank."
+          }
+        ],
+        "indexes": [
+          {
+            "name": "ix_physical_copies_book_isbn",
+            "columns": [
+              "book_isbn"
+            ],
+            "unique": false,
+            "purpose": "Supports book-to-copy lookup and available-copies reporting."
+          },
+          {
+            "name": "ix_physical_copies_condition",
+            "columns": [
+              "condition"
+            ],
+            "unique": false,
+            "purpose": "Supports availability validation and collection-status reporting."
+          }
+        ]
+      },
+      {
+        "name": "members",
+        "description": "Library members, including retained non-identifying IDs after anonymization.",
+        "source": {
+          "type": "entity",
+          "id": "member"
+        },
+        "kind": "entity",
+        "columns": [
+          {
+            "name": "member_id",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": "member_id",
+            "description": "Application-generated permanent UUID identifier."
+          },
+          {
+            "name": "member_name",
+            "data_type": "TEXT",
+            "nullable": true,
+            "default": null,
+            "identity": false,
+            "source_attribute": "member_name",
+            "description": "Member name, null after anonymization."
+          },
+          {
+            "name": "email",
+            "data_type": "TEXT",
+            "nullable": true,
+            "default": null,
+            "identity": false,
+            "source_attribute": "email",
+            "description": "Optional unique email address."
+          },
+          {
+            "name": "phone_number",
+            "data_type": "TEXT",
+            "nullable": true,
+            "default": null,
+            "identity": false,
+            "source_attribute": "phone_number",
+            "description": "Optional telephone number."
+          },
+          {
+            "name": "account_status",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": "'active'",
+            "identity": false,
+            "source_attribute": "account_status",
+            "description": "Active or inactive account status."
+          },
+          {
+            "name": "account_closed_date",
+            "data_type": "TEXT",
+            "nullable": true,
+            "default": null,
+            "identity": false,
+            "source_attribute": "account_closed_date",
+            "description": "ISO-8601 account closure date."
+          },
+          {
+            "name": "anonymized_at",
+            "data_type": "TEXT",
+            "nullable": true,
+            "default": null,
+            "identity": false,
+            "source_attribute": "anonymized_at",
+            "description": "ISO-8601 timestamp of anonymization."
+          }
+        ],
+        "primary_key": [
+          "member_id"
+        ],
+        "primary_key_name": "pk_members",
+        "foreign_keys": [],
+        "unique_constraints": [
+          {
+            "name": "uq_members_email",
+            "columns": [
+              "email"
+            ]
+          }
+        ],
+        "check_constraints": [
+          {
+            "name": "ck_members_account_status",
+            "expression": "account_status IN ('active','inactive')",
+            "description": "Account status is active or inactive."
+          },
+          {
+            "name": "ck_members_closure_state",
+            "expression": "(account_status = 'active' AND account_closed_date IS NULL) OR (account_status = 'inactive' AND account_closed_date IS NOT NULL)",
+            "description": "Inactive accounts require a closure date; active accounts do not have one."
+          },
+          {
+            "name": "ck_members_anonymized_contact_data",
+            "expression": "anonymized_at IS NULL OR (member_name IS NULL AND email IS NULL AND phone_number IS NULL AND account_status = 'inactive')",
+            "description": "Anonymized members retain no direct contact data and are inactive."
+          }
+        ],
+        "indexes": [
+          {
+            "name": "ix_members_account_status",
+            "columns": [
+              "account_status",
+              "account_closed_date"
+            ],
+            "unique": false,
+            "purpose": "Supports inactive-member retention processing."
+          }
+        ]
+      },
+      {
+        "name": "borrowing_records",
+        "description": "Retained loan records for individual physical copies.",
+        "source": {
+          "type": "entity",
+          "id": "borrowing_record"
+        },
+        "kind": "entity",
+        "columns": [
+          {
+            "name": "borrowing_record_id",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": "borrowing_record_id",
+            "description": "Application-generated UUID loan identifier."
+          },
+          {
+            "name": "borrowing_date",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": "borrowing_date",
+            "description": "ISO-8601 borrowing date."
+          },
+          {
+            "name": "due_date",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": "due_date",
+            "description": "Stored ISO-8601 due date."
+          },
+          {
+            "name": "return_date",
+            "data_type": "TEXT",
+            "nullable": true,
+            "default": null,
+            "identity": false,
+            "source_attribute": "return_date",
+            "description": "ISO-8601 actual return date."
+          },
+          {
+            "name": "status",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": "'active'",
+            "identity": false,
+            "source_attribute": "status",
+            "description": "Current loan status."
+          },
+          {
+            "name": "voided_at",
+            "data_type": "TEXT",
+            "nullable": true,
+            "default": null,
+            "identity": false,
+            "source_attribute": "voided_at",
+            "description": "ISO-8601 void timestamp."
+          },
+          {
+            "name": "voided_by_username",
+            "data_type": "TEXT",
+            "nullable": true,
+            "default": null,
+            "identity": false,
+            "source_attribute": "voided_by_username",
+            "description": "Windows username of voiding Librarian."
+          },
+          {
+            "name": "void_reason",
+            "data_type": "TEXT",
+            "nullable": true,
+            "default": null,
+            "identity": false,
+            "source_attribute": "void_reason",
+            "description": "Reason for voiding."
+          },
+          {
+            "name": "member_id",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": null,
+            "description": "Permanent borrower member identifier."
+          },
+          {
+            "name": "copy_id",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": null,
+            "description": "Loaned physical-copy identifier."
+          }
+        ],
+        "primary_key": [
+          "borrowing_record_id"
+        ],
+        "primary_key_name": "pk_borrowing_records",
+        "foreign_keys": [
+          {
+            "name": "fk_borrowing_records_members",
+            "columns": [
+              "member_id"
+            ],
+            "ref_table": "members",
+            "ref_columns": [
+              "member_id"
+            ],
+            "on_delete": "RESTRICT",
+            "on_update": "CASCADE",
+            "relationship": "member_borrowing_record"
+          },
+          {
+            "name": "fk_borrowing_records_physical_copies",
+            "columns": [
+              "copy_id"
+            ],
+            "ref_table": "physical_copies",
+            "ref_columns": [
+              "copy_id"
+            ],
+            "on_delete": "RESTRICT",
+            "on_update": "CASCADE",
+            "relationship": "physical_copy_borrowing_record"
+          }
+        ],
+        "unique_constraints": [],
+        "check_constraints": [
+          {
+            "name": "ck_borrowing_records_status",
+            "expression": "status IN ('active','returned','lost','voided')",
+            "description": "Status is a permitted borrowing status."
+          },
+          {
+            "name": "ck_borrowing_records_due_date",
+            "expression": "due_date >= borrowing_date",
+            "description": "Due date cannot precede borrowing date."
+          },
+          {
+            "name": "ck_borrowing_records_return_date",
+            "expression": "return_date IS NULL OR return_date >= borrowing_date",
+            "description": "Return date cannot precede borrowing date."
+          },
+          {
+            "name": "ck_borrowing_records_return_status",
+            "expression": "(status = 'returned' AND return_date IS NOT NULL) OR (status IN ('active','lost') AND return_date IS NULL) OR status = 'voided'",
+            "description": "Returned records require a return date; active and lost records prohibit one; voided records retain any existing return date."
+          },
+          {
+            "name": "ck_borrowing_records_void_metadata",
+            "expression": "(status = 'voided' AND voided_at IS NOT NULL AND length(trim(voided_by_username)) > 0 AND length(trim(void_reason)) > 0) OR (status <> 'voided' AND voided_at IS NULL AND voided_by_username IS NULL AND void_reason IS NULL)",
+            "description": "Only voided records contain complete void metadata."
+          }
+        ],
+        "indexes": [
+          {
+            "name": "uq_borrowing_records_active_copy",
+            "columns": [
+              "copy_id"
+            ],
+            "unique": true,
+            "purpose": "Partial unique index WHERE status = 'active'; prevents more than one active loan per copy."
+          },
+          {
+            "name": "ix_borrowing_records_member_status",
+            "columns": [
+              "member_id",
+              "status",
+              "borrowing_date"
+            ],
+            "unique": false,
+            "purpose": "Supports member current and historical loan views and active-loan validation."
+          },
+          {
+            "name": "ix_borrowing_records_status_due_date",
+            "columns": [
+              "status",
+              "due_date"
+            ],
+            "unique": false,
+            "purpose": "Supports current-loan and overdue reports."
+          },
+          {
+            "name": "ix_borrowing_records_borrowing_date",
+            "columns": [
+              "borrowing_date"
+            ],
+            "unique": false,
+            "purpose": "Supports default borrowing-activity date filtering."
+          },
+          {
+            "name": "ix_borrowing_records_return_date",
+            "columns": [
+              "return_date"
+            ],
+            "unique": false,
+            "purpose": "Supports return-date activity filtering."
+          }
+        ]
+      },
+      {
+        "name": "damage_incidents",
+        "description": "Historical recorded damage incidents and required damage notes.",
+        "source": {
+          "type": "entity",
+          "id": "damage_incident"
+        },
+        "kind": "entity",
+        "columns": [
+          {
+            "name": "damage_incident_id",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": "damage_incident_id",
+            "description": "Application-generated UUID incident identifier."
+          },
+          {
+            "name": "damage_description",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": "damage_description",
+            "description": "Damage description."
+          },
+          {
+            "name": "discovery_date",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": "discovery_date",
+            "description": "ISO-8601 discovery date."
+          },
+          {
+            "name": "librarian_username",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": "librarian_username",
+            "description": "Windows username of recording Librarian."
+          },
+          {
+            "name": "copy_id",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": null,
+            "description": "Damaged physical copy."
+          },
+          {
+            "name": "borrowing_record_id",
+            "data_type": "TEXT",
+            "nullable": true,
+            "default": null,
+            "identity": false,
+            "source_attribute": null,
+            "description": "Optional loan during which damage was reported."
+          }
+        ],
+        "primary_key": [
+          "damage_incident_id"
+        ],
+        "primary_key_name": "pk_damage_incidents",
+        "foreign_keys": [
+          {
+            "name": "fk_damage_incidents_physical_copies",
+            "columns": [
+              "copy_id"
+            ],
+            "ref_table": "physical_copies",
+            "ref_columns": [
+              "copy_id"
+            ],
+            "on_delete": "RESTRICT",
+            "on_update": "CASCADE",
+            "relationship": "physical_copy_damage_incident"
+          },
+          {
+            "name": "fk_damage_incidents_borrowing_records",
+            "columns": [
+              "borrowing_record_id"
+            ],
+            "ref_table": "borrowing_records",
+            "ref_columns": [
+              "borrowing_record_id"
+            ],
+            "on_delete": "SET NULL",
+            "on_update": "CASCADE",
+            "relationship": "borrowing_record_damage_incident"
+          }
+        ],
+        "unique_constraints": [],
+        "check_constraints": [
+          {
+            "name": "ck_damage_incidents_description_not_blank",
+            "expression": "length(trim(damage_description)) > 0",
+            "description": "Damage description is required."
+          },
+          {
+            "name": "ck_damage_incidents_librarian_not_blank",
+            "expression": "length(trim(librarian_username)) > 0",
+            "description": "Librarian identity is required."
+          }
+        ],
+        "indexes": [
+          {
+            "name": "ix_damage_incidents_copy_date",
+            "columns": [
+              "copy_id",
+              "discovery_date"
+            ],
+            "unique": false,
+            "purpose": "Supports copy damage history and condition validation."
+          },
+          {
+            "name": "ix_damage_incidents_borrowing_record",
+            "columns": [
+              "borrowing_record_id"
+            ],
+            "unique": false,
+            "purpose": "Supports loan-context damage history."
+          }
+        ]
+      },
+      {
+        "name": "copy_recoveries",
+        "description": "Historical records of previously lost copies found and inspected.",
+        "source": {
+          "type": "entity",
+          "id": "copy_recovery"
+        },
+        "kind": "entity",
+        "columns": [
+          {
+            "name": "copy_recovery_id",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": "copy_recovery_id",
+            "description": "Application-generated UUID recovery identifier."
+          },
+          {
+            "name": "recovery_date",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": "recovery_date",
+            "description": "ISO-8601 recovery date."
+          },
+          {
+            "name": "condition_after_inspection",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": "condition_after_inspection",
+            "description": "Inspected recovery condition."
+          },
+          {
+            "name": "copy_id",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": null,
+            "description": "Recovered physical copy."
+          }
+        ],
+        "primary_key": [
+          "copy_recovery_id"
+        ],
+        "primary_key_name": "pk_copy_recoveries",
+        "foreign_keys": [
+          {
+            "name": "fk_copy_recoveries_physical_copies",
+            "columns": [
+              "copy_id"
+            ],
+            "ref_table": "physical_copies",
+            "ref_columns": [
+              "copy_id"
+            ],
+            "on_delete": "RESTRICT",
+            "on_update": "CASCADE",
+            "relationship": "physical_copy_copy_recovery"
+          }
+        ],
+        "unique_constraints": [],
+        "check_constraints": [
+          {
+            "name": "ck_copy_recoveries_condition",
+            "expression": "condition_after_inspection IN ('good','damaged','under_repair')",
+            "description": "Recovery inspection result is permitted."
+          }
+        ],
+        "indexes": [
+          {
+            "name": "ix_copy_recoveries_copy_date",
+            "columns": [
+              "copy_id",
+              "recovery_date"
+            ],
+            "unique": false,
+            "purpose": "Supports recovery-history review."
+          }
+        ]
+      },
+      {
+        "name": "audit_entries",
+        "description": "Immutable append-only logical audit trail.",
+        "source": {
+          "type": "entity",
+          "id": "audit_entry"
+        },
+        "kind": "entity",
+        "columns": [
+          {
+            "name": "audit_entry_id",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": "audit_entry_id",
+            "description": "Application-generated UUID audit identifier."
+          },
+          {
+            "name": "affected_entity_type",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": "affected_entity_type",
+            "description": "Affected entity type."
+          },
+          {
+            "name": "affected_record_id",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": "affected_record_id",
+            "description": "Affected record identifier."
+          },
+          {
+            "name": "operation_type",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": "operation_type",
+            "description": "Audited operation type."
+          },
+          {
+            "name": "changed_fields",
+            "data_type": "TEXT",
+            "nullable": true,
+            "default": null,
+            "identity": false,
+            "source_attribute": "changed_fields",
+            "description": "JSON text describing changed fields."
+          },
+          {
+            "name": "previous_values",
+            "data_type": "TEXT",
+            "nullable": true,
+            "default": null,
+            "identity": false,
+            "source_attribute": "previous_values",
+            "description": "JSON text containing prior values."
+          },
+          {
+            "name": "new_values",
+            "data_type": "TEXT",
+            "nullable": true,
+            "default": null,
+            "identity": false,
+            "source_attribute": "new_values",
+            "description": "JSON text containing new values."
+          },
+          {
+            "name": "occurred_at",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": "occurred_at",
+            "description": "ISO-8601 operation timestamp."
+          },
+          {
+            "name": "reason",
+            "data_type": "TEXT",
+            "nullable": true,
+            "default": null,
+            "identity": false,
+            "source_attribute": "reason",
+            "description": "Reason for sensitive action or correction."
+          },
+          {
+            "name": "actor_username",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": "actor_username",
+            "description": "Windows account username."
+          },
+          {
+            "name": "actor_role",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": "'Librarian'",
+            "identity": false,
+            "source_attribute": "actor_role",
+            "description": "Actor role."
+          }
+        ],
+        "primary_key": [
+          "audit_entry_id"
+        ],
+        "primary_key_name": "pk_audit_entries",
+        "foreign_keys": [],
+        "unique_constraints": [],
+        "check_constraints": [
+          {
+            "name": "ck_audit_entries_operation_type",
+            "expression": "operation_type IN ('create','edit','correction','loan','return','status_change','condition_change','deactivation','anonymization','void')",
+            "description": "Operation type is permitted."
+          },
+          {
+            "name": "ck_audit_entries_actor_role",
+            "expression": "actor_role = 'Librarian'",
+            "description": "The initial system supports only the Librarian role."
+          },
+          {
+            "name": "ck_audit_entries_actor_not_blank",
+            "expression": "length(trim(actor_username)) > 0",
+            "description": "Actor username is required."
+          },
+          {
+            "name": "ck_audit_entries_sensitive_reason",
+            "expression": "operation_type NOT IN ('correction','anonymization','void') OR (reason IS NOT NULL AND length(trim(reason)) > 0)",
+            "description": "Corrections, anonymization, and voiding require a reason."
+          }
+        ],
+        "indexes": [
+          {
+            "name": "ix_audit_entries_entity_record_time",
+            "columns": [
+              "affected_entity_type",
+              "affected_record_id",
+              "occurred_at"
+            ],
+            "unique": false,
+            "purpose": "Supports record audit-history retrieval."
+          },
+          {
+            "name": "ix_audit_entries_operation_time",
+            "columns": [
+              "operation_type",
+              "occurred_at"
+            ],
+            "unique": false,
+            "purpose": "Supports activity and status-change reporting."
+          }
+        ]
+      },
+      {
+        "name": "library_policies",
+        "description": "Current configurable library policy values.",
+        "source": {
+          "type": "entity",
+          "id": "library_policy"
+        },
+        "kind": "entity",
+        "columns": [
+          {
+            "name": "policy_id",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": "policy_id",
+            "description": "Application-generated UUID policy identifier."
+          },
+          {
+            "name": "loan_period_days",
+            "data_type": "INTEGER",
+            "nullable": false,
+            "default": "14",
+            "identity": false,
+            "source_attribute": "loan_period_days",
+            "description": "Standard calendar-day loan period."
+          },
+          {
+            "name": "maximum_active_loans",
+            "data_type": "INTEGER",
+            "nullable": false,
+            "default": "3",
+            "identity": false,
+            "source_attribute": "maximum_active_loans",
+            "description": "Maximum concurrent active loans per member."
+          },
+          {
+            "name": "anonymization_retention_years",
+            "data_type": "INTEGER",
+            "nullable": false,
+            "default": "2",
+            "identity": false,
+            "source_attribute": "anonymization_retention_years",
+            "description": "Inactive-account retention period before normal anonymization."
+          }
+        ],
+        "primary_key": [
+          "policy_id"
+        ],
+        "primary_key_name": "pk_library_policies",
+        "foreign_keys": [],
+        "unique_constraints": [],
+        "check_constraints": [
+          {
+            "name": "ck_library_policies_loan_period",
+            "expression": "loan_period_days > 0",
+            "description": "Loan period must be positive."
+          },
+          {
+            "name": "ck_library_policies_maximum_active_loans",
+            "expression": "maximum_active_loans > 0",
+            "description": "Active-loan limit must be positive."
+          },
+          {
+            "name": "ck_library_policies_anonymization_retention",
+            "expression": "anonymization_retention_years >= 0",
+            "description": "Retention period cannot be negative."
+          }
+        ],
+        "indexes": []
+      },
+      {
+        "name": "book_authors",
+        "description": "Associates books with their authors.",
+        "source": {
+          "type": "relationship",
+          "id": "book_author"
+        },
+        "kind": "junction",
+        "columns": [
+          {
+            "name": "book_isbn",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": null,
+            "description": "Associated book ISBN."
+          },
+          {
+            "name": "author_id",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": null,
+            "description": "Associated author identifier."
+          }
+        ],
+        "primary_key": [
+          "book_isbn",
+          "author_id"
+        ],
+        "primary_key_name": "pk_book_authors",
+        "foreign_keys": [
+          {
+            "name": "fk_book_authors_books",
+            "columns": [
+              "book_isbn"
+            ],
+            "ref_table": "books",
+            "ref_columns": [
+              "isbn"
+            ],
+            "on_delete": "RESTRICT",
+            "on_update": "CASCADE",
+            "relationship": "book_author"
+          },
+          {
+            "name": "fk_book_authors_authors",
+            "columns": [
+              "author_id"
+            ],
+            "ref_table": "authors",
+            "ref_columns": [
+              "author_id"
+            ],
+            "on_delete": "RESTRICT",
+            "on_update": "CASCADE",
+            "relationship": "book_author"
+          }
+        ],
+        "unique_constraints": [],
+        "check_constraints": [],
+        "indexes": [
+          {
+            "name": "ix_book_authors_author_id",
+            "columns": [
+              "author_id"
+            ],
+            "unique": false,
+            "purpose": "Supports author-to-book lookup."
+          }
+        ]
+      },
+      {
+        "name": "book_categories",
+        "description": "Associates books with catalog categories.",
+        "source": {
+          "type": "relationship",
+          "id": "book_category"
+        },
+        "kind": "junction",
+        "columns": [
+          {
+            "name": "book_isbn",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": null,
+            "description": "Associated book ISBN."
+          },
+          {
+            "name": "category_id",
+            "data_type": "TEXT",
+            "nullable": false,
+            "default": null,
+            "identity": false,
+            "source_attribute": null,
+            "description": "Associated category identifier."
+          }
+        ],
+        "primary_key": [
+          "book_isbn",
+          "category_id"
+        ],
+        "primary_key_name": "pk_book_categories",
+        "foreign_keys": [
+          {
+            "name": "fk_book_categories_books",
+            "columns": [
+              "book_isbn"
+            ],
+            "ref_table": "books",
+            "ref_columns": [
+              "isbn"
+            ],
+            "on_delete": "RESTRICT",
+            "on_update": "CASCADE",
+            "relationship": "book_category"
+          },
+          {
+            "name": "fk_book_categories_categories",
+            "columns": [
+              "category_id"
+            ],
+            "ref_table": "categories",
+            "ref_columns": [
+              "category_id"
+            ],
+            "on_delete": "RESTRICT",
+            "on_update": "CASCADE",
+            "relationship": "book_category"
+          }
+        ],
+        "unique_constraints": [],
+        "check_constraints": [],
+        "indexes": [
+          {
+            "name": "ix_book_categories_category_id",
+            "columns": [
+              "category_id"
+            ],
+            "unique": false,
+            "purpose": "Supports category-to-book lookup and available-copies reporting."
+          }
+        ]
+      }
+    ],
+    "functional_dependencies": [
+      {
+        "table": "books",
+        "determinant": [
+          "isbn"
+        ],
+        "dependent": [
+          "title",
+          "publisher",
+          "publication_year",
+          "edition",
+          "language",
+          "description"
+        ],
+        "note": "ISBN is the natural primary identifier for one edition."
+      },
+      {
+        "table": "authors",
+        "determinant": [
+          "author_id"
+        ],
+        "dependent": [
+          "author_name"
+        ],
+        "note": "Generated stable author identifier determines the recorded name."
+      },
+      {
+        "table": "categories",
+        "determinant": [
+          "category_id"
+        ],
+        "dependent": [
+          "category_name"
+        ],
+        "note": "Generated stable category identifier determines the name."
+      },
+      {
+        "table": "physical_copies",
+        "determinant": [
+          "copy_id"
+        ],
+        "dependent": [
+          "condition",
+          "shelf_location",
+          "book_isbn"
+        ],
+        "note": "Copy identifier determines current copy state and represented edition."
+      },
+      {
+        "table": "members",
+        "determinant": [
+          "member_id"
+        ],
+        "dependent": [
+          "member_name",
+          "email",
+          "phone_number",
+          "account_status",
+          "account_closed_date",
+          "anonymized_at"
+        ],
+        "note": "Permanent member identifier determines retained member state."
+      },
+      {
+        "table": "members",
+        "determinant": [
+          "email"
+        ],
+        "dependent": [
+          "member_id"
+        ],
+        "note": "Nullable unique email determines at most one member when present."
+      },
+      {
+        "table": "borrowing_records",
+        "determinant": [
+          "borrowing_record_id"
+        ],
+        "dependent": [
+          "borrowing_date",
+          "due_date",
+          "return_date",
+          "status",
+          "voided_at",
+          "voided_by_username",
+          "void_reason",
+          "member_id",
+          "copy_id"
+        ],
+        "note": "Borrowing-record identifier determines its retained transaction details."
+      },
+      {
+        "table": "damage_incidents",
+        "determinant": [
+          "damage_incident_id"
+        ],
+        "dependent": [
+          "damage_description",
+          "discovery_date",
+          "librarian_username",
+          "copy_id",
+          "borrowing_record_id"
+        ],
+        "note": "Damage incident identifier determines incident details."
+      },
+      {
+        "table": "copy_recoveries",
+        "determinant": [
+          "copy_recovery_id"
+        ],
+        "dependent": [
+          "recovery_date",
+          "condition_after_inspection",
+          "copy_id"
+        ],
+        "note": "Recovery identifier determines recovery details."
+      },
+      {
+        "table": "audit_entries",
+        "determinant": [
+          "audit_entry_id"
+        ],
+        "dependent": [
+          "affected_entity_type",
+          "affected_record_id",
+          "operation_type",
+          "changed_fields",
+          "previous_values",
+          "new_values",
+          "occurred_at",
+          "reason",
+          "actor_username",
+          "actor_role"
+        ],
+        "note": "Audit identifier determines immutable audit content."
+      },
+      {
+        "table": "library_policies",
+        "determinant": [
+          "policy_id"
+        ],
+        "dependent": [
+          "loan_period_days",
+          "maximum_active_loans",
+          "anonymization_retention_years"
+        ],
+        "note": "Policy identifier determines its configured values."
+      }
+    ],
+    "denormalizations": []
+  },
+  "business_rules": [
+    {
+      "id": "isbn_identifies_edition",
+      "description": "ISBN uniquely identifies a specific Book edition; different editions of the same title may have different ISBNs.",
+      "source": "requirement",
+      "applies_to": [
+        "book"
+      ],
+      "enforcement": {
+        "mechanism": "schema",
+        "implemented_by": [
+          "pk_books",
+          "ck_books_isbn_not_blank"
+        ],
+        "note": "ISBN is the book primary key."
+      }
+    },
+    {
+      "id": "book_information_availability",
+      "description": "ISBN and title are required. Author and category information must be recorded whenever available. Publisher, publication year, language, and description may be absent when unavailable.",
+      "source": "requirement",
+      "applies_to": [
+        "book",
+        "book_author",
+        "book_category"
+      ],
+      "enforcement": {
+        "mechanism": "application",
+        "implemented_by": [
+          "books.title",
+          "book_authors",
+          "book_categories"
+        ],
+        "note": "Required book attributes are schema-enforced; recording author/category whenever information is available depends on external catalog information."
+      }
+    },
+    {
+      "id": "copy_identity_and_condition",
+      "description": "Each Physical Copy must have a unique copy ID or barcode, a condition, and a shelf location. Multiple Physical Copies of the same Book ISBN are allowed.",
+      "source": "requirement",
+      "applies_to": [
+        "physical_copy",
+        "book_physical_copy"
+      ],
+      "enforcement": {
+        "mechanism": "schema",
+        "implemented_by": [
+          "pk_physical_copies",
+          "ck_physical_copies_condition",
+          "ck_physical_copies_shelf_location_not_blank",
+          "fk_physical_copies_books"
+        ],
+        "note": "Copy identity, condition, shelf location, and edition relationship are enforced."
+      }
+    },
+    {
+      "id": "member_identity_and_email_uniqueness",
+      "description": "Each Member has a unique automatically generated Member ID. Email is optional, but an email address must be unique when present in accordance with the eventual anonymization policy.",
+      "source": "requirement",
+      "applies_to": [
+        "member"
+      ],
+      "enforcement": {
+        "mechanism": "schema",
+        "implemented_by": [
+          "pk_members",
+          "uq_members_email"
+        ],
+        "note": "Optional non-null email values are unique; anonymization clears email."
+      }
+    },
+    {
+      "id": "validate_new_catalog_and_member_identifiers",
+      "description": "ISBN, Physical Copy identity, Member ID, and applicable Member email uniqueness constraints must be validated when new Books, Physical Copies, or Members are added.",
+      "source": "requirement",
+      "applies_to": [
+        "book",
+        "physical_copy",
+        "member"
+      ],
+      "enforcement": {
+        "mechanism": "schema",
+        "implemented_by": [
+          "pk_books",
+          "pk_physical_copies",
+          "pk_members",
+          "uq_members_email"
+        ],
+        "note": "Primary and unique constraints validate identifiers on insertion."
+      }
+    },
+    {
+      "id": "one_borrowing_record_per_loaned_copy",
+      "description": "Every Physical Copy borrowed by a Member requires a separate Borrowing Record, including when multiple copies are borrowed at the same time. A separate borrowing transaction grouping entity is not required.",
+      "source": "requirement",
+      "applies_to": [
+        "borrowing_record",
+        "member_borrowing_record",
+        "physical_copy_borrowing_record"
+      ],
+      "enforcement": {
+        "mechanism": "schema",
+        "implemented_by": [
+          "pk_borrowing_records",
+          "fk_borrowing_records_members",
+          "fk_borrowing_records_physical_copies"
+        ],
+        "note": "Each record references exactly one member and one copy."
+      }
+    },
+    {
+      "id": "one_active_loan_per_copy",
+      "description": "A Physical Copy may appear in multiple historical Borrowing Records but must not have more than one active Borrowing Record at the same time.",
+      "source": "requirement",
+      "applies_to": [
+        "physical_copy",
+        "borrowing_record",
+        "physical_copy_borrowing_record"
+      ],
+      "enforcement": {
+        "mechanism": "schema",
+        "implemented_by": [
+          "uq_borrowing_records_active_copy"
+        ],
+        "note": "A partial unique index on copy_id where status is active is generated."
+      }
+    },
+    {
+      "id": "availability_is_derived",
+      "description": "Physical Copy availability must be derived from copy condition and active Borrowing Records and must not be stored as a separately editable value.",
+      "source": "requirement",
+      "applies_to": [
+        "physical_copy",
+        "physical_copy_borrowing_record"
+      ],
+      "enforcement": {
+        "mechanism": "application",
+        "implemented_by": [
+          "physical_copies.condition",
+          "uq_borrowing_records_active_copy"
+        ],
+        "note": "Availability is calculated by queries/views from condition and absence of active loans; no availability column exists."
+      }
+    },
+    {
+      "id": "copy_loan_eligibility",
+      "description": "A Physical Copy in good condition is available only when it has no active Borrowing Record. Copies that are damaged, under_repair, lost, or withdrawn are unavailable for new loans. The Librarian may create an active Borrowing Record only for an available Physical Copy.",
+      "source": "requirement",
+      "applies_to": [
+        "physical_copy",
+        "borrowing_record"
+      ],
+      "enforcement": {
+        "mechanism": "trigger",
+        "implemented_by": [],
+        "note": "A cross-table insert/update trigger rejects active loans unless the copy is good and has no active loan."
+      }
+    },
+    {
+      "id": "repair_recovery_and_withdrawal_rules",
+      "description": "A repaired copy must be inspected by the Librarian and changed to good before becoming available. A lost copy may be restored only after being found, inspected, and confirmed usable. A recovered copy confirmed good may become available only when it has no active loan; one found damaged must become damaged or under_repair and remain unavailable. A withdrawn copy is permanently removed from the collection and must never be available.",
+      "source": "requirement",
+      "applies_to": [
+        "physical_copy",
+        "copy_recovery",
+        "physical_copy_copy_recovery"
+      ],
+      "enforcement": {
+        "mechanism": "trigger",
+        "implemented_by": [],
+        "note": "Condition-transition triggers enforce recovery history, prohibit withdrawn-copy restoration, and require inspection workflow."
+      }
+    },
+    {
+      "id": "damage_incident_and_note_required",
+      "description": "A damage note is required whenever a Physical Copy is marked damaged or under_repair. It must include damage description, discovery date, and Librarian identity. Damage may be reported during an active loan without making the copy available; formal condition update occurs when confirmed by the Librarian, normally upon return or inspection.",
+      "source": "requirement",
+      "applies_to": [
+        "physical_copy",
+        "damage_incident",
+        "physical_copy_damage_incident",
+        "borrowing_record_damage_incident"
+      ],
+      "enforcement": {
+        "mechanism": "trigger",
+        "implemented_by": [],
+        "note": "Cross-table triggers require a matching damage incident when a copy becomes damaged or under_repair and preserve active-loan availability semantics."
+      }
+    },
+    {
+      "id": "atomic_loan_return_lost_and_damaged_return",
+      "description": "Loan and return processing must each be atomic: the Borrowing Record must be successfully created before a copy becomes unavailable, and successfully updated before a copy becomes available; failures roll back the entire operation. Marking a loan and copy lost, and processing a damaged return by returning the loan and setting the copy to damaged or under_repair, must also occur atomically.",
+      "source": "requirement",
+      "applies_to": [
+        "borrowing_record",
+        "physical_copy"
+      ],
+      "enforcement": {
+        "mechanism": "application",
+        "implemented_by": [],
+        "note": "The Librarian application performs these multi-statement workflows in BEGIN IMMEDIATE transactions and rolls back on failure."
+      }
+    },
+    {
+      "id": "loan_policy_and_due_date",
+      "description": "The standard loan period is 14 calendar days from borrowing date. Due date must be automatically calculated and stored when a Borrowing Record is created. The loan period is configurable by the Librarian, and the Librarian may adjust a due date for an approved exceptional extension.",
+      "source": "requirement",
+      "applies_to": [
+        "borrowing_record",
+        "library_policy"
+      ],
+      "enforcement": {
+        "mechanism": "application",
+        "implemented_by": [
+          "library_policies.loan_period_days",
+          "ck_library_policies_loan_period",
+          "ck_borrowing_records_due_date"
+        ],
+        "note": "Application reads current policy, calculates due date on creation, and audits approved extensions."
+      }
+    },
+    {
+      "id": "overdue_is_derived",
+      "description": "A Borrowing Record is overdue only when the current date is later than due date and the book has not been returned. Overdue status is automatically derived and cannot be manually assigned.",
+      "source": "requirement",
+      "applies_to": [
+        "borrowing_record"
+      ],
+      "enforcement": {
+        "mechanism": "application",
+        "implemented_by": [
+          "borrowing_records.status",
+          "borrowing_records.due_date"
+        ],
+        "note": "Reports/views calculate overdue as status='active' and date('now') > due_date; no stored overdue attribute exists."
+      }
+    },
+    {
+      "id": "active_loan_limit",
+      "description": "A Member may have multiple active Borrowing Records but may borrow at most three Physical Copies at a time. Each active Physical Copy loan counts once. The limit is configurable by the Librarian; returned, lost, and voided records do not count; borrowing beyond the configured limit is prevented.",
+      "source": "requirement",
+      "applies_to": [
+        "member",
+        "borrowing_record",
+        "library_policy"
+      ],
+      "enforcement": {
+        "mechanism": "trigger",
+        "implemented_by": [],
+        "note": "Loan trigger counts active records for the member and compares against the single current library-policy value."
+      }
+    },
+    {
+      "id": "borrowing_date_validation",
+      "description": "Borrowing date cannot be in the future. Due date must be on or after borrowing date. Return date cannot be earlier than borrowing date. Active and lost Borrowing Records require a null return date, while returned records require a non-null return date on or after borrowing date. These rules are validated on creation and update.",
+      "source": "requirement",
+      "applies_to": [
+        "borrowing_record"
+      ],
+      "enforcement": {
+        "mechanism": "trigger",
+        "implemented_by": [
+          "ck_borrowing_records_due_date",
+          "ck_borrowing_records_return_date",
+          "ck_borrowing_records_return_status"
+        ],
+        "note": "Schema enforces row-local date/status rules; trigger rejects future borrowing dates."
+      }
+    },
+    {
+      "id": "voided_borrowing_record_rules",
+      "description": "A voided Borrowing Record represents a transaction created entirely by mistake and is distinct from returned or lost loans. It retains member, copy, original borrowing date, original due date, any return date, and audit history. It requires a Librarian reason, voiding timestamp, and Librarian identity; it is never permanently deleted.",
+      "source": "requirement",
+      "applies_to": [
+        "borrowing_record",
+        "audit_entry"
+      ],
+      "enforcement": {
+        "mechanism": "schema",
+        "implemented_by": [
+          "ck_borrowing_records_void_metadata",
+          "ck_borrowing_records_return_status"
+        ],
+        "note": "Voided records require complete void metadata and retain all original loan fields."
+      }
+    },
+    {
+      "id": "void_exclusion_and_copy_release",
+      "description": "Voided Borrowing Records are excluded from active loans, current-loan lists, overdue reports, copy-availability calculations, Member active-loan limits, and normal borrowing-activity totals, but remain historically accessible and separately reportable. Voiding releases a copy for borrowing only when it is otherwise good and has no other active Borrowing Record.",
+      "source": "requirement",
+      "applies_to": [
+        "borrowing_record",
+        "physical_copy"
+      ],
+      "enforcement": {
+        "mechanism": "application",
+        "implemented_by": [
+          "uq_borrowing_records_active_copy",
+          "borrowing_records.status",
+          "physical_copies.condition"
+        ],
+        "note": "Queries exclude voided status; transactional void workflow recalculates derived availability."
+      }
+    },
+    {
+      "id": "correction_and_status_history",
+      "description": "A genuine Borrowing Record must not be voided merely to correct an error. Corrections must preserve original audit history, changed fields, old and new values, correction timestamp, Librarian identity, and reason. Legitimate status changes are distinct from corrections. Normal loan, return, and lost status changes preserve transaction history.",
+      "source": "requirement",
+      "applies_to": [
+        "borrowing_record",
+        "audit_entry"
+      ],
+      "enforcement": {
+        "mechanism": "trigger",
+        "implemented_by": [],
+        "note": "Controlled update triggers require corresponding immutable correction or status-change audit entries with reason where required."
+      }
+    },
+    {
+      "id": "previously_lost_book_return",
+      "description": "If a Member returns a previously lost book, its Borrowing Record may be changed to returned with the actual return date while retaining prior lost status and history in the audit trail. Independently finding a lost Physical Copy must not automatically change the original lost Borrowing Record to returned.",
+      "source": "requirement",
+      "applies_to": [
+        "borrowing_record",
+        "physical_copy",
+        "copy_recovery",
+        "audit_entry"
+      ],
+      "enforcement": {
+        "mechanism": "trigger",
+        "implemented_by": [],
+        "note": "Transition trigger permits lost-to-returned only with audit history; recovery inserts do not alter borrowing records."
+      }
+    },
+    {
+      "id": "inactive_member_rules",
+      "description": "When a Member leaves, the account must be marked inactive rather than deleted. Inactive Members cannot borrow additional books. Historical Borrowing Records remain intact when an account is closed or anonymized.",
+      "source": "requirement",
+      "applies_to": [
+        "member",
+        "borrowing_record"
+      ],
+      "enforcement": {
+        "mechanism": "trigger",
+        "implemented_by": [
+          "fk_borrowing_records_members"
+        ],
+        "note": "Loan trigger rejects active-loan creation for inactive members; restrictive FK preserves history."
+      }
+    },
+    {
+      "id": "member_anonymization_policy",
+      "description": "Inactive Member personal information should by default be anonymized two years after account closure when there are no active loans, outstanding obligations, or legitimate legal or auditing requirements to retain identifiable information. The retention period is configurable by the Librarian. Name, email, and phone must be anonymized or deleted when no longer necessary, while Member ID remains permanently as a non-identifying reference.",
+      "source": "requirement",
+      "applies_to": [
+        "member",
+        "library_policy",
+        "borrowing_record"
+      ],
+      "enforcement": {
+        "mechanism": "application",
+        "implemented_by": [
+          "ck_members_anonymized_contact_data",
+          "library_policies.anonymization_retention_years"
+        ],
+        "note": "Retention eligibility requires time, active-loan, obligation, and legal-retention assessment; schema ensures anonymized contact data are cleared."
+      }
+    },
+    {
+      "id": "anonymization_audit_and_history_integrity",
+      "description": "Anonymization must be approved or performed only by the Librarian and recorded in the append-only audit trail with Member ID, timestamp, Librarian identity, and reason. It must not delete Borrowing Records, break historical relationships, compromise integrity, or prevent statistical reporting.",
+      "source": "requirement",
+      "applies_to": [
+        "member",
+        "borrowing_record",
+        "audit_entry"
+      ],
+      "enforcement": {
+        "mechanism": "trigger",
+        "implemented_by": [
+          "fk_borrowing_records_members"
+        ],
+        "note": "Anonymization trigger requires a corresponding audit action; restrictive foreign key preserves loan history."
+      }
+    },
+    {
+      "id": "append_only_audit_trail",
+      "description": "Audit entries are append-only and cannot be permanently edited or deleted through the application. The audit trail records creation and editing of Books, Physical Copies, and Members; borrowing and return transactions; loan status changes; copy condition changes and damage notes; Member deactivation and anonymization; corrections; and voiding.",
+      "source": "requirement",
+      "applies_to": [
+        "audit_entry",
+        "book",
+        "physical_copy",
+        "member",
+        "borrowing_record",
+        "damage_incident"
+      ],
+      "enforcement": {
+        "mechanism": "trigger",
+        "implemented_by": [
+          "pk_audit_entries"
+        ],
+        "note": "BEFORE UPDATE and BEFORE DELETE triggers abort changes to audit entries; application and triggers insert audit rows."
+      }
+    },
+    {
+      "id": "librarian_access_and_privacy",
+      "description": "The initial system has one authorized role, Librarian, authenticated through the Windows user account and file-system permissions rather than application login. Only the Librarian may view or export Member names, email addresses, and contact details; correct Borrowing Records; perform or approve anonymization; and access reports containing Member personal information.",
+      "source": "requirement",
+      "applies_to": [
+        "member",
+        "borrowing_record",
+        "audit_entry"
+      ],
+      "enforcement": {
+        "mechanism": "application",
+        "implemented_by": [],
+        "note": "SQLite has no users or row-level security; Windows account controls and the Librarian application restrict personal-data display, export, corrections, and anonymization."
+      }
+    },
+    {
+      "id": "file_and_backup_protection",
+      "description": "The database file and backups must be protected against unauthorized access because they contain Member personal information. Concurrent editing of a shared database file from multiple devices is not supported unless the system is upgraded.",
+      "source": "requirement",
+      "applies_to": [
+        "member",
+        "audit_entry"
+      ],
+      "enforcement": {
+        "mechanism": "application",
+        "implemented_by": [],
+        "note": "Windows NTFS permissions, device encryption, and protected backups are operational controls outside SQLite schema."
+      }
+    },
+    {
+      "id": "single_librarian_access_scope",
+      "description": "Initially, the database is accessed and edited only by the single Librarian on one primary computer. Simultaneous multi-user access, concurrent multi-device editing, and automated external imports are not required. Future multiple-user or remote access requires proper authentication and role-based permissions.",
+      "source": "requirement",
+      "applies_to": [
+        "audit_entry"
+      ],
+      "enforcement": {
+        "mechanism": "application",
+        "implemented_by": [],
+        "note": "Deployment restricts file access to one Librarian workstation; SQLite single-writer behavior supports this scope."
+      }
+    },
+    {
+      "id": "required_operational_reports",
+      "description": "The system provides searchable Book and copy availability access; quick access to Borrowing Records and due/return dates; Member current and historical borrowing views; overdue-loans, current-loans, available-copies, Member-history, voided-transactions, and borrowing-activity reports. Reports support sorting, filtering, CSV export, and Excel export; simple tables and searchable lists are sufficient and complex charts are not required.",
+      "source": "requirement",
+      "applies_to": [
+        "book",
+        "physical_copy",
+        "member",
+        "borrowing_record",
+        "category"
+      ],
+      "enforcement": {
+        "mechanism": "application",
+        "implemented_by": [
+          "ix_books_title",
+          "ix_physical_copies_book_isbn",
+          "ix_borrowing_records_member_status",
+          "ix_borrowing_records_status_due_date"
+        ],
+        "note": "Application views/queries provide searchable operational reports and export."
+      }
+    },
+    {
+      "id": "report_content_rules",
+      "description": "Overdue report includes title, copy ID, Member name, email, due date, and calculated days overdue. Current-loans report includes title, copy ID, Member name, borrowing date, and due date. Available-copies report includes title, ISBN, category, copy ID, and shelf location. Member-history report includes titles, borrowing dates, due dates, return dates, and statuses. Optional contact details appear only when available.",
+      "source": "requirement",
+      "applies_to": [
+        "book",
+        "category",
+        "physical_copy",
+        "member",
+        "borrowing_record"
+      ],
+      "enforcement": {
+        "mechanism": "application",
+        "implemented_by": [
+          "books",
+          "book_categories",
+          "categories",
+          "physical_copies",
+          "members",
+          "borrowing_records"
+        ],
+        "note": "Report joins calculate required report columns and only display optional contact values when non-null."
+      }
+    },
+    {
+      "id": "borrowing_activity_reporting",
+      "description": "Borrowing-activity reporting provides summary counts of loans created, returned, marked lost, and voided during a selected period, plus detailed Borrowing Record rows containing record ID, title, copy ID, Member ID, Member name where available, borrowing date, due date, return date, and current status. The Librarian chooses a date range and filtering by borrowing date, return or status-change date, or both; borrowing date is the default. Voided transactions are separately shown and excluded from normal totals.",
+      "source": "requirement",
+      "applies_to": [
+        "borrowing_record",
+        "member",
+        "physical_copy",
+        "book",
+        "audit_entry"
+      ],
+      "enforcement": {
+        "mechanism": "application",
+        "implemented_by": [
+          "ix_borrowing_records_borrowing_date",
+          "ix_borrowing_records_return_date",
+          "ix_audit_entries_operation_time"
+        ],
+        "note": "Application combines loan records and audit status-change timestamps for selectable activity filtering and separate void reporting."
+      }
+    },
+    {
+      "id": "retention_and_growth_expectations",
+      "description": "Historical Borrowing Records are retained for reporting and auditing without automatic deletion. Retention is configurable by library policy, and older records may be eligible for archiving or anonymization where necessary. Initial total volume is expected to be fewer than 500 records, with planning estimates of about 20 new Book titles, 30 Physical Copies, 10 to 20 Members, and 100 to 150 Borrowing Records per year; these are not hard limits, and reasonable future growth must be supported without redesign.",
+      "source": "requirement",
+      "applies_to": [
+        "book",
+        "physical_copy",
+        "member",
+        "borrowing_record",
+        "library_policy"
+      ],
+      "enforcement": {
+        "mechanism": "application",
+        "implemented_by": [
+          "library_policies.anonymization_retention_years",
+          "fk_borrowing_records_members",
+          "fk_borrowing_records_physical_copies"
+        ],
+        "note": "No automatic deletion is implemented; policy-driven archival/anonymization is an application process."
+      }
+    },
+    {
+      "id": "preferred_database_platform",
+      "description": "SQLite is the preferred database platform.",
+      "source": "requirement",
+      "applies_to": [],
+      "enforcement": {
+        "mechanism": "schema",
+        "implemented_by": [
+          "pk_books"
+        ],
+        "note": "The physical design uses SQLite-compatible affinities, checks, foreign keys, and partial indexes."
+      }
+    },
+    {
+      "id": "catalog_search_and_available_copy_count",
+      "description": "Book catalog search must support filtering by title, ISBN, authors, and categories. Each search result must show the number of currently available Physical Copies for the Book edition.",
+      "source": "requirement",
+      "applies_to": [
+        "book",
+        "author",
+        "category",
+        "physical_copy",
+        "borrowing_record",
+        "book_author",
+        "book_category"
+      ],
+      "enforcement": {
+        "mechanism": "application",
+        "implemented_by": [
+          "ix_books_title",
+          "pk_books",
+          "ix_authors_author_name",
+          "ix_categories_category_name",
+          "ix_book_authors_author_id",
+          "ix_book_categories_category_id",
+          "ix_physical_copies_book_isbn",
+          "ix_physical_copies_condition",
+          "uq_borrowing_records_active_copy"
+        ],
+        "note": "The catalog search query joins Books to Authors and Categories through the existing junction tables and aggregates good-condition Physical Copies that have no active Borrowing Record. Results are grouped by Book ISBN so multiple matching associations do not duplicate a book result."
+      }
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "A1",
+      "text": "A single Library Policy configuration is maintained for the library and contains the currently applicable loan period, active-loan limit, and anonymization retention period.",
+      "rationale": "The requirements state that these values are configurable by the Librarian but do not define policy versioning or multiple policy scopes.",
+      "related_to": [
+        "library_policy",
+        "borrowing_record",
+        "member"
+      ]
+    },
+    {
+      "id": "A2",
+      "text": "Author and Category use generated stable identifiers because no natural unique author or category code was specified.",
+      "rationale": "Names alone may not uniquely identify authors or categories.",
+      "related_to": [
+        "author",
+        "category"
+      ]
+    },
+    {
+      "id": "A3",
+      "text": "Damage incidents and copy recoveries are retained as independent historical records because the requirements require records or information for damage and recovery history.",
+      "rationale": "This preserves multiple incidents and recovery events without using multi-valued attributes.",
+      "related_to": [
+        "damage_incident",
+        "copy_recovery",
+        "physical_copy"
+      ]
+    },
+    {
+      "id": "A1_b",
+      "text": "One current Library Policy row is maintained by the Librarian; policy version history is not modeled.",
+      "rationale": "The conceptual model specifies configurable values but no policy effective dates or versioning.",
+      "related_to": []
+    },
+    {
+      "id": "A2_b",
+      "text": "All conceptual UUID identifiers are generated by the trusted application and stored as canonical TEXT values.",
+      "rationale": "SQLite has no native UUID type.",
+      "related_to": []
+    },
+    {
+      "id": "A3_b",
+      "text": "Dates use YYYY-MM-DD TEXT and timestamps use UTC ISO-8601 TEXT in YYYY-MM-DDTHH:MM:SSZ form.",
+      "rationale": "Consistent lexicographic ordering supports SQLite comparison and date-range reporting.",
+      "related_to": []
+    },
+    {
+      "id": "A4",
+      "text": "Anonymization sets member_name, email, and phone_number to NULL, permitting a former email address to be reused.",
+      "rationale": "This resolves the open anonymization questions while preserving permanent member IDs and nullable-email uniqueness.",
+      "related_to": []
+    },
+    {
+      "id": "A5",
+      "text": "The partial unique index uq_borrowing_records_active_copy is created with WHERE status = 'active'.",
+      "rationale": "The JSON index shape has no predicate property, but the SQLite implementation requires this predicate.",
+      "related_to": []
+    },
+    {
+      "id": "A6",
+      "text": "The application enables and verifies PRAGMA foreign_keys = ON for every database connection.",
+      "rationale": "SQLite foreign keys are otherwise not enforced.",
+      "related_to": []
+    },
+    {
+      "id": "A7",
+      "text": "Catalog search calculates an available-copy count per Book ISBN at query time by counting Physical Copies in good condition that have no Borrowing Record with status active.",
+      "rationale": "Availability is already defined as a derived value and must not be stored as an editable column.",
+      "related_to": [
+        "book",
+        "physical_copy",
+        "borrowing_record"
+      ]
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "Q1",
+      "text": "When an inactive Member is anonymized, must member name, email, and phone number be set to null, replaced with generated non-identifying values, or replaced with a shared label such as \"Anonymized Member\"?",
+      "impact": "Determines the permitted values of anonymized Member attributes and how anonymized Members are displayed in history."
+    },
+    {
+      "id": "Q2",
+      "text": "May a former Member email address be reused by a new Member after the former Member has been anonymized, while retaining uniqueness for non-anonymized Member email addresses?",
+      "impact": "Determines the lifecycle of email uniqueness and the treatment of former email values after anonymization."
+    },
+    {
+      "id": "Q3",
+      "text": "Beyond retaining immutable Member IDs, how should anonymized Members appear in historical reports?",
+      "impact": "Determines report display behavior for historical loans and whether a non-identifying display label is required."
+    }
+  ],
+  "requirement_gaps": [
+    "When an inactive member is anonymized, must name, email, and phone be set to NULL, replaced by a non-identifying generated value, or replaced by a shared label such as \"Anonymized Member\"? In particular, may the former email address be reused by a newly registered member after anonymization, while preserving the requirement that non-anonymized member emails are unique?",
+    "The exact anonymized replacement values for an inactive Member's name, email address, and phone number are unspecified, including whether these values must be NULL, generated non-identifying values, or shared labels.",
+    "It is unresolved whether a former Member email address may be reused by a newly registered Member after the former Member has been anonymized while preserving uniqueness for non-anonymized Member email addresses.",
+    "It is unresolved how anonymized Members should be displayed in historical reports beyond retaining their immutable Member IDs."
+  ],
+  "meta": {
+    "generated_at": "2026-11-13T18:03:59+00:00",
+    "llm": {
+      "provider": "openai_compatible",
+      "model": "gpt-5.6-terra"
+    },
+    "stage_part": "4A",
+    "last_revision": 1,
+    "revised_at": "2026-11-13T20:43:42+00:00"
+  }
+}

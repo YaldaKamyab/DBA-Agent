@@ -1,0 +1,5737 @@
+{
+  "design_fingerprint": "2999ba3374da3ebb486ebea74475653bb8004bdbb21cab44ad2fe2400caa1eef",
+  "schema_sha256": "6bba3769deb4620f16b9bfec44a01b2f0eca2c103cbceebc372daa803d279243",
+  "dbms_id": "postgresql",
+  "generated_at": "2026-11-28T14:37:40+00:00",
+  "records": {
+    "branch": [
+      {
+        "branch_id": 1,
+        "name": "Northside Veterinary Clinic",
+        "address": "107 Willow Avenue, Brookfield",
+        "phone": "+12025551201",
+        "timezone": "Europe/Berlin",
+        "status": "setup"
+      },
+      {
+        "branch_id": 2,
+        "name": "Lakeside Veterinary Clinic",
+        "address": "114 Willow Avenue, Brookfield",
+        "phone": "+12025551202",
+        "timezone": "Europe/Berlin",
+        "status": "active"
+      },
+      {
+        "branch_id": 3,
+        "name": "Hillside Veterinary Clinic",
+        "address": "121 Willow Avenue, Brookfield",
+        "phone": "+12025551203",
+        "timezone": "Europe/Berlin",
+        "status": "inactive"
+      },
+      {
+        "branch_id": 4,
+        "name": "Central Veterinary Clinic",
+        "address": "128 Willow Avenue, Brookfield",
+        "phone": "+12025551204",
+        "timezone": "Europe/Berlin",
+        "status": "setup"
+      },
+      {
+        "branch_id": 5,
+        "name": "Riverside Veterinary Clinic",
+        "address": "135 Willow Avenue, Brookfield",
+        "phone": "+12025551205",
+        "timezone": "Europe/Berlin",
+        "status": "active"
+      },
+      {
+        "branch_id": 6,
+        "name": "Parkview Veterinary Clinic",
+        "address": "142 Willow Avenue, Brookfield",
+        "phone": "+12025551206",
+        "timezone": "Europe/Berlin",
+        "status": "inactive"
+      },
+      {
+        "branch_id": 7,
+        "name": "Westgate Veterinary Clinic",
+        "address": "149 Willow Avenue, Brookfield",
+        "phone": "+12025551207",
+        "timezone": "Europe/Berlin",
+        "status": "setup"
+      },
+      {
+        "branch_id": 8,
+        "name": "Oakwood Veterinary Clinic",
+        "address": "156 Willow Avenue, Brookfield",
+        "phone": "+12025551208",
+        "timezone": "Europe/Berlin",
+        "status": "active"
+      }
+    ],
+    "branch_hours": [
+      {
+        "branch_hours_id": 1,
+        "weekday": 6,
+        "opens_at": "08:00:00",
+        "closes_at": "17:00:00",
+        "closes_next_day": false,
+        "effective_from": "2026-01-01",
+        "effective_to": null,
+        "branch_id": 1
+      },
+      {
+        "branch_hours_id": 2,
+        "weekday": 0,
+        "opens_at": "08:00:00",
+        "closes_at": "17:00:00",
+        "closes_next_day": false,
+        "effective_from": "2026-01-01",
+        "effective_to": "2027-11-15",
+        "branch_id": 2
+      },
+      {
+        "branch_hours_id": 3,
+        "weekday": 1,
+        "opens_at": "08:00:00",
+        "closes_at": "17:00:00",
+        "closes_next_day": false,
+        "effective_from": "2026-01-01",
+        "effective_to": "2027-11-15",
+        "branch_id": 3
+      },
+      {
+        "branch_hours_id": 4,
+        "weekday": 2,
+        "opens_at": "08:00:00",
+        "closes_at": "17:00:00",
+        "closes_next_day": false,
+        "effective_from": "2026-01-01",
+        "effective_to": "2027-11-15",
+        "branch_id": 4
+      },
+      {
+        "branch_hours_id": 5,
+        "weekday": 3,
+        "opens_at": "08:00:00",
+        "closes_at": "17:00:00",
+        "closes_next_day": false,
+        "effective_from": "2026-01-01",
+        "effective_to": "2027-11-15",
+        "branch_id": 5
+      },
+      {
+        "branch_hours_id": 6,
+        "weekday": 4,
+        "opens_at": "08:00:00",
+        "closes_at": "17:00:00",
+        "closes_next_day": false,
+        "effective_from": "2026-01-01",
+        "effective_to": "2027-11-15",
+        "branch_id": 6
+      },
+      {
+        "branch_hours_id": 7,
+        "weekday": 5,
+        "opens_at": "08:00:00",
+        "closes_at": "17:00:00",
+        "closes_next_day": false,
+        "effective_from": "2026-01-01",
+        "effective_to": "2027-11-15",
+        "branch_id": 7
+      },
+      {
+        "branch_hours_id": 8,
+        "weekday": 6,
+        "opens_at": "08:00:00",
+        "closes_at": "17:00:00",
+        "closes_next_day": false,
+        "effective_from": "2026-01-01",
+        "effective_to": "2027-11-15",
+        "branch_id": 8
+      }
+    ],
+    "branch_closure": [
+      {
+        "branch_closure_id": 1,
+        "start_at": "2026-12-01 09:00:00+00:00",
+        "end_at": "2026-12-01 18:00:00+00:00",
+        "reason": "Annual wellness consultation",
+        "branch_id": 1
+      },
+      {
+        "branch_closure_id": 2,
+        "start_at": "2026-12-02 09:00:00+00:00",
+        "end_at": "2026-12-02 18:00:00+00:00",
+        "reason": "Routine follow-up",
+        "branch_id": 2
+      },
+      {
+        "branch_closure_id": 3,
+        "start_at": "2026-12-03 09:00:00+00:00",
+        "end_at": "2026-12-03 18:00:00+00:00",
+        "reason": "Vaccination appointment",
+        "branch_id": 3
+      },
+      {
+        "branch_closure_id": 4,
+        "start_at": "2026-12-04 09:00:00+00:00",
+        "end_at": "2026-12-04 18:00:00+00:00",
+        "reason": "Skin irritation review",
+        "branch_id": 4
+      },
+      {
+        "branch_closure_id": 5,
+        "start_at": "2026-12-05 09:00:00+00:00",
+        "end_at": "2026-12-05 18:00:00+00:00",
+        "reason": "Dental examination",
+        "branch_id": 5
+      },
+      {
+        "branch_closure_id": 6,
+        "start_at": "2026-12-06 09:00:00+00:00",
+        "end_at": "2026-12-06 18:00:00+00:00",
+        "reason": "Diagnostic blood test",
+        "branch_id": 6
+      },
+      {
+        "branch_closure_id": 7,
+        "start_at": "2026-12-07 09:00:00+00:00",
+        "end_at": "2026-12-07 18:00:00+00:00",
+        "reason": "Ear examination",
+        "branch_id": 7
+      },
+      {
+        "branch_closure_id": 8,
+        "start_at": "2026-12-08 09:00:00+00:00",
+        "end_at": "2026-12-08 18:00:00+00:00",
+        "reason": "Postoperative check",
+        "branch_id": 8
+      }
+    ],
+    "staff": [
+      {
+        "staff_id": 1,
+        "full_name": "Nadia Bennett",
+        "national_id": "2000000001",
+        "phone": "+12025551201",
+        "email": null,
+        "hire_date": "2020-05-01",
+        "employment_end": null,
+        "salary": "11.00",
+        "primary_role": "veterinarian",
+        "active": true
+      },
+      {
+        "staff_id": 2,
+        "full_name": "Owen Chen",
+        "national_id": "2000000002",
+        "phone": "+12025551202",
+        "email": "staff2@pawcare.example.org",
+        "hire_date": "2020-05-01",
+        "employment_end": "2027-11-15",
+        "salary": "12.00",
+        "primary_role": "veterinarian",
+        "active": true
+      },
+      {
+        "staff_id": 3,
+        "full_name": "Lena Hughes",
+        "national_id": "2000000003",
+        "phone": "+12025551203",
+        "email": "staff3@pawcare.example.org",
+        "hire_date": "2020-05-01",
+        "employment_end": "2027-11-15",
+        "salary": "13.00",
+        "primary_role": "veterinarian",
+        "active": true
+      },
+      {
+        "staff_id": 4,
+        "full_name": "Mateo Rivera",
+        "national_id": "2000000004",
+        "phone": "+12025551204",
+        "email": "staff4@pawcare.example.org",
+        "hire_date": "2020-05-01",
+        "employment_end": "2027-11-15",
+        "salary": "14.00",
+        "primary_role": "veterinarian",
+        "active": true
+      },
+      {
+        "staff_id": 5,
+        "full_name": "Clara Morgan",
+        "national_id": "2000000005",
+        "phone": "+12025551205",
+        "email": "staff5@pawcare.example.org",
+        "hire_date": "2020-05-01",
+        "employment_end": "2027-11-15",
+        "salary": "15.00",
+        "primary_role": "veterinarian",
+        "active": true
+      },
+      {
+        "staff_id": 6,
+        "full_name": "Ethan Okafor",
+        "national_id": "2000000006",
+        "phone": "+12025551206",
+        "email": "staff6@pawcare.example.org",
+        "hire_date": "2020-05-01",
+        "employment_end": "2027-11-15",
+        "salary": "16.00",
+        "primary_role": "veterinarian",
+        "active": true
+      },
+      {
+        "staff_id": 7,
+        "full_name": "Amira Wilson",
+        "national_id": "2000000007",
+        "phone": "+12025551207",
+        "email": "staff7@pawcare.example.org",
+        "hire_date": "2020-05-01",
+        "employment_end": "2027-11-15",
+        "salary": "17.00",
+        "primary_role": "veterinarian",
+        "active": true
+      },
+      {
+        "staff_id": 8,
+        "full_name": "Noah Kim",
+        "national_id": "2000000008",
+        "phone": "+12025551208",
+        "email": "staff8@pawcare.example.org",
+        "hire_date": "2020-05-01",
+        "employment_end": "2027-11-15",
+        "salary": "18.00",
+        "primary_role": "veterinarian",
+        "active": true
+      },
+      {
+        "staff_id": 9,
+        "full_name": "Lily Gomez",
+        "national_id": "2000000009",
+        "phone": "+12025551209",
+        "email": "staff9@pawcare.example.org",
+        "hire_date": "2020-05-01",
+        "employment_end": "2027-11-15",
+        "salary": "19.00",
+        "primary_role": "manager",
+        "active": true
+      },
+      {
+        "staff_id": 10,
+        "full_name": "Felix Patel",
+        "national_id": "2000000010",
+        "phone": "+12025551210",
+        "email": "staff10@pawcare.example.org",
+        "hire_date": "2020-05-01",
+        "employment_end": "2027-11-15",
+        "salary": "20.00",
+        "primary_role": "manager",
+        "active": true
+      },
+      {
+        "staff_id": 11,
+        "full_name": "Sofia Fischer",
+        "national_id": "2000000011",
+        "phone": "+12025551211",
+        "email": "staff11@pawcare.example.org",
+        "hire_date": "2020-05-01",
+        "employment_end": "2027-11-15",
+        "salary": "21.00",
+        "primary_role": "manager",
+        "active": true
+      },
+      {
+        "staff_id": 12,
+        "full_name": "Lucas Walker",
+        "national_id": "2000000012",
+        "phone": "+12025551212",
+        "email": "staff12@pawcare.example.org",
+        "hire_date": "2020-05-01",
+        "employment_end": "2027-11-15",
+        "salary": "22.00",
+        "primary_role": "manager",
+        "active": true
+      },
+      {
+        "staff_id": 13,
+        "full_name": "Nadia Bennett",
+        "national_id": "2000000013",
+        "phone": "+12025551213",
+        "email": "staff13@pawcare.example.org",
+        "hire_date": "2020-05-01",
+        "employment_end": "2027-11-15",
+        "salary": "23.00",
+        "primary_role": "manager",
+        "active": true
+      },
+      {
+        "staff_id": 14,
+        "full_name": "Owen Chen",
+        "national_id": "2000000014",
+        "phone": "+12025551214",
+        "email": "staff14@pawcare.example.org",
+        "hire_date": "2020-05-01",
+        "employment_end": "2027-11-15",
+        "salary": "24.00",
+        "primary_role": "manager",
+        "active": true
+      },
+      {
+        "staff_id": 15,
+        "full_name": "Lena Hughes",
+        "national_id": "2000000015",
+        "phone": "+12025551215",
+        "email": "staff15@pawcare.example.org",
+        "hire_date": "2020-05-01",
+        "employment_end": "2027-11-15",
+        "salary": "25.00",
+        "primary_role": "manager",
+        "active": true
+      },
+      {
+        "staff_id": 16,
+        "full_name": "Mateo Rivera",
+        "national_id": "2000000016",
+        "phone": "+12025551216",
+        "email": "staff16@pawcare.example.org",
+        "hire_date": "2020-05-01",
+        "employment_end": "2027-11-15",
+        "salary": "26.00",
+        "primary_role": "manager",
+        "active": true
+      },
+      {
+        "staff_id": 17,
+        "full_name": "Clara Morgan",
+        "national_id": "2000000017",
+        "phone": "+12025551217",
+        "email": "staff17@pawcare.example.org",
+        "hire_date": "2020-05-01",
+        "employment_end": "2027-11-15",
+        "salary": "27.00",
+        "primary_role": "nurse",
+        "active": true
+      },
+      {
+        "staff_id": 18,
+        "full_name": "Ethan Okafor",
+        "national_id": "2000000018",
+        "phone": "+12025551218",
+        "email": "staff18@pawcare.example.org",
+        "hire_date": "2020-05-01",
+        "employment_end": "2027-11-15",
+        "salary": "28.00",
+        "primary_role": "nurse",
+        "active": true
+      },
+      {
+        "staff_id": 19,
+        "full_name": "Amira Wilson",
+        "national_id": "2000000019",
+        "phone": "+12025551219",
+        "email": "staff19@pawcare.example.org",
+        "hire_date": "2020-05-01",
+        "employment_end": "2027-11-15",
+        "salary": "29.00",
+        "primary_role": "nurse",
+        "active": true
+      },
+      {
+        "staff_id": 20,
+        "full_name": "Noah Kim",
+        "national_id": "2000000020",
+        "phone": "+12025551220",
+        "email": "staff20@pawcare.example.org",
+        "hire_date": "2020-05-01",
+        "employment_end": "2027-11-15",
+        "salary": "30.00",
+        "primary_role": "nurse",
+        "active": true
+      },
+      {
+        "staff_id": 21,
+        "full_name": "Lily Gomez",
+        "national_id": "2000000021",
+        "phone": "+12025551221",
+        "email": "staff21@pawcare.example.org",
+        "hire_date": "2020-05-01",
+        "employment_end": "2027-11-15",
+        "salary": "31.00",
+        "primary_role": "receptionist",
+        "active": true
+      },
+      {
+        "staff_id": 22,
+        "full_name": "Felix Patel",
+        "national_id": "2000000022",
+        "phone": "+12025551222",
+        "email": "staff22@pawcare.example.org",
+        "hire_date": "2020-05-01",
+        "employment_end": "2027-11-15",
+        "salary": "32.00",
+        "primary_role": "receptionist",
+        "active": true
+      },
+      {
+        "staff_id": 23,
+        "full_name": "Sofia Fischer",
+        "national_id": "2000000023",
+        "phone": "+12025551223",
+        "email": "staff23@pawcare.example.org",
+        "hire_date": "2020-05-01",
+        "employment_end": "2027-11-15",
+        "salary": "33.00",
+        "primary_role": "receptionist",
+        "active": true
+      },
+      {
+        "staff_id": 24,
+        "full_name": "Lucas Walker",
+        "national_id": "2000000024",
+        "phone": "+12025551224",
+        "email": "staff24@pawcare.example.org",
+        "hire_date": "2020-05-01",
+        "employment_end": "2027-11-15",
+        "salary": "34.00",
+        "primary_role": "receptionist",
+        "active": true
+      }
+    ],
+    "staff_role": [
+      {
+        "staff_role_id": 1,
+        "role_name": "veterinarian",
+        "valid_from": "2026-01-01",
+        "valid_to": null,
+        "staff_id": 1
+      },
+      {
+        "staff_role_id": 2,
+        "role_name": "veterinarian",
+        "valid_from": "2026-01-01",
+        "valid_to": "2027-11-15",
+        "staff_id": 2
+      },
+      {
+        "staff_role_id": 3,
+        "role_name": "veterinarian",
+        "valid_from": "2026-01-01",
+        "valid_to": "2027-11-15",
+        "staff_id": 3
+      },
+      {
+        "staff_role_id": 4,
+        "role_name": "veterinarian",
+        "valid_from": "2026-01-01",
+        "valid_to": "2027-11-15",
+        "staff_id": 4
+      },
+      {
+        "staff_role_id": 5,
+        "role_name": "veterinarian",
+        "valid_from": "2026-01-01",
+        "valid_to": "2027-11-15",
+        "staff_id": 5
+      },
+      {
+        "staff_role_id": 6,
+        "role_name": "veterinarian",
+        "valid_from": "2026-01-01",
+        "valid_to": "2027-11-15",
+        "staff_id": 6
+      },
+      {
+        "staff_role_id": 7,
+        "role_name": "veterinarian",
+        "valid_from": "2026-01-01",
+        "valid_to": "2027-11-15",
+        "staff_id": 7
+      },
+      {
+        "staff_role_id": 8,
+        "role_name": "veterinarian",
+        "valid_from": "2026-01-01",
+        "valid_to": "2027-11-15",
+        "staff_id": 8
+      },
+      {
+        "staff_role_id": 9,
+        "role_name": "manager",
+        "valid_from": "2026-01-01",
+        "valid_to": "2027-11-15",
+        "staff_id": 9
+      },
+      {
+        "staff_role_id": 10,
+        "role_name": "manager",
+        "valid_from": "2026-01-01",
+        "valid_to": "2027-11-15",
+        "staff_id": 10
+      },
+      {
+        "staff_role_id": 11,
+        "role_name": "manager",
+        "valid_from": "2026-01-01",
+        "valid_to": "2027-11-15",
+        "staff_id": 11
+      },
+      {
+        "staff_role_id": 12,
+        "role_name": "manager",
+        "valid_from": "2026-01-01",
+        "valid_to": "2027-11-15",
+        "staff_id": 12
+      },
+      {
+        "staff_role_id": 13,
+        "role_name": "manager",
+        "valid_from": "2026-01-01",
+        "valid_to": "2027-11-15",
+        "staff_id": 13
+      },
+      {
+        "staff_role_id": 14,
+        "role_name": "manager",
+        "valid_from": "2026-01-01",
+        "valid_to": "2027-11-15",
+        "staff_id": 14
+      },
+      {
+        "staff_role_id": 15,
+        "role_name": "manager",
+        "valid_from": "2026-01-01",
+        "valid_to": "2027-11-15",
+        "staff_id": 15
+      },
+      {
+        "staff_role_id": 16,
+        "role_name": "manager",
+        "valid_from": "2026-01-01",
+        "valid_to": "2027-11-15",
+        "staff_id": 16
+      },
+      {
+        "staff_role_id": 17,
+        "role_name": "nurse",
+        "valid_from": "2026-01-01",
+        "valid_to": "2027-11-15",
+        "staff_id": 17
+      },
+      {
+        "staff_role_id": 18,
+        "role_name": "nurse",
+        "valid_from": "2026-01-01",
+        "valid_to": "2027-11-15",
+        "staff_id": 18
+      },
+      {
+        "staff_role_id": 19,
+        "role_name": "nurse",
+        "valid_from": "2026-01-01",
+        "valid_to": "2027-11-15",
+        "staff_id": 19
+      },
+      {
+        "staff_role_id": 20,
+        "role_name": "nurse",
+        "valid_from": "2026-01-01",
+        "valid_to": "2027-11-15",
+        "staff_id": 20
+      },
+      {
+        "staff_role_id": 21,
+        "role_name": "receptionist",
+        "valid_from": "2026-01-01",
+        "valid_to": "2027-11-15",
+        "staff_id": 21
+      },
+      {
+        "staff_role_id": 22,
+        "role_name": "receptionist",
+        "valid_from": "2026-01-01",
+        "valid_to": "2027-11-15",
+        "staff_id": 22
+      },
+      {
+        "staff_role_id": 23,
+        "role_name": "receptionist",
+        "valid_from": "2026-01-01",
+        "valid_to": "2027-11-15",
+        "staff_id": 23
+      },
+      {
+        "staff_role_id": 24,
+        "role_name": "receptionist",
+        "valid_from": "2026-01-01",
+        "valid_to": "2027-11-15",
+        "staff_id": 24
+      },
+      {
+        "staff_role_id": 25,
+        "role_name": "network_admin",
+        "valid_from": "2026-01-01",
+        "valid_to": "2027-11-15",
+        "staff_id": 9
+      }
+    ],
+    "staff_branch_assignment": [
+      {
+        "staff_branch_assignment_id": 1,
+        "start_date": "2026-01-01",
+        "end_date": null,
+        "staff_id": 1,
+        "branch_id": 1
+      },
+      {
+        "staff_branch_assignment_id": 2,
+        "start_date": "2026-01-01",
+        "end_date": "2027-11-15",
+        "staff_id": 2,
+        "branch_id": 2
+      },
+      {
+        "staff_branch_assignment_id": 3,
+        "start_date": "2026-01-01",
+        "end_date": "2027-11-15",
+        "staff_id": 3,
+        "branch_id": 3
+      },
+      {
+        "staff_branch_assignment_id": 4,
+        "start_date": "2026-01-01",
+        "end_date": "2027-11-15",
+        "staff_id": 4,
+        "branch_id": 4
+      },
+      {
+        "staff_branch_assignment_id": 5,
+        "start_date": "2026-01-01",
+        "end_date": "2027-11-15",
+        "staff_id": 5,
+        "branch_id": 5
+      },
+      {
+        "staff_branch_assignment_id": 6,
+        "start_date": "2026-01-01",
+        "end_date": "2027-11-15",
+        "staff_id": 6,
+        "branch_id": 6
+      },
+      {
+        "staff_branch_assignment_id": 7,
+        "start_date": "2026-01-01",
+        "end_date": "2027-11-15",
+        "staff_id": 7,
+        "branch_id": 7
+      },
+      {
+        "staff_branch_assignment_id": 8,
+        "start_date": "2026-01-01",
+        "end_date": "2027-11-15",
+        "staff_id": 8,
+        "branch_id": 8
+      },
+      {
+        "staff_branch_assignment_id": 9,
+        "start_date": "2026-01-01",
+        "end_date": "2027-11-15",
+        "staff_id": 9,
+        "branch_id": 1
+      },
+      {
+        "staff_branch_assignment_id": 10,
+        "start_date": "2026-01-01",
+        "end_date": "2027-11-15",
+        "staff_id": 10,
+        "branch_id": 2
+      },
+      {
+        "staff_branch_assignment_id": 11,
+        "start_date": "2026-01-01",
+        "end_date": "2027-11-15",
+        "staff_id": 11,
+        "branch_id": 3
+      },
+      {
+        "staff_branch_assignment_id": 12,
+        "start_date": "2026-01-01",
+        "end_date": "2027-11-15",
+        "staff_id": 12,
+        "branch_id": 4
+      },
+      {
+        "staff_branch_assignment_id": 13,
+        "start_date": "2026-01-01",
+        "end_date": "2027-11-15",
+        "staff_id": 13,
+        "branch_id": 5
+      },
+      {
+        "staff_branch_assignment_id": 14,
+        "start_date": "2026-01-01",
+        "end_date": "2027-11-15",
+        "staff_id": 14,
+        "branch_id": 6
+      },
+      {
+        "staff_branch_assignment_id": 15,
+        "start_date": "2026-01-01",
+        "end_date": "2027-11-15",
+        "staff_id": 15,
+        "branch_id": 7
+      },
+      {
+        "staff_branch_assignment_id": 16,
+        "start_date": "2026-01-01",
+        "end_date": "2027-11-15",
+        "staff_id": 16,
+        "branch_id": 8
+      },
+      {
+        "staff_branch_assignment_id": 17,
+        "start_date": "2026-01-01",
+        "end_date": "2027-11-15",
+        "staff_id": 17,
+        "branch_id": 1
+      },
+      {
+        "staff_branch_assignment_id": 18,
+        "start_date": "2026-01-01",
+        "end_date": "2027-11-15",
+        "staff_id": 18,
+        "branch_id": 2
+      },
+      {
+        "staff_branch_assignment_id": 19,
+        "start_date": "2026-01-01",
+        "end_date": "2027-11-15",
+        "staff_id": 19,
+        "branch_id": 3
+      },
+      {
+        "staff_branch_assignment_id": 20,
+        "start_date": "2026-01-01",
+        "end_date": "2027-11-15",
+        "staff_id": 20,
+        "branch_id": 4
+      },
+      {
+        "staff_branch_assignment_id": 21,
+        "start_date": "2026-01-01",
+        "end_date": "2027-11-15",
+        "staff_id": 21,
+        "branch_id": 5
+      },
+      {
+        "staff_branch_assignment_id": 22,
+        "start_date": "2026-01-01",
+        "end_date": "2027-11-15",
+        "staff_id": 22,
+        "branch_id": 6
+      },
+      {
+        "staff_branch_assignment_id": 23,
+        "start_date": "2026-01-01",
+        "end_date": "2027-11-15",
+        "staff_id": 23,
+        "branch_id": 7
+      },
+      {
+        "staff_branch_assignment_id": 24,
+        "start_date": "2026-01-01",
+        "end_date": "2027-11-15",
+        "staff_id": 24,
+        "branch_id": 8
+      }
+    ],
+    "veterinarian": [
+      {
+        "veterinarian_id": 1,
+        "license_number": "VET-60001",
+        "years_experience": 3,
+        "staff_id": 1
+      },
+      {
+        "veterinarian_id": 2,
+        "license_number": "VET-60002",
+        "years_experience": 4,
+        "staff_id": 2
+      },
+      {
+        "veterinarian_id": 3,
+        "license_number": "VET-60003",
+        "years_experience": 5,
+        "staff_id": 3
+      },
+      {
+        "veterinarian_id": 4,
+        "license_number": "VET-60004",
+        "years_experience": 6,
+        "staff_id": 4
+      },
+      {
+        "veterinarian_id": 5,
+        "license_number": "VET-60005",
+        "years_experience": 7,
+        "staff_id": 5
+      },
+      {
+        "veterinarian_id": 6,
+        "license_number": "VET-60006",
+        "years_experience": 8,
+        "staff_id": 6
+      },
+      {
+        "veterinarian_id": 7,
+        "license_number": "VET-60007",
+        "years_experience": 9,
+        "staff_id": 7
+      },
+      {
+        "veterinarian_id": 8,
+        "license_number": "VET-60008",
+        "years_experience": 10,
+        "staff_id": 8
+      }
+    ],
+    "specialty": [
+      {
+        "specialty_id": 1,
+        "name": "General practice",
+        "description": null
+      },
+      {
+        "specialty_id": 2,
+        "name": "Surgery",
+        "description": "Routine specialty service details for clinic record 2"
+      },
+      {
+        "specialty_id": 3,
+        "name": "Dermatology",
+        "description": "Routine specialty service details for clinic record 3"
+      },
+      {
+        "specialty_id": 4,
+        "name": "Dentistry",
+        "description": "Routine specialty service details for clinic record 4"
+      },
+      {
+        "specialty_id": 5,
+        "name": "Internal medicine",
+        "description": "Routine specialty service details for clinic record 5"
+      },
+      {
+        "specialty_id": 6,
+        "name": "Radiology",
+        "description": "Routine specialty service details for clinic record 6"
+      },
+      {
+        "specialty_id": 7,
+        "name": "Cardiology",
+        "description": "Routine specialty service details for clinic record 7"
+      },
+      {
+        "specialty_id": 8,
+        "name": "Emergency medicine",
+        "description": "Routine specialty service details for clinic record 8"
+      }
+    ],
+    "vet_specialty": [
+      {
+        "vet_specialty_id": 1,
+        "assigned_on": "2026-01-01",
+        "veterinarian_id": 1,
+        "specialty_id": 1
+      },
+      {
+        "vet_specialty_id": 2,
+        "assigned_on": "2026-01-01",
+        "veterinarian_id": 2,
+        "specialty_id": 2
+      },
+      {
+        "vet_specialty_id": 3,
+        "assigned_on": "2026-01-01",
+        "veterinarian_id": 3,
+        "specialty_id": 3
+      },
+      {
+        "vet_specialty_id": 4,
+        "assigned_on": "2026-01-01",
+        "veterinarian_id": 4,
+        "specialty_id": 4
+      },
+      {
+        "vet_specialty_id": 5,
+        "assigned_on": "2026-01-01",
+        "veterinarian_id": 5,
+        "specialty_id": 5
+      },
+      {
+        "vet_specialty_id": 6,
+        "assigned_on": "2026-01-01",
+        "veterinarian_id": 6,
+        "specialty_id": 6
+      },
+      {
+        "vet_specialty_id": 7,
+        "assigned_on": "2026-01-01",
+        "veterinarian_id": 7,
+        "specialty_id": 7
+      },
+      {
+        "vet_specialty_id": 8,
+        "assigned_on": "2026-01-01",
+        "veterinarian_id": 8,
+        "specialty_id": 8
+      }
+    ],
+    "vet_schedule": [
+      {
+        "vet_schedule_id": 1,
+        "weekday": 6,
+        "start_time": "08:00:00",
+        "end_time": "17:00:00",
+        "ends_next_day": false,
+        "effective_from": "2026-01-01",
+        "effective_to": null,
+        "veterinarian_id": 1,
+        "branch_id": 1
+      },
+      {
+        "vet_schedule_id": 2,
+        "weekday": 0,
+        "start_time": "08:00:00",
+        "end_time": "17:00:00",
+        "ends_next_day": false,
+        "effective_from": "2026-01-01",
+        "effective_to": "2027-11-15",
+        "veterinarian_id": 2,
+        "branch_id": 2
+      },
+      {
+        "vet_schedule_id": 3,
+        "weekday": 1,
+        "start_time": "08:00:00",
+        "end_time": "17:00:00",
+        "ends_next_day": false,
+        "effective_from": "2026-01-01",
+        "effective_to": "2027-11-15",
+        "veterinarian_id": 3,
+        "branch_id": 3
+      },
+      {
+        "vet_schedule_id": 4,
+        "weekday": 2,
+        "start_time": "08:00:00",
+        "end_time": "17:00:00",
+        "ends_next_day": false,
+        "effective_from": "2026-01-01",
+        "effective_to": "2027-11-15",
+        "veterinarian_id": 4,
+        "branch_id": 4
+      },
+      {
+        "vet_schedule_id": 5,
+        "weekday": 3,
+        "start_time": "08:00:00",
+        "end_time": "17:00:00",
+        "ends_next_day": false,
+        "effective_from": "2026-01-01",
+        "effective_to": "2027-11-15",
+        "veterinarian_id": 5,
+        "branch_id": 5
+      },
+      {
+        "vet_schedule_id": 6,
+        "weekday": 4,
+        "start_time": "08:00:00",
+        "end_time": "17:00:00",
+        "ends_next_day": false,
+        "effective_from": "2026-01-01",
+        "effective_to": "2027-11-15",
+        "veterinarian_id": 6,
+        "branch_id": 6
+      },
+      {
+        "vet_schedule_id": 7,
+        "weekday": 5,
+        "start_time": "08:00:00",
+        "end_time": "17:00:00",
+        "ends_next_day": false,
+        "effective_from": "2026-01-01",
+        "effective_to": "2027-11-15",
+        "veterinarian_id": 7,
+        "branch_id": 7
+      },
+      {
+        "vet_schedule_id": 8,
+        "weekday": 6,
+        "start_time": "08:00:00",
+        "end_time": "17:00:00",
+        "ends_next_day": false,
+        "effective_from": "2026-01-01",
+        "effective_to": "2027-11-15",
+        "veterinarian_id": 8,
+        "branch_id": 8
+      }
+    ],
+    "branch_management": [
+      {
+        "branch_management_id": 1,
+        "starts_at": "2026-11-01 09:00:00+00:00",
+        "ends_at": null,
+        "interim": true,
+        "branch_id": 1,
+        "manager_staff_id": 9
+      },
+      {
+        "branch_management_id": 2,
+        "starts_at": "2026-11-02 09:00:00+00:00",
+        "ends_at": "2026-11-02 18:00:00+00:00",
+        "interim": false,
+        "branch_id": 2,
+        "manager_staff_id": 10
+      },
+      {
+        "branch_management_id": 3,
+        "starts_at": "2026-11-03 09:00:00+00:00",
+        "ends_at": "2026-11-03 18:00:00+00:00",
+        "interim": true,
+        "branch_id": 3,
+        "manager_staff_id": 11
+      },
+      {
+        "branch_management_id": 4,
+        "starts_at": "2026-11-04 09:00:00+00:00",
+        "ends_at": "2026-11-04 18:00:00+00:00",
+        "interim": false,
+        "branch_id": 4,
+        "manager_staff_id": 12
+      },
+      {
+        "branch_management_id": 5,
+        "starts_at": "2026-11-05 09:00:00+00:00",
+        "ends_at": "2026-11-05 18:00:00+00:00",
+        "interim": true,
+        "branch_id": 5,
+        "manager_staff_id": 13
+      },
+      {
+        "branch_management_id": 6,
+        "starts_at": "2026-11-06 09:00:00+00:00",
+        "ends_at": "2026-11-06 18:00:00+00:00",
+        "interim": false,
+        "branch_id": 6,
+        "manager_staff_id": 14
+      },
+      {
+        "branch_management_id": 7,
+        "starts_at": "2026-11-07 09:00:00+00:00",
+        "ends_at": "2026-11-07 18:00:00+00:00",
+        "interim": true,
+        "branch_id": 7,
+        "manager_staff_id": 15
+      },
+      {
+        "branch_management_id": 8,
+        "starts_at": "2026-11-08 09:00:00+00:00",
+        "ends_at": "2026-11-08 18:00:00+00:00",
+        "interim": false,
+        "branch_id": 8,
+        "manager_staff_id": 16
+      }
+    ],
+    "app_account": [
+      {
+        "app_account_id": 1,
+        "username": "clinicuser01",
+        "credential_hash": null,
+        "last_login": null,
+        "status": "active",
+        "staff_id": 1
+      },
+      {
+        "app_account_id": 2,
+        "username": "clinicuser02",
+        "credential_hash": "$argon2id$v=19$m=65536,t=3,p=1$ZGVtb3NhbHQ$ZGVtb2hhc2g",
+        "last_login": "2026-11-02 10:00:00+00:00",
+        "status": "disabled",
+        "staff_id": 2
+      },
+      {
+        "app_account_id": 3,
+        "username": "clinicuser03",
+        "credential_hash": null,
+        "last_login": "2026-11-03 10:00:00+00:00",
+        "status": "locked",
+        "staff_id": 3
+      },
+      {
+        "app_account_id": 4,
+        "username": "clinicuser04",
+        "credential_hash": null,
+        "last_login": "2026-11-04 10:00:00+00:00",
+        "status": "active",
+        "staff_id": 4
+      },
+      {
+        "app_account_id": 5,
+        "username": "clinicuser05",
+        "credential_hash": null,
+        "last_login": "2026-11-05 10:00:00+00:00",
+        "status": "disabled",
+        "staff_id": 5
+      },
+      {
+        "app_account_id": 6,
+        "username": "clinicuser06",
+        "credential_hash": null,
+        "last_login": "2026-11-06 10:00:00+00:00",
+        "status": "locked",
+        "staff_id": 6
+      },
+      {
+        "app_account_id": 7,
+        "username": "clinicuser07",
+        "credential_hash": null,
+        "last_login": "2026-11-07 10:00:00+00:00",
+        "status": "active",
+        "staff_id": 7
+      },
+      {
+        "app_account_id": 8,
+        "username": "clinicuser08",
+        "credential_hash": null,
+        "last_login": "2026-11-08 10:00:00+00:00",
+        "status": "disabled",
+        "staff_id": 8
+      },
+      {
+        "app_account_id": 9,
+        "username": "clinicuser09",
+        "credential_hash": null,
+        "last_login": "2026-11-09 10:00:00+00:00",
+        "status": "locked",
+        "staff_id": 9
+      },
+      {
+        "app_account_id": 10,
+        "username": "clinicuser10",
+        "credential_hash": null,
+        "last_login": "2026-11-10 10:00:00+00:00",
+        "status": "active",
+        "staff_id": 10
+      },
+      {
+        "app_account_id": 11,
+        "username": "clinicuser11",
+        "credential_hash": null,
+        "last_login": "2026-11-11 10:00:00+00:00",
+        "status": "disabled",
+        "staff_id": 11
+      },
+      {
+        "app_account_id": 12,
+        "username": "clinicuser12",
+        "credential_hash": null,
+        "last_login": "2026-11-12 10:00:00+00:00",
+        "status": "locked",
+        "staff_id": 12
+      },
+      {
+        "app_account_id": 13,
+        "username": "clinicuser13",
+        "credential_hash": null,
+        "last_login": "2026-11-13 10:00:00+00:00",
+        "status": "active",
+        "staff_id": 13
+      },
+      {
+        "app_account_id": 14,
+        "username": "clinicuser14",
+        "credential_hash": null,
+        "last_login": "2026-11-14 10:00:00+00:00",
+        "status": "disabled",
+        "staff_id": 14
+      },
+      {
+        "app_account_id": 15,
+        "username": "clinicuser15",
+        "credential_hash": null,
+        "last_login": "2026-11-15 10:00:00+00:00",
+        "status": "locked",
+        "staff_id": 15
+      },
+      {
+        "app_account_id": 16,
+        "username": "clinicuser16",
+        "credential_hash": null,
+        "last_login": "2026-11-16 10:00:00+00:00",
+        "status": "active",
+        "staff_id": 16
+      },
+      {
+        "app_account_id": 17,
+        "username": "clinicuser17",
+        "credential_hash": null,
+        "last_login": "2026-11-17 10:00:00+00:00",
+        "status": "disabled",
+        "staff_id": 17
+      },
+      {
+        "app_account_id": 18,
+        "username": "clinicuser18",
+        "credential_hash": null,
+        "last_login": "2026-11-18 10:00:00+00:00",
+        "status": "locked",
+        "staff_id": 18
+      },
+      {
+        "app_account_id": 19,
+        "username": "clinicuser19",
+        "credential_hash": null,
+        "last_login": "2026-11-19 10:00:00+00:00",
+        "status": "active",
+        "staff_id": 19
+      },
+      {
+        "app_account_id": 20,
+        "username": "clinicuser20",
+        "credential_hash": null,
+        "last_login": "2026-11-20 10:00:00+00:00",
+        "status": "disabled",
+        "staff_id": 20
+      },
+      {
+        "app_account_id": 21,
+        "username": "clinicuser21",
+        "credential_hash": null,
+        "last_login": "2026-11-01 10:00:00+00:00",
+        "status": "locked",
+        "staff_id": 21
+      },
+      {
+        "app_account_id": 22,
+        "username": "clinicuser22",
+        "credential_hash": null,
+        "last_login": "2026-11-02 10:00:00+00:00",
+        "status": "active",
+        "staff_id": 22
+      },
+      {
+        "app_account_id": 23,
+        "username": "clinicuser23",
+        "credential_hash": null,
+        "last_login": "2026-11-03 10:00:00+00:00",
+        "status": "disabled",
+        "staff_id": 23
+      },
+      {
+        "app_account_id": 24,
+        "username": "clinicuser24",
+        "credential_hash": null,
+        "last_login": "2026-11-04 10:00:00+00:00",
+        "status": "locked",
+        "staff_id": 24
+      }
+    ],
+    "role_permission": [
+      {
+        "role_permission_id": 1,
+        "role_name": "veterinarian",
+        "permission_code": "manage_appointments",
+        "access_scope": "own"
+      },
+      {
+        "role_permission_id": 2,
+        "role_name": "nurse",
+        "permission_code": "read_medical_history",
+        "access_scope": "branch"
+      },
+      {
+        "role_permission_id": 3,
+        "role_name": "receptionist",
+        "permission_code": "update_stock",
+        "access_scope": "network"
+      },
+      {
+        "role_permission_id": 4,
+        "role_name": "manager",
+        "permission_code": "review_invoices",
+        "access_scope": "patient"
+      },
+      {
+        "role_permission_id": 5,
+        "role_name": "network_admin",
+        "permission_code": "view_reports",
+        "access_scope": "own"
+      },
+      {
+        "role_permission_id": 6,
+        "role_name": "veterinarian",
+        "permission_code": "edit_schedules",
+        "access_scope": "branch"
+      },
+      {
+        "role_permission_id": 7,
+        "role_name": "nurse",
+        "permission_code": "issue_refunds",
+        "access_scope": "network"
+      },
+      {
+        "role_permission_id": 8,
+        "role_name": "receptionist",
+        "permission_code": "manage_users",
+        "access_scope": "patient"
+      }
+    ],
+    "clinical_access_grant": [
+      {
+        "clinical_access_grant_id": 1,
+        "starts_at": "2026-11-01 09:00:00+00:00",
+        "ends_at": "2026-11-01 18:00:00+00:00",
+        "reason": "Annual wellness consultation",
+        "status": "active",
+        "app_account_id": 1,
+        "pet_id": 1,
+        "appointment_id": null
+      },
+      {
+        "clinical_access_grant_id": 2,
+        "starts_at": "2026-11-02 09:00:00+00:00",
+        "ends_at": "2026-11-02 18:00:00+00:00",
+        "reason": "Routine follow-up",
+        "status": "revoked",
+        "app_account_id": 2,
+        "pet_id": 2,
+        "appointment_id": 2
+      },
+      {
+        "clinical_access_grant_id": 3,
+        "starts_at": "2026-11-03 09:00:00+00:00",
+        "ends_at": "2026-11-03 18:00:00+00:00",
+        "reason": "Vaccination appointment",
+        "status": "expired",
+        "app_account_id": 3,
+        "pet_id": 3,
+        "appointment_id": 3
+      },
+      {
+        "clinical_access_grant_id": 4,
+        "starts_at": "2026-11-04 09:00:00+00:00",
+        "ends_at": "2026-11-04 18:00:00+00:00",
+        "reason": "Skin irritation review",
+        "status": "active",
+        "app_account_id": 4,
+        "pet_id": 4,
+        "appointment_id": 4
+      },
+      {
+        "clinical_access_grant_id": 5,
+        "starts_at": "2026-11-05 09:00:00+00:00",
+        "ends_at": "2026-11-05 18:00:00+00:00",
+        "reason": "Dental examination",
+        "status": "revoked",
+        "app_account_id": 5,
+        "pet_id": 5,
+        "appointment_id": 5
+      },
+      {
+        "clinical_access_grant_id": 6,
+        "starts_at": "2026-11-06 09:00:00+00:00",
+        "ends_at": "2026-11-06 18:00:00+00:00",
+        "reason": "Diagnostic blood test",
+        "status": "expired",
+        "app_account_id": 6,
+        "pet_id": 6,
+        "appointment_id": 6
+      },
+      {
+        "clinical_access_grant_id": 7,
+        "starts_at": "2026-11-07 09:00:00+00:00",
+        "ends_at": "2026-11-07 18:00:00+00:00",
+        "reason": "Ear examination",
+        "status": "active",
+        "app_account_id": 7,
+        "pet_id": 7,
+        "appointment_id": 7
+      },
+      {
+        "clinical_access_grant_id": 8,
+        "starts_at": "2026-11-08 09:00:00+00:00",
+        "ends_at": "2026-11-08 18:00:00+00:00",
+        "reason": "Postoperative check",
+        "status": "revoked",
+        "app_account_id": 8,
+        "pet_id": 8,
+        "appointment_id": 8
+      }
+    ],
+    "owner": [
+      {
+        "owner_id": 1,
+        "full_name": "Nadia Bennett",
+        "national_id": "3000000001",
+        "email": null,
+        "preferred_contact": "sms",
+        "registered_on": "2022-08-15",
+        "loyalty_tier": "none",
+        "active": true
+      },
+      {
+        "owner_id": 2,
+        "full_name": "Owen Chen",
+        "national_id": "3000000002",
+        "email": "owner2@pawcare.example.org",
+        "preferred_contact": "email",
+        "registered_on": "2022-08-15",
+        "loyalty_tier": "silver",
+        "active": true
+      },
+      {
+        "owner_id": 3,
+        "full_name": "Lena Hughes",
+        "national_id": "3000000003",
+        "email": "owner3@pawcare.example.org",
+        "preferred_contact": "phone",
+        "registered_on": "2022-08-15",
+        "loyalty_tier": "gold",
+        "active": true
+      },
+      {
+        "owner_id": 4,
+        "full_name": "Mateo Rivera",
+        "national_id": "3000000004",
+        "email": "owner4@pawcare.example.org",
+        "preferred_contact": "sms",
+        "registered_on": "2022-08-15",
+        "loyalty_tier": "none",
+        "active": true
+      },
+      {
+        "owner_id": 5,
+        "full_name": "Clara Morgan",
+        "national_id": "3000000005",
+        "email": "owner5@pawcare.example.org",
+        "preferred_contact": "email",
+        "registered_on": "2022-08-15",
+        "loyalty_tier": "silver",
+        "active": true
+      },
+      {
+        "owner_id": 6,
+        "full_name": "Ethan Okafor",
+        "national_id": "3000000006",
+        "email": "owner6@pawcare.example.org",
+        "preferred_contact": "phone",
+        "registered_on": "2022-08-15",
+        "loyalty_tier": "gold",
+        "active": true
+      },
+      {
+        "owner_id": 7,
+        "full_name": "Amira Wilson",
+        "national_id": "3000000007",
+        "email": "owner7@pawcare.example.org",
+        "preferred_contact": "sms",
+        "registered_on": "2022-08-15",
+        "loyalty_tier": "none",
+        "active": true
+      },
+      {
+        "owner_id": 8,
+        "full_name": "Noah Kim",
+        "national_id": "3000000008",
+        "email": "owner8@pawcare.example.org",
+        "preferred_contact": "email",
+        "registered_on": "2022-08-15",
+        "loyalty_tier": "silver",
+        "active": true
+      }
+    ],
+    "owner_phone": [
+      {
+        "owner_phone_id": 1,
+        "phone_number": "+12025551201",
+        "is_primary": true,
+        "active": true,
+        "owner_id": 1
+      },
+      {
+        "owner_phone_id": 2,
+        "phone_number": "+12025551202",
+        "is_primary": true,
+        "active": true,
+        "owner_id": 2
+      },
+      {
+        "owner_phone_id": 3,
+        "phone_number": "+12025551203",
+        "is_primary": true,
+        "active": true,
+        "owner_id": 3
+      },
+      {
+        "owner_phone_id": 4,
+        "phone_number": "+12025551204",
+        "is_primary": true,
+        "active": true,
+        "owner_id": 4
+      },
+      {
+        "owner_phone_id": 5,
+        "phone_number": "+12025551205",
+        "is_primary": true,
+        "active": true,
+        "owner_id": 5
+      },
+      {
+        "owner_phone_id": 6,
+        "phone_number": "+12025551206",
+        "is_primary": true,
+        "active": true,
+        "owner_id": 6
+      },
+      {
+        "owner_phone_id": 7,
+        "phone_number": "+12025551207",
+        "is_primary": true,
+        "active": true,
+        "owner_id": 7
+      },
+      {
+        "owner_phone_id": 8,
+        "phone_number": "+12025551208",
+        "is_primary": true,
+        "active": true,
+        "owner_id": 8
+      }
+    ],
+    "owner_address": [
+      {
+        "owner_address_id": 1,
+        "address": "107 Willow Avenue, Brookfield",
+        "is_primary": true,
+        "starts_on": "2026-01-01",
+        "ends_on": null,
+        "owner_id": 1
+      },
+      {
+        "owner_address_id": 2,
+        "address": "114 Willow Avenue, Brookfield",
+        "is_primary": true,
+        "starts_on": "2026-01-01",
+        "ends_on": "2027-11-15",
+        "owner_id": 2
+      },
+      {
+        "owner_address_id": 3,
+        "address": "121 Willow Avenue, Brookfield",
+        "is_primary": true,
+        "starts_on": "2026-01-01",
+        "ends_on": "2027-11-15",
+        "owner_id": 3
+      },
+      {
+        "owner_address_id": 4,
+        "address": "128 Willow Avenue, Brookfield",
+        "is_primary": true,
+        "starts_on": "2026-01-01",
+        "ends_on": "2027-11-15",
+        "owner_id": 4
+      },
+      {
+        "owner_address_id": 5,
+        "address": "135 Willow Avenue, Brookfield",
+        "is_primary": true,
+        "starts_on": "2026-01-01",
+        "ends_on": "2027-11-15",
+        "owner_id": 5
+      },
+      {
+        "owner_address_id": 6,
+        "address": "142 Willow Avenue, Brookfield",
+        "is_primary": true,
+        "starts_on": "2026-01-01",
+        "ends_on": "2027-11-15",
+        "owner_id": 6
+      },
+      {
+        "owner_address_id": 7,
+        "address": "149 Willow Avenue, Brookfield",
+        "is_primary": true,
+        "starts_on": "2026-01-01",
+        "ends_on": "2027-11-15",
+        "owner_id": 7
+      },
+      {
+        "owner_address_id": 8,
+        "address": "156 Willow Avenue, Brookfield",
+        "is_primary": true,
+        "starts_on": "2026-01-01",
+        "ends_on": "2027-11-15",
+        "owner_id": 8
+      }
+    ],
+    "owner_contact_permission": [
+      {
+        "owner_contact_permission_id": 1,
+        "channel": "sms",
+        "allowed": true,
+        "effective_on": "2026-01-01",
+        "owner_id": 1
+      },
+      {
+        "owner_contact_permission_id": 2,
+        "channel": "email",
+        "allowed": false,
+        "effective_on": "2026-01-01",
+        "owner_id": 2
+      },
+      {
+        "owner_contact_permission_id": 3,
+        "channel": "phone",
+        "allowed": true,
+        "effective_on": "2026-01-01",
+        "owner_id": 3
+      },
+      {
+        "owner_contact_permission_id": 4,
+        "channel": "sms",
+        "allowed": false,
+        "effective_on": "2026-01-01",
+        "owner_id": 4
+      },
+      {
+        "owner_contact_permission_id": 5,
+        "channel": "email",
+        "allowed": true,
+        "effective_on": "2026-01-01",
+        "owner_id": 5
+      },
+      {
+        "owner_contact_permission_id": 6,
+        "channel": "phone",
+        "allowed": false,
+        "effective_on": "2026-01-01",
+        "owner_id": 6
+      },
+      {
+        "owner_contact_permission_id": 7,
+        "channel": "sms",
+        "allowed": true,
+        "effective_on": "2026-01-01",
+        "owner_id": 7
+      },
+      {
+        "owner_contact_permission_id": 8,
+        "channel": "email",
+        "allowed": false,
+        "effective_on": "2026-01-01",
+        "owner_id": 8
+      }
+    ],
+    "species": [
+      {
+        "species_id": 1,
+        "name": "Dog"
+      },
+      {
+        "species_id": 2,
+        "name": "Cat"
+      },
+      {
+        "species_id": 3,
+        "name": "Rabbit"
+      },
+      {
+        "species_id": 4,
+        "name": "Bird"
+      },
+      {
+        "species_id": 5,
+        "name": "Reptile"
+      },
+      {
+        "species_id": 6,
+        "name": "Hamster"
+      },
+      {
+        "species_id": 7,
+        "name": "Ferret"
+      },
+      {
+        "species_id": 8,
+        "name": "Turtle"
+      }
+    ],
+    "breed": [
+      {
+        "breed_id": 1,
+        "name": "Labrador Retriever",
+        "species_id": 1
+      },
+      {
+        "breed_id": 2,
+        "name": "Domestic Shorthair",
+        "species_id": 2
+      },
+      {
+        "breed_id": 3,
+        "name": "Holland Lop",
+        "species_id": 3
+      },
+      {
+        "breed_id": 4,
+        "name": "Cockatiel",
+        "species_id": 4
+      },
+      {
+        "breed_id": 5,
+        "name": "Bearded Dragon",
+        "species_id": 5
+      },
+      {
+        "breed_id": 6,
+        "name": "Syrian Hamster",
+        "species_id": 6
+      },
+      {
+        "breed_id": 7,
+        "name": "Domestic Ferret",
+        "species_id": 7
+      },
+      {
+        "breed_id": 8,
+        "name": "Red Eared Slider",
+        "species_id": 8
+      }
+    ],
+    "pet": [
+      {
+        "pet_id": 1,
+        "name": "Milo",
+        "sex": "female",
+        "birth_date": null,
+        "birth_approximate": false,
+        "color": null,
+        "neutered": false,
+        "microchip": null,
+        "deceased_on": null,
+        "allergy_status": "known",
+        "ownership_status": "owned",
+        "active": true,
+        "species_id": 1,
+        "breed_id": 1
+      },
+      {
+        "pet_id": 2,
+        "name": "Luna",
+        "sex": "male",
+        "birth_date": "2020-02-12",
+        "birth_approximate": false,
+        "color": "Color for clinic record 2",
+        "neutered": true,
+        "microchip": "Microchip for clinic record 2",
+        "deceased_on": null,
+        "allergy_status": "known",
+        "ownership_status": "owned",
+        "active": true,
+        "species_id": 2,
+        "breed_id": 2
+      },
+      {
+        "pet_id": 3,
+        "name": "Bella",
+        "sex": "female",
+        "birth_date": "2020-03-12",
+        "birth_approximate": false,
+        "color": "Color for clinic record 3",
+        "neutered": false,
+        "microchip": "Microchip for clinic record 3",
+        "deceased_on": null,
+        "allergy_status": "known",
+        "ownership_status": "owned",
+        "active": true,
+        "species_id": 3,
+        "breed_id": 3
+      },
+      {
+        "pet_id": 4,
+        "name": "Max",
+        "sex": "male",
+        "birth_date": "2020-04-12",
+        "birth_approximate": false,
+        "color": "Color for clinic record 4",
+        "neutered": true,
+        "microchip": "Microchip for clinic record 4",
+        "deceased_on": null,
+        "allergy_status": "known",
+        "ownership_status": "owned",
+        "active": true,
+        "species_id": 4,
+        "breed_id": 4
+      },
+      {
+        "pet_id": 5,
+        "name": "Coco",
+        "sex": "female",
+        "birth_date": "2020-05-12",
+        "birth_approximate": false,
+        "color": "Color for clinic record 5",
+        "neutered": false,
+        "microchip": "Microchip for clinic record 5",
+        "deceased_on": null,
+        "allergy_status": "known",
+        "ownership_status": "owned",
+        "active": true,
+        "species_id": 5,
+        "breed_id": 5
+      },
+      {
+        "pet_id": 6,
+        "name": "Charlie",
+        "sex": "male",
+        "birth_date": "2020-06-12",
+        "birth_approximate": false,
+        "color": "Color for clinic record 6",
+        "neutered": true,
+        "microchip": "Microchip for clinic record 6",
+        "deceased_on": null,
+        "allergy_status": "known",
+        "ownership_status": "owned",
+        "active": true,
+        "species_id": 6,
+        "breed_id": 6
+      },
+      {
+        "pet_id": 7,
+        "name": "Ruby",
+        "sex": "female",
+        "birth_date": "2020-07-12",
+        "birth_approximate": false,
+        "color": "Color for clinic record 7",
+        "neutered": false,
+        "microchip": "Microchip for clinic record 7",
+        "deceased_on": null,
+        "allergy_status": "known",
+        "ownership_status": "owned",
+        "active": true,
+        "species_id": 7,
+        "breed_id": 7
+      },
+      {
+        "pet_id": 8,
+        "name": "Leo",
+        "sex": "male",
+        "birth_date": "2020-08-12",
+        "birth_approximate": false,
+        "color": "Color for clinic record 8",
+        "neutered": true,
+        "microchip": "Microchip for clinic record 8",
+        "deceased_on": null,
+        "allergy_status": "known",
+        "ownership_status": "owned",
+        "active": true,
+        "species_id": 8,
+        "breed_id": 8
+      },
+      {
+        "pet_id": 9,
+        "name": "Nala",
+        "sex": "female",
+        "birth_date": "2020-01-12",
+        "birth_approximate": false,
+        "color": "Color for clinic record 9",
+        "neutered": false,
+        "microchip": "Microchip for clinic record 9",
+        "deceased_on": null,
+        "allergy_status": "unknown",
+        "ownership_status": "awaiting_owner",
+        "active": true,
+        "species_id": 1,
+        "breed_id": 1
+      },
+      {
+        "pet_id": 10,
+        "name": "Simba",
+        "sex": "male",
+        "birth_date": "2020-02-12",
+        "birth_approximate": false,
+        "color": "Color for clinic record 10",
+        "neutered": true,
+        "microchip": "Microchip for clinic record 10",
+        "deceased_on": null,
+        "allergy_status": "none",
+        "ownership_status": "unidentified",
+        "active": true,
+        "species_id": 2,
+        "breed_id": 2
+      },
+      {
+        "pet_id": 11,
+        "name": "Mochi",
+        "sex": "unknown",
+        "birth_date": "2020-03-12",
+        "birth_approximate": false,
+        "color": "Color for clinic record 11",
+        "neutered": false,
+        "microchip": "Microchip for clinic record 11",
+        "deceased_on": null,
+        "allergy_status": "unknown",
+        "ownership_status": "awaiting_owner",
+        "active": true,
+        "species_id": 3,
+        "breed_id": 3
+      },
+      {
+        "pet_id": 12,
+        "name": "Poppy",
+        "sex": "male",
+        "birth_date": "2020-04-12",
+        "birth_approximate": false,
+        "color": "Color for clinic record 12",
+        "neutered": null,
+        "microchip": "Microchip for clinic record 12",
+        "deceased_on": "2026-11-24",
+        "allergy_status": "none",
+        "ownership_status": "unidentified",
+        "active": true,
+        "species_id": 4,
+        "breed_id": null
+      }
+    ],
+    "pet_ownership": [
+      {
+        "pet_ownership_id": 1,
+        "starts_on": "2022-01-01",
+        "ends_on": null,
+        "is_primary": true,
+        "pet_id": 1,
+        "owner_id": 1
+      },
+      {
+        "pet_ownership_id": 2,
+        "starts_on": "2022-01-01",
+        "ends_on": null,
+        "is_primary": true,
+        "pet_id": 2,
+        "owner_id": 2
+      },
+      {
+        "pet_ownership_id": 3,
+        "starts_on": "2022-01-01",
+        "ends_on": null,
+        "is_primary": true,
+        "pet_id": 3,
+        "owner_id": 3
+      },
+      {
+        "pet_ownership_id": 4,
+        "starts_on": "2022-01-01",
+        "ends_on": null,
+        "is_primary": true,
+        "pet_id": 4,
+        "owner_id": 4
+      },
+      {
+        "pet_ownership_id": 5,
+        "starts_on": "2022-01-01",
+        "ends_on": null,
+        "is_primary": true,
+        "pet_id": 5,
+        "owner_id": 5
+      },
+      {
+        "pet_ownership_id": 6,
+        "starts_on": "2022-01-01",
+        "ends_on": null,
+        "is_primary": true,
+        "pet_id": 6,
+        "owner_id": 6
+      },
+      {
+        "pet_ownership_id": 7,
+        "starts_on": "2022-01-01",
+        "ends_on": null,
+        "is_primary": true,
+        "pet_id": 7,
+        "owner_id": 7
+      },
+      {
+        "pet_ownership_id": 8,
+        "starts_on": "2022-01-01",
+        "ends_on": null,
+        "is_primary": true,
+        "pet_id": 8,
+        "owner_id": 8
+      },
+      {
+        "pet_ownership_id": 9,
+        "starts_on": "2022-01-01",
+        "ends_on": "2025-11-30",
+        "is_primary": true,
+        "pet_id": 9,
+        "owner_id": 1
+      },
+      {
+        "pet_ownership_id": 10,
+        "starts_on": "2022-01-01",
+        "ends_on": "2025-11-30",
+        "is_primary": true,
+        "pet_id": 10,
+        "owner_id": 2
+      },
+      {
+        "pet_ownership_id": 11,
+        "starts_on": "2022-01-01",
+        "ends_on": "2025-11-30",
+        "is_primary": true,
+        "pet_id": 11,
+        "owner_id": 3
+      },
+      {
+        "pet_ownership_id": 12,
+        "starts_on": "2022-01-01",
+        "ends_on": "2025-11-30",
+        "is_primary": true,
+        "pet_id": 12,
+        "owner_id": 4
+      }
+    ],
+    "pet_allergy": [
+      {
+        "pet_allergy_id": 1,
+        "allergen": "Chicken protein",
+        "severity": "mild",
+        "notes": null,
+        "first_noted_on": null,
+        "pet_id": 1
+      },
+      {
+        "pet_allergy_id": 2,
+        "allergen": "Pollen",
+        "severity": "moderate",
+        "notes": "Care instructions and relevant follow-up for visit 2",
+        "first_noted_on": "2026-01-01",
+        "pet_id": 2
+      },
+      {
+        "pet_allergy_id": 3,
+        "allergen": "Beef",
+        "severity": "severe",
+        "notes": "Care instructions and relevant follow-up for visit 3",
+        "first_noted_on": "2026-01-01",
+        "pet_id": 3
+      },
+      {
+        "pet_allergy_id": 4,
+        "allergen": "Dust mites",
+        "severity": "unknown",
+        "notes": "Care instructions and relevant follow-up for visit 4",
+        "first_noted_on": "2026-01-01",
+        "pet_id": 4
+      },
+      {
+        "pet_allergy_id": 5,
+        "allergen": "Penicillin",
+        "severity": "mild",
+        "notes": "Care instructions and relevant follow-up for visit 5",
+        "first_noted_on": "2026-01-01",
+        "pet_id": 5
+      },
+      {
+        "pet_allergy_id": 6,
+        "allergen": "Flea bites",
+        "severity": "moderate",
+        "notes": "Care instructions and relevant follow-up for visit 6",
+        "first_noted_on": "2026-01-01",
+        "pet_id": 6
+      },
+      {
+        "pet_allergy_id": 7,
+        "allergen": "Dairy protein",
+        "severity": "severe",
+        "notes": "Care instructions and relevant follow-up for visit 7",
+        "first_noted_on": "2026-01-01",
+        "pet_id": 7
+      },
+      {
+        "pet_allergy_id": 8,
+        "allergen": "Grass",
+        "severity": "unknown",
+        "notes": "Care instructions and relevant follow-up for visit 8",
+        "first_noted_on": "2026-01-01",
+        "pet_id": 8
+      }
+    ],
+    "weight_measurement": [
+      {
+        "weight_measurement_id": 1,
+        "measured_at": "2026-11-01 10:00:00+00:00",
+        "weight_kg": "4.250",
+        "pet_id": 1,
+        "medical_record_id": null
+      },
+      {
+        "weight_measurement_id": 2,
+        "measured_at": "2026-11-02 10:00:00+00:00",
+        "weight_kg": "4.250",
+        "pet_id": 2,
+        "medical_record_id": 2
+      },
+      {
+        "weight_measurement_id": 3,
+        "measured_at": "2026-11-03 10:00:00+00:00",
+        "weight_kg": "4.250",
+        "pet_id": 3,
+        "medical_record_id": 3
+      },
+      {
+        "weight_measurement_id": 4,
+        "measured_at": "2026-11-04 10:00:00+00:00",
+        "weight_kg": "4.250",
+        "pet_id": 4,
+        "medical_record_id": 4
+      },
+      {
+        "weight_measurement_id": 5,
+        "measured_at": "2026-11-05 10:00:00+00:00",
+        "weight_kg": "4.250",
+        "pet_id": 5,
+        "medical_record_id": 5
+      },
+      {
+        "weight_measurement_id": 6,
+        "measured_at": "2026-11-06 10:00:00+00:00",
+        "weight_kg": "4.250",
+        "pet_id": 6,
+        "medical_record_id": 6
+      },
+      {
+        "weight_measurement_id": 7,
+        "measured_at": "2026-11-07 10:00:00+00:00",
+        "weight_kg": "4.250",
+        "pet_id": 7,
+        "medical_record_id": 7
+      },
+      {
+        "weight_measurement_id": 8,
+        "measured_at": "2026-11-08 10:00:00+00:00",
+        "weight_kg": "4.250",
+        "pet_id": 8,
+        "medical_record_id": 8
+      }
+    ],
+    "appointment": [
+      {
+        "appointment_id": 1,
+        "starts_at": "2026-11-01 09:00:00+00:00",
+        "duration_minutes": 15,
+        "reason": "Annual wellness consultation",
+        "status": "completed",
+        "is_emergency": false,
+        "created_at": "2026-10-01 10:00:00+00:00",
+        "booked_source": "receptionist",
+        "cancel_reason": null,
+        "cancel_initiator": null,
+        "pet_id": 1,
+        "booking_owner_id": null,
+        "branch_id": 1,
+        "booked_vet_id": 1,
+        "effective_vet_id": 1,
+        "actual_vet_id": 1
+      },
+      {
+        "appointment_id": 2,
+        "starts_at": "2026-11-02 09:00:00+00:00",
+        "duration_minutes": 30,
+        "reason": "Routine follow-up",
+        "status": "completed",
+        "is_emergency": false,
+        "created_at": "2026-10-02 10:00:00+00:00",
+        "booked_source": "receptionist",
+        "cancel_reason": "Cancel Reason for clinic record 2",
+        "cancel_initiator": "clinic",
+        "pet_id": 2,
+        "booking_owner_id": 2,
+        "branch_id": 2,
+        "booked_vet_id": 2,
+        "effective_vet_id": 2,
+        "actual_vet_id": 2
+      },
+      {
+        "appointment_id": 3,
+        "starts_at": "2026-11-03 09:00:00+00:00",
+        "duration_minutes": 60,
+        "reason": "Vaccination appointment",
+        "status": "completed",
+        "is_emergency": false,
+        "created_at": "2026-10-03 10:00:00+00:00",
+        "booked_source": "receptionist",
+        "cancel_reason": "Cancel Reason for clinic record 3",
+        "cancel_initiator": "owner",
+        "pet_id": 3,
+        "booking_owner_id": 3,
+        "branch_id": 3,
+        "booked_vet_id": 3,
+        "effective_vet_id": 3,
+        "actual_vet_id": 3
+      },
+      {
+        "appointment_id": 4,
+        "starts_at": "2026-11-04 09:00:00+00:00",
+        "duration_minutes": 15,
+        "reason": "Skin irritation review",
+        "status": "completed",
+        "is_emergency": false,
+        "created_at": "2026-10-04 10:00:00+00:00",
+        "booked_source": "receptionist",
+        "cancel_reason": "Cancel Reason for clinic record 4",
+        "cancel_initiator": "clinic",
+        "pet_id": 4,
+        "booking_owner_id": 4,
+        "branch_id": 4,
+        "booked_vet_id": 4,
+        "effective_vet_id": 4,
+        "actual_vet_id": 4
+      },
+      {
+        "appointment_id": 5,
+        "starts_at": "2026-11-05 09:00:00+00:00",
+        "duration_minutes": 30,
+        "reason": "Dental examination",
+        "status": "completed",
+        "is_emergency": false,
+        "created_at": "2026-10-05 10:00:00+00:00",
+        "booked_source": "receptionist",
+        "cancel_reason": "Cancel Reason for clinic record 5",
+        "cancel_initiator": "owner",
+        "pet_id": 5,
+        "booking_owner_id": 5,
+        "branch_id": 5,
+        "booked_vet_id": 5,
+        "effective_vet_id": 5,
+        "actual_vet_id": 5
+      },
+      {
+        "appointment_id": 6,
+        "starts_at": "2026-11-06 09:00:00+00:00",
+        "duration_minutes": 60,
+        "reason": "Diagnostic blood test",
+        "status": "completed",
+        "is_emergency": false,
+        "created_at": "2026-10-06 10:00:00+00:00",
+        "booked_source": "receptionist",
+        "cancel_reason": "Cancel Reason for clinic record 6",
+        "cancel_initiator": "clinic",
+        "pet_id": 6,
+        "booking_owner_id": 6,
+        "branch_id": 6,
+        "booked_vet_id": 6,
+        "effective_vet_id": 6,
+        "actual_vet_id": 6
+      },
+      {
+        "appointment_id": 7,
+        "starts_at": "2026-11-07 09:00:00+00:00",
+        "duration_minutes": 15,
+        "reason": "Ear examination",
+        "status": "completed",
+        "is_emergency": false,
+        "created_at": "2026-10-07 10:00:00+00:00",
+        "booked_source": "receptionist",
+        "cancel_reason": "Cancel Reason for clinic record 7",
+        "cancel_initiator": "owner",
+        "pet_id": 7,
+        "booking_owner_id": 7,
+        "branch_id": 7,
+        "booked_vet_id": 7,
+        "effective_vet_id": 7,
+        "actual_vet_id": 7
+      },
+      {
+        "appointment_id": 8,
+        "starts_at": "2026-11-08 09:00:00+00:00",
+        "duration_minutes": 30,
+        "reason": "Postoperative check",
+        "status": "completed",
+        "is_emergency": false,
+        "created_at": "2026-10-08 10:00:00+00:00",
+        "booked_source": "receptionist",
+        "cancel_reason": "Cancel Reason for clinic record 8",
+        "cancel_initiator": "clinic",
+        "pet_id": 8,
+        "booking_owner_id": 8,
+        "branch_id": 8,
+        "booked_vet_id": 8,
+        "effective_vet_id": 8,
+        "actual_vet_id": 8
+      },
+      {
+        "appointment_id": 9,
+        "starts_at": "2026-11-08 09:00:00+00:00",
+        "duration_minutes": 60,
+        "reason": "Annual wellness consultation",
+        "status": "scheduled",
+        "is_emergency": false,
+        "created_at": "2026-10-09 10:00:00+00:00",
+        "booked_source": "owner",
+        "cancel_reason": "Cancel Reason for clinic record 9",
+        "cancel_initiator": "owner",
+        "pet_id": 1,
+        "booking_owner_id": 1,
+        "branch_id": 1,
+        "booked_vet_id": 1,
+        "effective_vet_id": 1,
+        "actual_vet_id": null
+      },
+      {
+        "appointment_id": 10,
+        "starts_at": "2026-11-09 09:00:00+00:00",
+        "duration_minutes": 15,
+        "reason": "Routine follow-up",
+        "status": "confirmed",
+        "is_emergency": false,
+        "created_at": "2026-10-10 10:00:00+00:00",
+        "booked_source": "receptionist",
+        "cancel_reason": "Cancel Reason for clinic record 10",
+        "cancel_initiator": "clinic",
+        "pet_id": 2,
+        "booking_owner_id": 2,
+        "branch_id": 2,
+        "booked_vet_id": 2,
+        "effective_vet_id": 2,
+        "actual_vet_id": null
+      },
+      {
+        "appointment_id": 11,
+        "starts_at": "2026-11-10 09:00:00+00:00",
+        "duration_minutes": 30,
+        "reason": "Vaccination appointment",
+        "status": "cancelled",
+        "is_emergency": false,
+        "created_at": "2026-10-11 10:00:00+00:00",
+        "booked_source": "receptionist",
+        "cancel_reason": "Owner requested rescheduling",
+        "cancel_initiator": "owner",
+        "pet_id": 3,
+        "booking_owner_id": 3,
+        "branch_id": 3,
+        "booked_vet_id": 3,
+        "effective_vet_id": 3,
+        "actual_vet_id": null
+      },
+      {
+        "appointment_id": 12,
+        "starts_at": "2026-11-11 09:00:00+00:00",
+        "duration_minutes": 60,
+        "reason": "Skin irritation review",
+        "status": "no_show",
+        "is_emergency": true,
+        "created_at": "2026-10-12 10:00:00+00:00",
+        "booked_source": "walk_in",
+        "cancel_reason": null,
+        "cancel_initiator": null,
+        "pet_id": 4,
+        "booking_owner_id": 4,
+        "branch_id": 4,
+        "booked_vet_id": 4,
+        "effective_vet_id": 4,
+        "actual_vet_id": null
+      }
+    ],
+    "appointment_change": [
+      {
+        "appointment_change_id": 1,
+        "change_type": "create",
+        "changed_at": "2026-11-01 10:00:00+00:00",
+        "reason": "Annual wellness consultation",
+        "old_values": null,
+        "new_values": null,
+        "appointment_id": 1,
+        "changed_by_staff_id": null
+      },
+      {
+        "appointment_change_id": 2,
+        "change_type": "reschedule",
+        "changed_at": "2026-11-02 10:00:00+00:00",
+        "reason": "Routine follow-up",
+        "old_values": "{\"status\": \"confirmed\", \"record_id\": 2}",
+        "new_values": "{\"status\": \"confirmed\", \"record_id\": 2}",
+        "appointment_id": 2,
+        "changed_by_staff_id": 2
+      },
+      {
+        "appointment_change_id": 3,
+        "change_type": "cancel",
+        "changed_at": "2026-11-03 10:00:00+00:00",
+        "reason": "Vaccination appointment",
+        "old_values": "{\"status\": \"confirmed\", \"record_id\": 3}",
+        "new_values": "{\"status\": \"confirmed\", \"record_id\": 3}",
+        "appointment_id": 3,
+        "changed_by_staff_id": 3
+      },
+      {
+        "appointment_change_id": 4,
+        "change_type": "reassign",
+        "changed_at": "2026-11-04 10:00:00+00:00",
+        "reason": "Skin irritation review",
+        "old_values": "{\"status\": \"confirmed\", \"record_id\": 4}",
+        "new_values": "{\"status\": \"confirmed\", \"record_id\": 4}",
+        "appointment_id": 4,
+        "changed_by_staff_id": 4
+      },
+      {
+        "appointment_change_id": 5,
+        "change_type": "status",
+        "changed_at": "2026-11-05 10:00:00+00:00",
+        "reason": "Dental examination",
+        "old_values": "{\"status\": \"confirmed\", \"record_id\": 5}",
+        "new_values": "{\"status\": \"confirmed\", \"record_id\": 5}",
+        "appointment_id": 5,
+        "changed_by_staff_id": 5
+      },
+      {
+        "appointment_change_id": 6,
+        "change_type": "create",
+        "changed_at": "2026-11-06 10:00:00+00:00",
+        "reason": "Diagnostic blood test",
+        "old_values": "{\"status\": \"confirmed\", \"record_id\": 6}",
+        "new_values": "{\"status\": \"confirmed\", \"record_id\": 6}",
+        "appointment_id": 6,
+        "changed_by_staff_id": 6
+      },
+      {
+        "appointment_change_id": 7,
+        "change_type": "reschedule",
+        "changed_at": "2026-11-07 10:00:00+00:00",
+        "reason": "Ear examination",
+        "old_values": "{\"status\": \"confirmed\", \"record_id\": 7}",
+        "new_values": "{\"status\": \"confirmed\", \"record_id\": 7}",
+        "appointment_id": 7,
+        "changed_by_staff_id": 7
+      },
+      {
+        "appointment_change_id": 8,
+        "change_type": "cancel",
+        "changed_at": "2026-11-08 10:00:00+00:00",
+        "reason": "Postoperative check",
+        "old_values": "{\"status\": \"confirmed\", \"record_id\": 8}",
+        "new_values": "{\"status\": \"confirmed\", \"record_id\": 8}",
+        "appointment_id": 8,
+        "changed_by_staff_id": 8
+      }
+    ],
+    "scheduling_exception": [
+      {
+        "scheduling_exception_id": 1,
+        "reason": "Annual wellness consultation",
+        "authorized_at": "2026-11-01 10:00:00+00:00",
+        "exception_type": "hours",
+        "appointment_id": 1,
+        "authorized_by_staff_id": 1
+      },
+      {
+        "scheduling_exception_id": 2,
+        "reason": "Routine follow-up",
+        "authorized_at": "2026-11-02 10:00:00+00:00",
+        "exception_type": "holiday",
+        "appointment_id": 2,
+        "authorized_by_staff_id": 2
+      },
+      {
+        "scheduling_exception_id": 3,
+        "reason": "Vaccination appointment",
+        "authorized_at": "2026-11-03 10:00:00+00:00",
+        "exception_type": "shift",
+        "appointment_id": 3,
+        "authorized_by_staff_id": 3
+      },
+      {
+        "scheduling_exception_id": 4,
+        "reason": "Skin irritation review",
+        "authorized_at": "2026-11-04 10:00:00+00:00",
+        "exception_type": "hours",
+        "appointment_id": 4,
+        "authorized_by_staff_id": 4
+      },
+      {
+        "scheduling_exception_id": 5,
+        "reason": "Dental examination",
+        "authorized_at": "2026-11-05 10:00:00+00:00",
+        "exception_type": "holiday",
+        "appointment_id": 5,
+        "authorized_by_staff_id": 5
+      },
+      {
+        "scheduling_exception_id": 6,
+        "reason": "Diagnostic blood test",
+        "authorized_at": "2026-11-06 10:00:00+00:00",
+        "exception_type": "shift",
+        "appointment_id": 6,
+        "authorized_by_staff_id": 6
+      },
+      {
+        "scheduling_exception_id": 7,
+        "reason": "Ear examination",
+        "authorized_at": "2026-11-07 10:00:00+00:00",
+        "exception_type": "hours",
+        "appointment_id": 7,
+        "authorized_by_staff_id": 7
+      },
+      {
+        "scheduling_exception_id": 8,
+        "reason": "Postoperative check",
+        "authorized_at": "2026-11-08 10:00:00+00:00",
+        "exception_type": "holiday",
+        "appointment_id": 8,
+        "authorized_by_staff_id": 8
+      }
+    ],
+    "medical_record": [
+      {
+        "medical_record_id": 1,
+        "chief_complaint": "Preventive care",
+        "symptoms": null,
+        "temperature_c": null,
+        "weight_kg": null,
+        "treatment_notes": null,
+        "followup_on": null,
+        "status": "draft",
+        "created_at": "2026-11-01 10:00:00+00:00",
+        "finalized_at": null,
+        "appointment_id": 1,
+        "treating_vet_id": 1
+      },
+      {
+        "medical_record_id": 2,
+        "chief_complaint": "Intermittent itching",
+        "symptoms": "Stable appetite and activity; findings documented at the consultation",
+        "temperature_c": "38.50",
+        "weight_kg": "6.250",
+        "treatment_notes": "Examination completed; care plan discussed with the owner",
+        "followup_on": "2027-11-15",
+        "status": "finalized",
+        "created_at": "2026-11-02 10:00:00+00:00",
+        "finalized_at": "2026-11-02 12:00:00+00:00",
+        "appointment_id": 2,
+        "treating_vet_id": 2
+      },
+      {
+        "medical_record_id": 3,
+        "chief_complaint": "Vaccination visit",
+        "symptoms": "Stable appetite and activity; findings documented at the consultation",
+        "temperature_c": "38.50",
+        "weight_kg": "7.250",
+        "treatment_notes": "Examination completed; care plan discussed with the owner",
+        "followup_on": "2027-11-15",
+        "status": "draft",
+        "created_at": "2026-11-03 10:00:00+00:00",
+        "finalized_at": null,
+        "appointment_id": 3,
+        "treating_vet_id": 3
+      },
+      {
+        "medical_record_id": 4,
+        "chief_complaint": "Dental discomfort",
+        "symptoms": "Stable appetite and activity; findings documented at the consultation",
+        "temperature_c": "38.50",
+        "weight_kg": "8.250",
+        "treatment_notes": "Examination completed; care plan discussed with the owner",
+        "followup_on": "2027-11-15",
+        "status": "finalized",
+        "created_at": "2026-11-04 10:00:00+00:00",
+        "finalized_at": "2026-11-04 12:00:00+00:00",
+        "appointment_id": 4,
+        "treating_vet_id": 4
+      },
+      {
+        "medical_record_id": 5,
+        "chief_complaint": "Mild digestive symptoms",
+        "symptoms": "Stable appetite and activity; findings documented at the consultation",
+        "temperature_c": "38.50",
+        "weight_kg": "9.250",
+        "treatment_notes": "Examination completed; care plan discussed with the owner",
+        "followup_on": "2027-11-15",
+        "status": "draft",
+        "created_at": "2026-11-05 10:00:00+00:00",
+        "finalized_at": null,
+        "appointment_id": 5,
+        "treating_vet_id": 5
+      },
+      {
+        "medical_record_id": 6,
+        "chief_complaint": "Routine laboratory test",
+        "symptoms": "Stable appetite and activity; findings documented at the consultation",
+        "temperature_c": "38.50",
+        "weight_kg": "10.250",
+        "treatment_notes": "Examination completed; care plan discussed with the owner",
+        "followup_on": "2027-11-15",
+        "status": "finalized",
+        "created_at": "2026-11-06 10:00:00+00:00",
+        "finalized_at": "2026-11-06 12:00:00+00:00",
+        "appointment_id": 6,
+        "treating_vet_id": 6
+      },
+      {
+        "medical_record_id": 7,
+        "chief_complaint": "Ear scratching",
+        "symptoms": "Stable appetite and activity; findings documented at the consultation",
+        "temperature_c": "38.50",
+        "weight_kg": "11.250",
+        "treatment_notes": "Examination completed; care plan discussed with the owner",
+        "followup_on": "2027-11-15",
+        "status": "draft",
+        "created_at": "2026-11-07 10:00:00+00:00",
+        "finalized_at": null,
+        "appointment_id": 7,
+        "treating_vet_id": 7
+      },
+      {
+        "medical_record_id": 8,
+        "chief_complaint": "Follow-up visit",
+        "symptoms": "Stable appetite and activity; findings documented at the consultation",
+        "temperature_c": "38.50",
+        "weight_kg": "12.250",
+        "treatment_notes": "Examination completed; care plan discussed with the owner",
+        "followup_on": "2027-11-15",
+        "status": "finalized",
+        "created_at": "2026-11-08 10:00:00+00:00",
+        "finalized_at": "2026-11-08 12:00:00+00:00",
+        "appointment_id": 8,
+        "treating_vet_id": 8
+      }
+    ],
+    "medical_amendment": [
+      {
+        "medical_amendment_id": 1,
+        "section_name": "Symptoms",
+        "old_value": null,
+        "new_value": "Updated examination findings documented",
+        "reason": "Annual wellness consultation",
+        "amended_at": "2026-11-01 10:00:00+00:00",
+        "medical_record_id": 1,
+        "amended_by_staff_id": 1
+      },
+      {
+        "medical_amendment_id": 2,
+        "section_name": "Treatment",
+        "old_value": "Previous assessment pending review",
+        "new_value": "Updated examination findings documented",
+        "reason": "Routine follow-up",
+        "amended_at": "2026-11-02 10:00:00+00:00",
+        "medical_record_id": 2,
+        "amended_by_staff_id": 2
+      },
+      {
+        "medical_amendment_id": 3,
+        "section_name": "Clinical observations",
+        "old_value": "Previous assessment pending review",
+        "new_value": "Updated examination findings documented",
+        "reason": "Vaccination appointment",
+        "amended_at": "2026-11-03 10:00:00+00:00",
+        "medical_record_id": 3,
+        "amended_by_staff_id": 3
+      },
+      {
+        "medical_amendment_id": 4,
+        "section_name": "Diagnosis",
+        "old_value": "Previous assessment pending review",
+        "new_value": "Updated examination findings documented",
+        "reason": "Skin irritation review",
+        "amended_at": "2026-11-04 10:00:00+00:00",
+        "medical_record_id": 4,
+        "amended_by_staff_id": 4
+      },
+      {
+        "medical_amendment_id": 5,
+        "section_name": "Symptoms",
+        "old_value": "Previous assessment pending review",
+        "new_value": "Updated examination findings documented",
+        "reason": "Dental examination",
+        "amended_at": "2026-11-05 10:00:00+00:00",
+        "medical_record_id": 5,
+        "amended_by_staff_id": 5
+      },
+      {
+        "medical_amendment_id": 6,
+        "section_name": "Treatment",
+        "old_value": "Previous assessment pending review",
+        "new_value": "Updated examination findings documented",
+        "reason": "Diagnostic blood test",
+        "amended_at": "2026-11-06 10:00:00+00:00",
+        "medical_record_id": 6,
+        "amended_by_staff_id": 6
+      },
+      {
+        "medical_amendment_id": 7,
+        "section_name": "Clinical observations",
+        "old_value": "Previous assessment pending review",
+        "new_value": "Updated examination findings documented",
+        "reason": "Ear examination",
+        "amended_at": "2026-11-07 10:00:00+00:00",
+        "medical_record_id": 7,
+        "amended_by_staff_id": 7
+      },
+      {
+        "medical_amendment_id": 8,
+        "section_name": "Diagnosis",
+        "old_value": "Previous assessment pending review",
+        "new_value": "Updated examination findings documented",
+        "reason": "Postoperative check",
+        "amended_at": "2026-11-08 10:00:00+00:00",
+        "medical_record_id": 8,
+        "amended_by_staff_id": 8
+      }
+    ],
+    "clinical_follow_up": [
+      {
+        "clinical_follow_up_id": 1,
+        "recommended_on": null,
+        "notes": "Care instructions and relevant follow-up for visit 1",
+        "created_at": "2026-11-01 10:00:00+00:00",
+        "medical_record_id": 1
+      },
+      {
+        "clinical_follow_up_id": 2,
+        "recommended_on": "2026-01-01",
+        "notes": "Care instructions and relevant follow-up for visit 2",
+        "created_at": "2026-11-02 10:00:00+00:00",
+        "medical_record_id": 2
+      },
+      {
+        "clinical_follow_up_id": 3,
+        "recommended_on": "2026-01-01",
+        "notes": "Care instructions and relevant follow-up for visit 3",
+        "created_at": "2026-11-03 10:00:00+00:00",
+        "medical_record_id": 3
+      },
+      {
+        "clinical_follow_up_id": 4,
+        "recommended_on": "2026-01-01",
+        "notes": "Care instructions and relevant follow-up for visit 4",
+        "created_at": "2026-11-04 10:00:00+00:00",
+        "medical_record_id": 4
+      },
+      {
+        "clinical_follow_up_id": 5,
+        "recommended_on": "2026-01-01",
+        "notes": "Care instructions and relevant follow-up for visit 5",
+        "created_at": "2026-11-05 10:00:00+00:00",
+        "medical_record_id": 5
+      },
+      {
+        "clinical_follow_up_id": 6,
+        "recommended_on": "2026-01-01",
+        "notes": "Care instructions and relevant follow-up for visit 6",
+        "created_at": "2026-11-06 10:00:00+00:00",
+        "medical_record_id": 6
+      },
+      {
+        "clinical_follow_up_id": 7,
+        "recommended_on": "2026-01-01",
+        "notes": "Care instructions and relevant follow-up for visit 7",
+        "created_at": "2026-11-07 10:00:00+00:00",
+        "medical_record_id": 7
+      },
+      {
+        "clinical_follow_up_id": 8,
+        "recommended_on": "2026-01-01",
+        "notes": "Care instructions and relevant follow-up for visit 8",
+        "created_at": "2026-11-08 10:00:00+00:00",
+        "medical_record_id": 8
+      }
+    ],
+    "diagnosis_code": [
+      {
+        "diagnosis_code_id": 1,
+        "code": "DX-201",
+        "description": "Routine wellness examination"
+      },
+      {
+        "diagnosis_code_id": 2,
+        "code": "DX-202",
+        "description": "Otitis externa"
+      },
+      {
+        "diagnosis_code_id": 3,
+        "code": "DX-203",
+        "description": "Mild dermatitis"
+      },
+      {
+        "diagnosis_code_id": 4,
+        "code": "DX-204",
+        "description": "Dental tartar"
+      },
+      {
+        "diagnosis_code_id": 5,
+        "code": "DX-205",
+        "description": "Gastrointestinal upset"
+      },
+      {
+        "diagnosis_code_id": 6,
+        "code": "DX-206",
+        "description": "Seasonal allergies"
+      },
+      {
+        "diagnosis_code_id": 7,
+        "code": "DX-207",
+        "description": "Minor wound"
+      },
+      {
+        "diagnosis_code_id": 8,
+        "code": "DX-208",
+        "description": "Routine vaccination"
+      }
+    ],
+    "record_diagnosis": [
+      {
+        "record_diagnosis_id": 1,
+        "is_primary": true,
+        "notes": null,
+        "medical_record_id": 1,
+        "diagnosis_code_id": 1
+      },
+      {
+        "record_diagnosis_id": 2,
+        "is_primary": true,
+        "notes": "Care instructions and relevant follow-up for visit 2",
+        "medical_record_id": 2,
+        "diagnosis_code_id": 2
+      },
+      {
+        "record_diagnosis_id": 3,
+        "is_primary": true,
+        "notes": "Care instructions and relevant follow-up for visit 3",
+        "medical_record_id": 3,
+        "diagnosis_code_id": 3
+      },
+      {
+        "record_diagnosis_id": 4,
+        "is_primary": true,
+        "notes": "Care instructions and relevant follow-up for visit 4",
+        "medical_record_id": 4,
+        "diagnosis_code_id": 4
+      },
+      {
+        "record_diagnosis_id": 5,
+        "is_primary": true,
+        "notes": "Care instructions and relevant follow-up for visit 5",
+        "medical_record_id": 5,
+        "diagnosis_code_id": 5
+      },
+      {
+        "record_diagnosis_id": 6,
+        "is_primary": true,
+        "notes": "Care instructions and relevant follow-up for visit 6",
+        "medical_record_id": 6,
+        "diagnosis_code_id": 6
+      },
+      {
+        "record_diagnosis_id": 7,
+        "is_primary": true,
+        "notes": "Care instructions and relevant follow-up for visit 7",
+        "medical_record_id": 7,
+        "diagnosis_code_id": 7
+      },
+      {
+        "record_diagnosis_id": 8,
+        "is_primary": true,
+        "notes": "Care instructions and relevant follow-up for visit 8",
+        "medical_record_id": 8,
+        "diagnosis_code_id": 8
+      }
+    ],
+    "procedure_catalog": [
+      {
+        "procedure_catalog_id": 1,
+        "name": "General consultation",
+        "category": "consultation",
+        "standard_price": "11.0000",
+        "active": true
+      },
+      {
+        "procedure_catalog_id": 2,
+        "name": "Vaccination appointment",
+        "category": "vaccination",
+        "standard_price": "12.0000",
+        "active": true
+      },
+      {
+        "procedure_catalog_id": 3,
+        "name": "Dental cleaning",
+        "category": "treatment",
+        "standard_price": "13.0000",
+        "active": true
+      },
+      {
+        "procedure_catalog_id": 4,
+        "name": "Blood collection",
+        "category": "treatment",
+        "standard_price": "14.0000",
+        "active": true
+      },
+      {
+        "procedure_catalog_id": 5,
+        "name": "Wound care",
+        "category": "treatment",
+        "standard_price": "15.0000",
+        "active": true
+      },
+      {
+        "procedure_catalog_id": 6,
+        "name": "Radiography",
+        "category": "treatment",
+        "standard_price": "16.0000",
+        "active": true
+      },
+      {
+        "procedure_catalog_id": 7,
+        "name": "Nail trimming",
+        "category": "treatment",
+        "standard_price": "17.0000",
+        "active": true
+      },
+      {
+        "procedure_catalog_id": 8,
+        "name": "Follow-up examination",
+        "category": "treatment",
+        "standard_price": "18.0000",
+        "active": true
+      }
+    ],
+    "performed_procedure": [
+      {
+        "performed_procedure_id": 1,
+        "performed_at": "2026-11-01 10:00:00+00:00",
+        "qty": "5.000",
+        "unit_price": "11.0000",
+        "notes": null,
+        "medical_record_id": 1,
+        "procedure_catalog_id": 1
+      },
+      {
+        "performed_procedure_id": 2,
+        "performed_at": "2026-11-02 10:00:00+00:00",
+        "qty": "5.000",
+        "unit_price": "12.0000",
+        "notes": "Care instructions and relevant follow-up for visit 2",
+        "medical_record_id": 2,
+        "procedure_catalog_id": 2
+      },
+      {
+        "performed_procedure_id": 3,
+        "performed_at": "2026-11-03 10:00:00+00:00",
+        "qty": "5.000",
+        "unit_price": "13.0000",
+        "notes": "Care instructions and relevant follow-up for visit 3",
+        "medical_record_id": 3,
+        "procedure_catalog_id": 3
+      },
+      {
+        "performed_procedure_id": 4,
+        "performed_at": "2026-11-04 10:00:00+00:00",
+        "qty": "5.000",
+        "unit_price": "14.0000",
+        "notes": "Care instructions and relevant follow-up for visit 4",
+        "medical_record_id": 4,
+        "procedure_catalog_id": 4
+      },
+      {
+        "performed_procedure_id": 5,
+        "performed_at": "2026-11-05 10:00:00+00:00",
+        "qty": "5.000",
+        "unit_price": "15.0000",
+        "notes": "Care instructions and relevant follow-up for visit 5",
+        "medical_record_id": 5,
+        "procedure_catalog_id": 5
+      },
+      {
+        "performed_procedure_id": 6,
+        "performed_at": "2026-11-06 10:00:00+00:00",
+        "qty": "5.000",
+        "unit_price": "16.0000",
+        "notes": "Care instructions and relevant follow-up for visit 6",
+        "medical_record_id": 6,
+        "procedure_catalog_id": 6
+      },
+      {
+        "performed_procedure_id": 7,
+        "performed_at": "2026-11-07 10:00:00+00:00",
+        "qty": "5.000",
+        "unit_price": "17.0000",
+        "notes": "Care instructions and relevant follow-up for visit 7",
+        "medical_record_id": 7,
+        "procedure_catalog_id": 7
+      },
+      {
+        "performed_procedure_id": 8,
+        "performed_at": "2026-11-08 10:00:00+00:00",
+        "qty": "5.000",
+        "unit_price": "18.0000",
+        "notes": "Care instructions and relevant follow-up for visit 8",
+        "medical_record_id": 8,
+        "procedure_catalog_id": 8
+      }
+    ],
+    "procedure_assistant": [
+      {
+        "procedure_assistant_id": 1,
+        "assistant_role": "nurse",
+        "performed_procedure_id": 1,
+        "staff_id": 1
+      },
+      {
+        "procedure_assistant_id": 2,
+        "assistant_role": "veterinarian",
+        "performed_procedure_id": 2,
+        "staff_id": 2
+      },
+      {
+        "procedure_assistant_id": 3,
+        "assistant_role": "nurse",
+        "performed_procedure_id": 3,
+        "staff_id": 3
+      },
+      {
+        "procedure_assistant_id": 4,
+        "assistant_role": "veterinarian",
+        "performed_procedure_id": 4,
+        "staff_id": 4
+      },
+      {
+        "procedure_assistant_id": 5,
+        "assistant_role": "nurse",
+        "performed_procedure_id": 5,
+        "staff_id": 5
+      },
+      {
+        "procedure_assistant_id": 6,
+        "assistant_role": "veterinarian",
+        "performed_procedure_id": 6,
+        "staff_id": 6
+      },
+      {
+        "procedure_assistant_id": 7,
+        "assistant_role": "nurse",
+        "performed_procedure_id": 7,
+        "staff_id": 7
+      },
+      {
+        "procedure_assistant_id": 8,
+        "assistant_role": "veterinarian",
+        "performed_procedure_id": 8,
+        "staff_id": 8
+      }
+    ],
+    "vaccination": [
+      {
+        "vaccination_id": 1,
+        "administered_on": "2026-11-15",
+        "next_due_on": "2027-11-15",
+        "performed_procedure_id": 1,
+        "vaccine_product_id": 3,
+        "batch_id": 3
+      },
+      {
+        "vaccination_id": 2,
+        "administered_on": "2026-11-15",
+        "next_due_on": "2027-11-15",
+        "performed_procedure_id": 2,
+        "vaccine_product_id": 3,
+        "batch_id": 3
+      },
+      {
+        "vaccination_id": 3,
+        "administered_on": "2026-11-15",
+        "next_due_on": "2027-11-15",
+        "performed_procedure_id": 3,
+        "vaccine_product_id": 3,
+        "batch_id": 3
+      },
+      {
+        "vaccination_id": 4,
+        "administered_on": "2026-11-15",
+        "next_due_on": "2027-11-15",
+        "performed_procedure_id": 4,
+        "vaccine_product_id": 3,
+        "batch_id": 3
+      },
+      {
+        "vaccination_id": 5,
+        "administered_on": "2026-11-15",
+        "next_due_on": "2027-11-15",
+        "performed_procedure_id": 5,
+        "vaccine_product_id": 3,
+        "batch_id": 3
+      },
+      {
+        "vaccination_id": 6,
+        "administered_on": "2026-11-15",
+        "next_due_on": "2027-11-15",
+        "performed_procedure_id": 6,
+        "vaccine_product_id": 3,
+        "batch_id": 3
+      },
+      {
+        "vaccination_id": 7,
+        "administered_on": "2026-11-15",
+        "next_due_on": "2027-11-15",
+        "performed_procedure_id": 7,
+        "vaccine_product_id": 3,
+        "batch_id": 3
+      },
+      {
+        "vaccination_id": 8,
+        "administered_on": "2026-11-15",
+        "next_due_on": "2027-11-15",
+        "performed_procedure_id": 8,
+        "vaccine_product_id": 3,
+        "batch_id": 3
+      }
+    ],
+    "prescription": [
+      {
+        "prescription_id": 1,
+        "prescribed_at": "2026-11-01 10:00:00+00:00",
+        "notes": null,
+        "medical_record_id": 1,
+        "prescriber_vet_id": 1
+      },
+      {
+        "prescription_id": 2,
+        "prescribed_at": "2026-11-02 10:00:00+00:00",
+        "notes": "Care instructions and relevant follow-up for visit 2",
+        "medical_record_id": 2,
+        "prescriber_vet_id": 2
+      },
+      {
+        "prescription_id": 3,
+        "prescribed_at": "2026-11-03 10:00:00+00:00",
+        "notes": "Care instructions and relevant follow-up for visit 3",
+        "medical_record_id": 3,
+        "prescriber_vet_id": 3
+      },
+      {
+        "prescription_id": 4,
+        "prescribed_at": "2026-11-04 10:00:00+00:00",
+        "notes": "Care instructions and relevant follow-up for visit 4",
+        "medical_record_id": 4,
+        "prescriber_vet_id": 4
+      },
+      {
+        "prescription_id": 5,
+        "prescribed_at": "2026-11-05 10:00:00+00:00",
+        "notes": "Care instructions and relevant follow-up for visit 5",
+        "medical_record_id": 5,
+        "prescriber_vet_id": 5
+      },
+      {
+        "prescription_id": 6,
+        "prescribed_at": "2026-11-06 10:00:00+00:00",
+        "notes": "Care instructions and relevant follow-up for visit 6",
+        "medical_record_id": 6,
+        "prescriber_vet_id": 6
+      },
+      {
+        "prescription_id": 7,
+        "prescribed_at": "2026-11-07 10:00:00+00:00",
+        "notes": "Care instructions and relevant follow-up for visit 7",
+        "medical_record_id": 7,
+        "prescriber_vet_id": 7
+      },
+      {
+        "prescription_id": 8,
+        "prescribed_at": "2026-11-08 10:00:00+00:00",
+        "notes": "Care instructions and relevant follow-up for visit 8",
+        "medical_record_id": 8,
+        "prescriber_vet_id": 8
+      }
+    ],
+    "prescription_line": [
+      {
+        "prescription_line_id": 1,
+        "dose_amount": "11.000",
+        "dose_unit": "mg",
+        "frequency": "Twice daily",
+        "duration_days": 7,
+        "prescribed_qty": "5.000",
+        "quantity_unit": "tablets",
+        "instructions": null,
+        "prescription_id": 1,
+        "product_id": 1
+      },
+      {
+        "prescription_line_id": 2,
+        "dose_amount": "12.000",
+        "dose_unit": "mg",
+        "frequency": "Every 12 hours",
+        "duration_days": 7,
+        "prescribed_qty": "5.000",
+        "quantity_unit": "tablets",
+        "instructions": "Give with food following veterinary guidance",
+        "prescription_id": 2,
+        "product_id": 2
+      },
+      {
+        "prescription_line_id": 3,
+        "dose_amount": "13.000",
+        "dose_unit": "mg",
+        "frequency": "As directed",
+        "duration_days": 7,
+        "prescribed_qty": "5.000",
+        "quantity_unit": "tablets",
+        "instructions": "Give with food following veterinary guidance",
+        "prescription_id": 3,
+        "product_id": 8
+      },
+      {
+        "prescription_line_id": 4,
+        "dose_amount": "14.000",
+        "dose_unit": "mg",
+        "frequency": "Once daily",
+        "duration_days": 7,
+        "prescribed_qty": "5.000",
+        "quantity_unit": "tablets",
+        "instructions": "Give with food following veterinary guidance",
+        "prescription_id": 4,
+        "product_id": 1
+      },
+      {
+        "prescription_line_id": 5,
+        "dose_amount": "15.000",
+        "dose_unit": "mg",
+        "frequency": "Twice daily",
+        "duration_days": 7,
+        "prescribed_qty": "5.000",
+        "quantity_unit": "tablets",
+        "instructions": "Give with food following veterinary guidance",
+        "prescription_id": 5,
+        "product_id": 2
+      },
+      {
+        "prescription_line_id": 6,
+        "dose_amount": "16.000",
+        "dose_unit": "mg",
+        "frequency": "Every 12 hours",
+        "duration_days": 7,
+        "prescribed_qty": "5.000",
+        "quantity_unit": "tablets",
+        "instructions": "Give with food following veterinary guidance",
+        "prescription_id": 6,
+        "product_id": 8
+      },
+      {
+        "prescription_line_id": 7,
+        "dose_amount": "17.000",
+        "dose_unit": "mg",
+        "frequency": "As directed",
+        "duration_days": 7,
+        "prescribed_qty": "5.000",
+        "quantity_unit": "tablets",
+        "instructions": "Give with food following veterinary guidance",
+        "prescription_id": 7,
+        "product_id": 1
+      },
+      {
+        "prescription_line_id": 8,
+        "dose_amount": "18.000",
+        "dose_unit": "mg",
+        "frequency": "Once daily",
+        "duration_days": 7,
+        "prescribed_qty": "5.000",
+        "quantity_unit": "tablets",
+        "instructions": "Give with food following veterinary guidance",
+        "prescription_id": 8,
+        "product_id": 2
+      }
+    ],
+    "lab_test_type": [
+      {
+        "lab_test_type_id": 1,
+        "name": "Complete blood count",
+        "description": null
+      },
+      {
+        "lab_test_type_id": 2,
+        "name": "Urinalysis",
+        "description": "Routine lab test type service details for clinic record 2"
+      },
+      {
+        "lab_test_type_id": 3,
+        "name": "Basic chemistry",
+        "description": "Routine lab test type service details for clinic record 3"
+      },
+      {
+        "lab_test_type_id": 4,
+        "name": "Thyroid screen",
+        "description": "Routine lab test type service details for clinic record 4"
+      },
+      {
+        "lab_test_type_id": 5,
+        "name": "Liver panel",
+        "description": "Routine lab test type service details for clinic record 5"
+      },
+      {
+        "lab_test_type_id": 6,
+        "name": "Renal panel",
+        "description": "Routine lab test type service details for clinic record 6"
+      },
+      {
+        "lab_test_type_id": 7,
+        "name": "Fecal exam",
+        "description": "Routine lab test type service details for clinic record 7"
+      },
+      {
+        "lab_test_type_id": 8,
+        "name": "Electrolytes",
+        "description": "Routine lab test type service details for clinic record 8"
+      }
+    ],
+    "lab_parameter": [
+      {
+        "lab_parameter_id": 1,
+        "name": "White blood cells",
+        "value_kind": "numeric",
+        "default_unit": null
+      },
+      {
+        "lab_parameter_id": 2,
+        "name": "Red blood cells",
+        "value_kind": "text",
+        "default_unit": "Default Unit for clinic record 2"
+      },
+      {
+        "lab_parameter_id": 3,
+        "name": "Glucose",
+        "value_kind": "numeric",
+        "default_unit": "Default Unit for clinic record 3"
+      },
+      {
+        "lab_parameter_id": 4,
+        "name": "Creatinine",
+        "value_kind": "text",
+        "default_unit": "Default Unit for clinic record 4"
+      },
+      {
+        "lab_parameter_id": 5,
+        "name": "Alanine aminotransferase",
+        "value_kind": "numeric",
+        "default_unit": "Default Unit for clinic record 5"
+      },
+      {
+        "lab_parameter_id": 6,
+        "name": "Specific gravity",
+        "value_kind": "text",
+        "default_unit": "Default Unit for clinic record 6"
+      },
+      {
+        "lab_parameter_id": 7,
+        "name": "Total protein",
+        "value_kind": "numeric",
+        "default_unit": "Default Unit for clinic record 7"
+      },
+      {
+        "lab_parameter_id": 8,
+        "name": "Thyroxine",
+        "value_kind": "text",
+        "default_unit": "Default Unit for clinic record 8"
+      }
+    ],
+    "lab_test_parameter": [
+      {
+        "lab_test_parameter_id": 1,
+        "reference_low": null,
+        "reference_high": null,
+        "reference_text": null,
+        "unit": null,
+        "display_order": 1,
+        "lab_test_type_id": 1,
+        "lab_parameter_id": 1
+      },
+      {
+        "lab_test_parameter_id": 2,
+        "reference_low": "1.00",
+        "reference_high": "10.00",
+        "reference_text": "Reference Text for clinic record 2",
+        "unit": "mg/dL",
+        "display_order": 2,
+        "lab_test_type_id": 2,
+        "lab_parameter_id": 2
+      },
+      {
+        "lab_test_parameter_id": 3,
+        "reference_low": "1.00",
+        "reference_high": "10.00",
+        "reference_text": "Reference Text for clinic record 3",
+        "unit": "mg/dL",
+        "display_order": 3,
+        "lab_test_type_id": 3,
+        "lab_parameter_id": 3
+      },
+      {
+        "lab_test_parameter_id": 4,
+        "reference_low": "1.00",
+        "reference_high": "10.00",
+        "reference_text": "Reference Text for clinic record 4",
+        "unit": "mg/dL",
+        "display_order": 4,
+        "lab_test_type_id": 4,
+        "lab_parameter_id": 4
+      },
+      {
+        "lab_test_parameter_id": 5,
+        "reference_low": "1.00",
+        "reference_high": "10.00",
+        "reference_text": "Reference Text for clinic record 5",
+        "unit": "mg/dL",
+        "display_order": 5,
+        "lab_test_type_id": 5,
+        "lab_parameter_id": 5
+      },
+      {
+        "lab_test_parameter_id": 6,
+        "reference_low": "1.00",
+        "reference_high": "10.00",
+        "reference_text": "Reference Text for clinic record 6",
+        "unit": "mg/dL",
+        "display_order": 6,
+        "lab_test_type_id": 6,
+        "lab_parameter_id": 6
+      },
+      {
+        "lab_test_parameter_id": 7,
+        "reference_low": "1.00",
+        "reference_high": "10.00",
+        "reference_text": "Reference Text for clinic record 7",
+        "unit": "mg/dL",
+        "display_order": 7,
+        "lab_test_type_id": 7,
+        "lab_parameter_id": 7
+      },
+      {
+        "lab_test_parameter_id": 8,
+        "reference_low": "1.00",
+        "reference_high": "10.00",
+        "reference_text": "Reference Text for clinic record 8",
+        "unit": "mg/dL",
+        "display_order": 8,
+        "lab_test_type_id": 8,
+        "lab_parameter_id": 8
+      }
+    ],
+    "lab_order": [
+      {
+        "lab_order_id": 1,
+        "ordered_at": "2026-11-01 10:00:00+00:00",
+        "status": "ordered",
+        "external_reference": null,
+        "medical_record_id": 1,
+        "lab_test_type_id": 1,
+        "ordered_by_vet_id": 1
+      },
+      {
+        "lab_order_id": 2,
+        "ordered_at": "2026-11-02 10:00:00+00:00",
+        "status": "sample_collected",
+        "external_reference": "External Reference for clinic record 2",
+        "medical_record_id": 2,
+        "lab_test_type_id": 2,
+        "ordered_by_vet_id": 2
+      },
+      {
+        "lab_order_id": 3,
+        "ordered_at": "2026-11-03 10:00:00+00:00",
+        "status": "result_ready",
+        "external_reference": "External Reference for clinic record 3",
+        "medical_record_id": 3,
+        "lab_test_type_id": 3,
+        "ordered_by_vet_id": 3
+      },
+      {
+        "lab_order_id": 4,
+        "ordered_at": "2026-11-04 10:00:00+00:00",
+        "status": "ordered",
+        "external_reference": "External Reference for clinic record 4",
+        "medical_record_id": 4,
+        "lab_test_type_id": 4,
+        "ordered_by_vet_id": 4
+      },
+      {
+        "lab_order_id": 5,
+        "ordered_at": "2026-11-05 10:00:00+00:00",
+        "status": "sample_collected",
+        "external_reference": "External Reference for clinic record 5",
+        "medical_record_id": 5,
+        "lab_test_type_id": 5,
+        "ordered_by_vet_id": 5
+      },
+      {
+        "lab_order_id": 6,
+        "ordered_at": "2026-11-06 10:00:00+00:00",
+        "status": "result_ready",
+        "external_reference": "External Reference for clinic record 6",
+        "medical_record_id": 6,
+        "lab_test_type_id": 6,
+        "ordered_by_vet_id": 6
+      },
+      {
+        "lab_order_id": 7,
+        "ordered_at": "2026-11-07 10:00:00+00:00",
+        "status": "ordered",
+        "external_reference": "External Reference for clinic record 7",
+        "medical_record_id": 7,
+        "lab_test_type_id": 7,
+        "ordered_by_vet_id": 7
+      },
+      {
+        "lab_order_id": 8,
+        "ordered_at": "2026-11-08 10:00:00+00:00",
+        "status": "sample_collected",
+        "external_reference": "External Reference for clinic record 8",
+        "medical_record_id": 8,
+        "lab_test_type_id": 8,
+        "ordered_by_vet_id": 8
+      }
+    ],
+    "lab_result": [
+      {
+        "lab_result_id": 1,
+        "numeric_value": "5.00",
+        "text_value": null,
+        "unit": null,
+        "reference_low": null,
+        "reference_high": null,
+        "reference_text": null,
+        "measured_at": "2026-11-01 10:00:00+00:00",
+        "version_number": 1,
+        "status": "preliminary",
+        "lab_order_id": 1,
+        "lab_test_parameter_id": 1
+      },
+      {
+        "lab_result_id": 2,
+        "numeric_value": null,
+        "text_value": "negative",
+        "unit": "mg/dL",
+        "reference_low": "1.00",
+        "reference_high": "10.00",
+        "reference_text": "Reference Text for clinic record 2",
+        "measured_at": "2026-11-02 10:00:00+00:00",
+        "version_number": 1,
+        "status": "final",
+        "lab_order_id": 2,
+        "lab_test_parameter_id": 2
+      },
+      {
+        "lab_result_id": 3,
+        "numeric_value": "5.00",
+        "text_value": null,
+        "unit": "mg/dL",
+        "reference_low": "1.00",
+        "reference_high": "10.00",
+        "reference_text": "Reference Text for clinic record 3",
+        "measured_at": "2026-11-03 10:00:00+00:00",
+        "version_number": 1,
+        "status": "corrected",
+        "lab_order_id": 3,
+        "lab_test_parameter_id": 3
+      },
+      {
+        "lab_result_id": 4,
+        "numeric_value": null,
+        "text_value": "not detected",
+        "unit": "mg/dL",
+        "reference_low": "1.00",
+        "reference_high": "10.00",
+        "reference_text": "Reference Text for clinic record 4",
+        "measured_at": "2026-11-04 10:00:00+00:00",
+        "version_number": 1,
+        "status": "preliminary",
+        "lab_order_id": 4,
+        "lab_test_parameter_id": 4
+      },
+      {
+        "lab_result_id": 5,
+        "numeric_value": "5.00",
+        "text_value": null,
+        "unit": "mg/dL",
+        "reference_low": "1.00",
+        "reference_high": "10.00",
+        "reference_text": "Reference Text for clinic record 5",
+        "measured_at": "2026-11-05 10:00:00+00:00",
+        "version_number": 1,
+        "status": "final",
+        "lab_order_id": 5,
+        "lab_test_parameter_id": 5
+      },
+      {
+        "lab_result_id": 6,
+        "numeric_value": null,
+        "text_value": "negative",
+        "unit": "mg/dL",
+        "reference_low": "1.00",
+        "reference_high": "10.00",
+        "reference_text": "Reference Text for clinic record 6",
+        "measured_at": "2026-11-06 10:00:00+00:00",
+        "version_number": 1,
+        "status": "corrected",
+        "lab_order_id": 6,
+        "lab_test_parameter_id": 6
+      },
+      {
+        "lab_result_id": 7,
+        "numeric_value": "5.00",
+        "text_value": null,
+        "unit": "mg/dL",
+        "reference_low": "1.00",
+        "reference_high": "10.00",
+        "reference_text": "Reference Text for clinic record 7",
+        "measured_at": "2026-11-07 10:00:00+00:00",
+        "version_number": 1,
+        "status": "preliminary",
+        "lab_order_id": 7,
+        "lab_test_parameter_id": 7
+      },
+      {
+        "lab_result_id": 8,
+        "numeric_value": null,
+        "text_value": "not detected",
+        "unit": "mg/dL",
+        "reference_low": "1.00",
+        "reference_high": "10.00",
+        "reference_text": "Reference Text for clinic record 8",
+        "measured_at": "2026-11-08 10:00:00+00:00",
+        "version_number": 1,
+        "status": "final",
+        "lab_order_id": 8,
+        "lab_test_parameter_id": 8
+      }
+    ],
+    "clinical_attachment": [
+      {
+        "clinical_attachment_id": 1,
+        "file_path": "/srv/pawcare/attachments/radiology_0001.pdf",
+        "file_type": "application/pdf",
+        "file_size_bytes": 26000,
+        "uploaded_at": "2026-11-01 10:00:00+00:00",
+        "medical_record_id": 1,
+        "lab_order_id": null,
+        "uploaded_by_staff_id": 1
+      },
+      {
+        "clinical_attachment_id": 2,
+        "file_path": "/srv/pawcare/attachments/radiology_0002.pdf",
+        "file_type": "application/pdf",
+        "file_size_bytes": 27000,
+        "uploaded_at": "2026-11-02 10:00:00+00:00",
+        "medical_record_id": 2,
+        "lab_order_id": 2,
+        "uploaded_by_staff_id": 2
+      },
+      {
+        "clinical_attachment_id": 3,
+        "file_path": "/srv/pawcare/attachments/radiology_0003.pdf",
+        "file_type": "application/pdf",
+        "file_size_bytes": 28000,
+        "uploaded_at": "2026-11-03 10:00:00+00:00",
+        "medical_record_id": 3,
+        "lab_order_id": 3,
+        "uploaded_by_staff_id": 3
+      },
+      {
+        "clinical_attachment_id": 4,
+        "file_path": "/srv/pawcare/attachments/radiology_0004.pdf",
+        "file_type": "application/pdf",
+        "file_size_bytes": 29000,
+        "uploaded_at": "2026-11-04 10:00:00+00:00",
+        "medical_record_id": 4,
+        "lab_order_id": 4,
+        "uploaded_by_staff_id": 4
+      },
+      {
+        "clinical_attachment_id": 5,
+        "file_path": "/srv/pawcare/attachments/radiology_0005.pdf",
+        "file_type": "application/pdf",
+        "file_size_bytes": 30000,
+        "uploaded_at": "2026-11-05 10:00:00+00:00",
+        "medical_record_id": 5,
+        "lab_order_id": 5,
+        "uploaded_by_staff_id": 5
+      },
+      {
+        "clinical_attachment_id": 6,
+        "file_path": "/srv/pawcare/attachments/radiology_0006.pdf",
+        "file_type": "application/pdf",
+        "file_size_bytes": 31000,
+        "uploaded_at": "2026-11-06 10:00:00+00:00",
+        "medical_record_id": 6,
+        "lab_order_id": 6,
+        "uploaded_by_staff_id": 6
+      },
+      {
+        "clinical_attachment_id": 7,
+        "file_path": "/srv/pawcare/attachments/radiology_0007.pdf",
+        "file_type": "application/pdf",
+        "file_size_bytes": 32000,
+        "uploaded_at": "2026-11-07 10:00:00+00:00",
+        "medical_record_id": 7,
+        "lab_order_id": 7,
+        "uploaded_by_staff_id": 7
+      },
+      {
+        "clinical_attachment_id": 8,
+        "file_path": "/srv/pawcare/attachments/radiology_0008.pdf",
+        "file_type": "application/pdf",
+        "file_size_bytes": 33000,
+        "uploaded_at": "2026-11-08 10:00:00+00:00",
+        "medical_record_id": 8,
+        "lab_order_id": 8,
+        "uploaded_by_staff_id": 8
+      }
+    ],
+    "product": [
+      {
+        "product_id": 1,
+        "sku": "MED-101",
+        "name": "Amoxicillin tablets",
+        "category": "medicine",
+        "unit": "piece",
+        "manufacturer": null,
+        "default_price": "11.0000",
+        "active_ingredient": null,
+        "prescription_only": true,
+        "active": true
+      },
+      {
+        "product_id": 2,
+        "sku": "MED-102",
+        "name": "Meloxicam oral liquid",
+        "category": "medicine",
+        "unit": "piece",
+        "manufacturer": "HappyPaws",
+        "default_price": "12.0000",
+        "active_ingredient": "Antigen formulation",
+        "prescription_only": false,
+        "active": true
+      },
+      {
+        "product_id": 3,
+        "sku": "VAC-103",
+        "name": "Rabies vaccine",
+        "category": "vaccine",
+        "unit": "piece",
+        "manufacturer": "VitaCare",
+        "default_price": "13.0000",
+        "active_ingredient": "Cephalexin",
+        "prescription_only": true,
+        "active": true
+      },
+      {
+        "product_id": 4,
+        "sku": "FOOD-104",
+        "name": "Digestive care kibble",
+        "category": "food",
+        "unit": "piece",
+        "manufacturer": "Northfield Pharma",
+        "default_price": "14.0000",
+        "active_ingredient": "Amoxicillin",
+        "prescription_only": false,
+        "active": true
+      },
+      {
+        "product_id": 5,
+        "sku": "TOY-105",
+        "name": "Rope tug toy",
+        "category": "toy",
+        "unit": "piece",
+        "manufacturer": "VetHealth Labs",
+        "default_price": "15.0000",
+        "active_ingredient": "Meloxicam",
+        "prescription_only": true,
+        "active": true
+      },
+      {
+        "product_id": 6,
+        "sku": "ACC-106",
+        "name": "Adjustable harness",
+        "category": "accessory",
+        "unit": "piece",
+        "manufacturer": "HappyPaws",
+        "default_price": "16.0000",
+        "active_ingredient": "Antigen formulation",
+        "prescription_only": false,
+        "active": true
+      },
+      {
+        "product_id": 7,
+        "sku": "SUP-107",
+        "name": "Sterile dressings",
+        "category": "supply",
+        "unit": "piece",
+        "manufacturer": "VitaCare",
+        "default_price": "17.0000",
+        "active_ingredient": "Cephalexin",
+        "prescription_only": true,
+        "active": true
+      },
+      {
+        "product_id": 8,
+        "sku": "MED-108",
+        "name": "Cephalexin capsules",
+        "category": "medicine",
+        "unit": "piece",
+        "manufacturer": "Northfield Pharma",
+        "default_price": "18.0000",
+        "active_ingredient": "Amoxicillin",
+        "prescription_only": false,
+        "active": true
+      }
+    ],
+    "supplier": [
+      {
+        "supplier_id": 1,
+        "name": "MedSupply Distribution",
+        "contact_person": null,
+        "phone": null,
+        "email": null,
+        "address": null
+      },
+      {
+        "supplier_id": 2,
+        "name": "PetPro Distribution",
+        "contact_person": "Owen Okafor",
+        "phone": "+12025551202",
+        "email": "supplier2@pawcare.example.org",
+        "address": "114 Willow Avenue, Brookfield"
+      },
+      {
+        "supplier_id": 3,
+        "name": "VitalVet Distribution",
+        "contact_person": "Lena Wilson",
+        "phone": "+12025551203",
+        "email": "supplier3@pawcare.example.org",
+        "address": "121 Willow Avenue, Brookfield"
+      },
+      {
+        "supplier_id": 4,
+        "name": "CareFirst Distribution",
+        "contact_person": "Mateo Kim",
+        "phone": "+12025551204",
+        "email": "supplier4@pawcare.example.org",
+        "address": "128 Willow Avenue, Brookfield"
+      },
+      {
+        "supplier_id": 5,
+        "name": "Westbrook Distribution",
+        "contact_person": "Clara Gomez",
+        "phone": "+12025551205",
+        "email": "supplier5@pawcare.example.org",
+        "address": "135 Willow Avenue, Brookfield"
+      },
+      {
+        "supplier_id": 6,
+        "name": "Greenfield Distribution",
+        "contact_person": "Ethan Patel",
+        "phone": "+12025551206",
+        "email": "supplier6@pawcare.example.org",
+        "address": "142 Willow Avenue, Brookfield"
+      },
+      {
+        "supplier_id": 7,
+        "name": "BlueLake Distribution",
+        "contact_person": "Amira Fischer",
+        "phone": "+12025551207",
+        "email": "supplier7@pawcare.example.org",
+        "address": "149 Willow Avenue, Brookfield"
+      },
+      {
+        "supplier_id": 8,
+        "name": "Sunrise Distribution",
+        "contact_person": "Noah Walker",
+        "phone": "+12025551208",
+        "email": "supplier8@pawcare.example.org",
+        "address": "156 Willow Avenue, Brookfield"
+      }
+    ],
+    "supplier_product": [
+      {
+        "supplier_product_id": 1,
+        "supplier_code": null,
+        "supplier_id": 1,
+        "product_id": 1
+      },
+      {
+        "supplier_product_id": 2,
+        "supplier_code": "VENDOR-25002",
+        "supplier_id": 2,
+        "product_id": 2
+      },
+      {
+        "supplier_product_id": 3,
+        "supplier_code": "VENDOR-25003",
+        "supplier_id": 3,
+        "product_id": 3
+      },
+      {
+        "supplier_product_id": 4,
+        "supplier_code": "VENDOR-25004",
+        "supplier_id": 4,
+        "product_id": 4
+      },
+      {
+        "supplier_product_id": 5,
+        "supplier_code": "VENDOR-25005",
+        "supplier_id": 5,
+        "product_id": 5
+      },
+      {
+        "supplier_product_id": 6,
+        "supplier_code": "VENDOR-25006",
+        "supplier_id": 6,
+        "product_id": 6
+      },
+      {
+        "supplier_product_id": 7,
+        "supplier_code": "VENDOR-25007",
+        "supplier_id": 7,
+        "product_id": 7
+      },
+      {
+        "supplier_product_id": 8,
+        "supplier_code": "VENDOR-25008",
+        "supplier_id": 8,
+        "product_id": 8
+      }
+    ],
+    "inventory_batch": [
+      {
+        "inventory_batch_id": 1,
+        "batch_number": "BATCH-2026-0001",
+        "expiry_on": "2028-09-15",
+        "purchase_on": "2026-08-01",
+        "purchase_price": "11.0000",
+        "product_id": 1,
+        "supplier_id": null
+      },
+      {
+        "inventory_batch_id": 2,
+        "batch_number": "BATCH-2026-0002",
+        "expiry_on": "2028-09-15",
+        "purchase_on": "2026-08-01",
+        "purchase_price": "12.0000",
+        "product_id": 2,
+        "supplier_id": 2
+      },
+      {
+        "inventory_batch_id": 3,
+        "batch_number": "BATCH-2026-0003",
+        "expiry_on": "2028-09-15",
+        "purchase_on": "2026-08-01",
+        "purchase_price": "13.0000",
+        "product_id": 3,
+        "supplier_id": 3
+      },
+      {
+        "inventory_batch_id": 4,
+        "batch_number": null,
+        "expiry_on": null,
+        "purchase_on": "2026-08-01",
+        "purchase_price": "14.0000",
+        "product_id": 4,
+        "supplier_id": 4
+      },
+      {
+        "inventory_batch_id": 5,
+        "batch_number": "BATCH-2026-0005",
+        "expiry_on": null,
+        "purchase_on": "2026-08-01",
+        "purchase_price": "15.0000",
+        "product_id": 5,
+        "supplier_id": 5
+      },
+      {
+        "inventory_batch_id": 6,
+        "batch_number": "BATCH-2026-0006",
+        "expiry_on": null,
+        "purchase_on": "2026-08-01",
+        "purchase_price": "16.0000",
+        "product_id": 6,
+        "supplier_id": 6
+      },
+      {
+        "inventory_batch_id": 7,
+        "batch_number": "BATCH-2026-0007",
+        "expiry_on": null,
+        "purchase_on": "2026-08-01",
+        "purchase_price": "17.0000",
+        "product_id": 7,
+        "supplier_id": 7
+      },
+      {
+        "inventory_batch_id": 8,
+        "batch_number": "BATCH-2026-0008",
+        "expiry_on": "2028-09-15",
+        "purchase_on": "2026-08-01",
+        "purchase_price": "18.0000",
+        "product_id": 8,
+        "supplier_id": 8
+      }
+    ],
+    "branch_batch_stock": [
+      {
+        "branch_batch_stock_id": 1,
+        "available_qty": "5.000",
+        "quarantined_qty": "11.000",
+        "branch_id": 1,
+        "inventory_batch_id": 1
+      },
+      {
+        "branch_batch_stock_id": 2,
+        "available_qty": "5.000",
+        "quarantined_qty": "12.000",
+        "branch_id": 2,
+        "inventory_batch_id": 2
+      },
+      {
+        "branch_batch_stock_id": 3,
+        "available_qty": "5.000",
+        "quarantined_qty": "13.000",
+        "branch_id": 3,
+        "inventory_batch_id": 3
+      },
+      {
+        "branch_batch_stock_id": 4,
+        "available_qty": "5.000",
+        "quarantined_qty": "14.000",
+        "branch_id": 4,
+        "inventory_batch_id": 4
+      },
+      {
+        "branch_batch_stock_id": 5,
+        "available_qty": "5.000",
+        "quarantined_qty": "15.000",
+        "branch_id": 5,
+        "inventory_batch_id": 5
+      },
+      {
+        "branch_batch_stock_id": 6,
+        "available_qty": "5.000",
+        "quarantined_qty": "16.000",
+        "branch_id": 6,
+        "inventory_batch_id": 6
+      },
+      {
+        "branch_batch_stock_id": 7,
+        "available_qty": "5.000",
+        "quarantined_qty": "17.000",
+        "branch_id": 7,
+        "inventory_batch_id": 7
+      },
+      {
+        "branch_batch_stock_id": 8,
+        "available_qty": "5.000",
+        "quarantined_qty": "18.000",
+        "branch_id": 8,
+        "inventory_batch_id": 8
+      }
+    ],
+    "branch_item_setting": [
+      {
+        "branch_item_setting_id": 1,
+        "reorder_qty": "5.000",
+        "branch_id": 1,
+        "product_id": 1
+      },
+      {
+        "branch_item_setting_id": 2,
+        "reorder_qty": "5.000",
+        "branch_id": 2,
+        "product_id": 2
+      },
+      {
+        "branch_item_setting_id": 3,
+        "reorder_qty": "5.000",
+        "branch_id": 3,
+        "product_id": 3
+      },
+      {
+        "branch_item_setting_id": 4,
+        "reorder_qty": "5.000",
+        "branch_id": 4,
+        "product_id": 4
+      },
+      {
+        "branch_item_setting_id": 5,
+        "reorder_qty": "5.000",
+        "branch_id": 5,
+        "product_id": 5
+      },
+      {
+        "branch_item_setting_id": 6,
+        "reorder_qty": "5.000",
+        "branch_id": 6,
+        "product_id": 6
+      },
+      {
+        "branch_item_setting_id": 7,
+        "reorder_qty": "5.000",
+        "branch_id": 7,
+        "product_id": 7
+      },
+      {
+        "branch_item_setting_id": 8,
+        "reorder_qty": "5.000",
+        "branch_id": 8,
+        "product_id": 8
+      }
+    ],
+    "stock_transfer": [
+      {
+        "stock_transfer_id": 1,
+        "requested_at": "2026-11-01 10:00:00+00:00",
+        "completed_at": null,
+        "status": "requested",
+        "reason": null,
+        "source_branch_id": 1,
+        "dest_branch_id": 2,
+        "created_by_staff_id": 1
+      },
+      {
+        "stock_transfer_id": 2,
+        "requested_at": "2026-11-02 10:00:00+00:00",
+        "completed_at": "2026-11-02 10:00:00+00:00",
+        "status": "completed",
+        "reason": "Routine follow-up",
+        "source_branch_id": 2,
+        "dest_branch_id": 3,
+        "created_by_staff_id": 2
+      },
+      {
+        "stock_transfer_id": 3,
+        "requested_at": "2026-11-03 10:00:00+00:00",
+        "completed_at": "2026-11-03 10:00:00+00:00",
+        "status": "cancelled",
+        "reason": "Vaccination appointment",
+        "source_branch_id": 3,
+        "dest_branch_id": 4,
+        "created_by_staff_id": 3
+      },
+      {
+        "stock_transfer_id": 4,
+        "requested_at": "2026-11-04 10:00:00+00:00",
+        "completed_at": "2026-11-04 10:00:00+00:00",
+        "status": "requested",
+        "reason": "Skin irritation review",
+        "source_branch_id": 4,
+        "dest_branch_id": 5,
+        "created_by_staff_id": 4
+      },
+      {
+        "stock_transfer_id": 5,
+        "requested_at": "2026-11-05 10:00:00+00:00",
+        "completed_at": "2026-11-05 10:00:00+00:00",
+        "status": "completed",
+        "reason": "Dental examination",
+        "source_branch_id": 5,
+        "dest_branch_id": 6,
+        "created_by_staff_id": 5
+      },
+      {
+        "stock_transfer_id": 6,
+        "requested_at": "2026-11-06 10:00:00+00:00",
+        "completed_at": "2026-11-06 10:00:00+00:00",
+        "status": "cancelled",
+        "reason": "Diagnostic blood test",
+        "source_branch_id": 6,
+        "dest_branch_id": 7,
+        "created_by_staff_id": 6
+      },
+      {
+        "stock_transfer_id": 7,
+        "requested_at": "2026-11-07 10:00:00+00:00",
+        "completed_at": "2026-11-07 10:00:00+00:00",
+        "status": "requested",
+        "reason": "Ear examination",
+        "source_branch_id": 7,
+        "dest_branch_id": 8,
+        "created_by_staff_id": 7
+      },
+      {
+        "stock_transfer_id": 8,
+        "requested_at": "2026-11-08 10:00:00+00:00",
+        "completed_at": "2026-11-08 10:00:00+00:00",
+        "status": "completed",
+        "reason": "Postoperative check",
+        "source_branch_id": 8,
+        "dest_branch_id": 1,
+        "created_by_staff_id": 8
+      }
+    ],
+    "stock_movement": [
+      {
+        "stock_movement_id": 1,
+        "movement_type": "received",
+        "qty_delta": "5.000",
+        "occurred_at": "2026-11-01 10:00:00+00:00",
+        "reason": null,
+        "branch_id": 1,
+        "inventory_batch_id": 1,
+        "handled_by_staff_id": 1,
+        "stock_transfer_id": null,
+        "performed_procedure_id": null,
+        "invoice_line_id": null
+      },
+      {
+        "stock_movement_id": 2,
+        "movement_type": "sold",
+        "qty_delta": "-1.000",
+        "occurred_at": "2026-11-02 10:00:00+00:00",
+        "reason": "Routine follow-up",
+        "branch_id": 2,
+        "inventory_batch_id": 2,
+        "handled_by_staff_id": 2,
+        "stock_transfer_id": 2,
+        "performed_procedure_id": 2,
+        "invoice_line_id": 2
+      },
+      {
+        "stock_movement_id": 3,
+        "movement_type": "clinical_use",
+        "qty_delta": "5.000",
+        "occurred_at": "2026-11-03 10:00:00+00:00",
+        "reason": "Vaccination appointment",
+        "branch_id": 3,
+        "inventory_batch_id": 3,
+        "handled_by_staff_id": 3,
+        "stock_transfer_id": 3,
+        "performed_procedure_id": 3,
+        "invoice_line_id": 3
+      },
+      {
+        "stock_movement_id": 4,
+        "movement_type": "transfer_out",
+        "qty_delta": "-1.000",
+        "occurred_at": "2026-11-04 10:00:00+00:00",
+        "reason": "Skin irritation review",
+        "branch_id": 4,
+        "inventory_batch_id": 4,
+        "handled_by_staff_id": 4,
+        "stock_transfer_id": 4,
+        "performed_procedure_id": 4,
+        "invoice_line_id": 4
+      },
+      {
+        "stock_movement_id": 5,
+        "movement_type": "transfer_in",
+        "qty_delta": "5.000",
+        "occurred_at": "2026-11-05 10:00:00+00:00",
+        "reason": "Dental examination",
+        "branch_id": 5,
+        "inventory_batch_id": 5,
+        "handled_by_staff_id": 5,
+        "stock_transfer_id": 5,
+        "performed_procedure_id": 5,
+        "invoice_line_id": 5
+      },
+      {
+        "stock_movement_id": 6,
+        "movement_type": "expiry_disposal",
+        "qty_delta": "-1.000",
+        "occurred_at": "2026-11-06 10:00:00+00:00",
+        "reason": "Diagnostic blood test",
+        "branch_id": 6,
+        "inventory_batch_id": 6,
+        "handled_by_staff_id": 6,
+        "stock_transfer_id": 6,
+        "performed_procedure_id": 6,
+        "invoice_line_id": 6
+      },
+      {
+        "stock_movement_id": 7,
+        "movement_type": "return",
+        "qty_delta": "5.000",
+        "occurred_at": "2026-11-07 10:00:00+00:00",
+        "reason": "Ear examination",
+        "branch_id": 7,
+        "inventory_batch_id": 7,
+        "handled_by_staff_id": 7,
+        "stock_transfer_id": 7,
+        "performed_procedure_id": 7,
+        "invoice_line_id": 7
+      },
+      {
+        "stock_movement_id": 8,
+        "movement_type": "adjustment",
+        "qty_delta": "-1.000",
+        "occurred_at": "2026-11-08 10:00:00+00:00",
+        "reason": "Postoperative check",
+        "branch_id": 8,
+        "inventory_batch_id": 8,
+        "handled_by_staff_id": 8,
+        "stock_transfer_id": 8,
+        "performed_procedure_id": 8,
+        "invoice_line_id": 8
+      }
+    ],
+    "inventory_return": [
+      {
+        "inventory_return_id": 1,
+        "returned_at": "2026-11-01 10:00:00+00:00",
+        "condition": "sealed",
+        "disposition": "quarantine",
+        "reason": "Annual wellness consultation",
+        "stock_movement_id": 1
+      },
+      {
+        "inventory_return_id": 2,
+        "returned_at": "2026-11-02 10:00:00+00:00",
+        "condition": "damaged",
+        "disposition": "release",
+        "reason": "Routine follow-up",
+        "stock_movement_id": 2
+      },
+      {
+        "inventory_return_id": 3,
+        "returned_at": "2026-11-03 10:00:00+00:00",
+        "condition": "expired",
+        "disposition": "discard",
+        "reason": "Vaccination appointment",
+        "stock_movement_id": 3
+      },
+      {
+        "inventory_return_id": 4,
+        "returned_at": "2026-11-04 10:00:00+00:00",
+        "condition": "unknown",
+        "disposition": "quarantine",
+        "reason": "Skin irritation review",
+        "stock_movement_id": 4
+      },
+      {
+        "inventory_return_id": 5,
+        "returned_at": "2026-11-05 10:00:00+00:00",
+        "condition": "sealed",
+        "disposition": "release",
+        "reason": "Dental examination",
+        "stock_movement_id": 5
+      },
+      {
+        "inventory_return_id": 6,
+        "returned_at": "2026-11-06 10:00:00+00:00",
+        "condition": "damaged",
+        "disposition": "discard",
+        "reason": "Diagnostic blood test",
+        "stock_movement_id": 6
+      },
+      {
+        "inventory_return_id": 7,
+        "returned_at": "2026-11-07 10:00:00+00:00",
+        "condition": "expired",
+        "disposition": "quarantine",
+        "reason": "Ear examination",
+        "stock_movement_id": 7
+      },
+      {
+        "inventory_return_id": 8,
+        "returned_at": "2026-11-08 10:00:00+00:00",
+        "condition": "unknown",
+        "disposition": "release",
+        "reason": "Postoperative check",
+        "stock_movement_id": 8
+      }
+    ],
+    "product_price_history": [
+      {
+        "product_price_history_id": 1,
+        "price": "11.00",
+        "effective_from": "2026-01-01",
+        "effective_to": null,
+        "product_id": 1
+      },
+      {
+        "product_price_history_id": 2,
+        "price": "12.00",
+        "effective_from": "2026-01-01",
+        "effective_to": "2027-11-15",
+        "product_id": 2
+      },
+      {
+        "product_price_history_id": 3,
+        "price": "13.00",
+        "effective_from": "2026-01-01",
+        "effective_to": "2027-11-15",
+        "product_id": 3
+      },
+      {
+        "product_price_history_id": 4,
+        "price": "14.00",
+        "effective_from": "2026-01-01",
+        "effective_to": "2027-11-15",
+        "product_id": 4
+      },
+      {
+        "product_price_history_id": 5,
+        "price": "15.00",
+        "effective_from": "2026-01-01",
+        "effective_to": "2027-11-15",
+        "product_id": 5
+      },
+      {
+        "product_price_history_id": 6,
+        "price": "16.00",
+        "effective_from": "2026-01-01",
+        "effective_to": "2027-11-15",
+        "product_id": 6
+      },
+      {
+        "product_price_history_id": 7,
+        "price": "17.00",
+        "effective_from": "2026-01-01",
+        "effective_to": "2027-11-15",
+        "product_id": 7
+      },
+      {
+        "product_price_history_id": 8,
+        "price": "18.00",
+        "effective_from": "2026-01-01",
+        "effective_to": "2027-11-15",
+        "product_id": 8
+      }
+    ],
+    "procedure_price_history": [
+      {
+        "procedure_price_history_id": 1,
+        "price": "11.00",
+        "effective_from": "2026-01-01",
+        "effective_to": null,
+        "procedure_catalog_id": 1
+      },
+      {
+        "procedure_price_history_id": 2,
+        "price": "12.00",
+        "effective_from": "2026-01-01",
+        "effective_to": "2027-11-15",
+        "procedure_catalog_id": 2
+      },
+      {
+        "procedure_price_history_id": 3,
+        "price": "13.00",
+        "effective_from": "2026-01-01",
+        "effective_to": "2027-11-15",
+        "procedure_catalog_id": 3
+      },
+      {
+        "procedure_price_history_id": 4,
+        "price": "14.00",
+        "effective_from": "2026-01-01",
+        "effective_to": "2027-11-15",
+        "procedure_catalog_id": 4
+      },
+      {
+        "procedure_price_history_id": 5,
+        "price": "15.00",
+        "effective_from": "2026-01-01",
+        "effective_to": "2027-11-15",
+        "procedure_catalog_id": 5
+      },
+      {
+        "procedure_price_history_id": 6,
+        "price": "16.00",
+        "effective_from": "2026-01-01",
+        "effective_to": "2027-11-15",
+        "procedure_catalog_id": 6
+      },
+      {
+        "procedure_price_history_id": 7,
+        "price": "17.00",
+        "effective_from": "2026-01-01",
+        "effective_to": "2027-11-15",
+        "procedure_catalog_id": 7
+      },
+      {
+        "procedure_price_history_id": 8,
+        "price": "18.00",
+        "effective_from": "2026-01-01",
+        "effective_to": "2027-11-15",
+        "procedure_catalog_id": 8
+      }
+    ],
+    "invoice": [
+      {
+        "invoice_id": 1,
+        "invoice_number": "BR01-2026-00001",
+        "invoice_year": 2026,
+        "sequence_no": 1,
+        "issued_at": "2026-11-01 11:00:00+00:00",
+        "created_at": "2026-11-01 10:00:00+00:00",
+        "status": "cancelled",
+        "billing_responsibility": "owner",
+        "discount_type": "none",
+        "discount_value": "0.00",
+        "tax_total": "1.50",
+        "invoice_total": "31.50",
+        "applied_loyalty_tier": "none",
+        "branch_id": 1,
+        "appointment_id": 1,
+        "billed_owner_id": 1,
+        "replaces_invoice_id": null
+      },
+      {
+        "invoice_id": 2,
+        "invoice_number": "BR02-2026-00002",
+        "invoice_year": 2026,
+        "sequence_no": 2,
+        "issued_at": "2026-11-02 11:00:00+00:00",
+        "created_at": "2026-11-02 10:00:00+00:00",
+        "status": "issued",
+        "billing_responsibility": "owner",
+        "discount_type": "fixed",
+        "discount_value": "2.00",
+        "tax_total": "1.40",
+        "invoice_total": "29.40",
+        "applied_loyalty_tier": "silver",
+        "branch_id": 2,
+        "appointment_id": 2,
+        "billed_owner_id": 2,
+        "replaces_invoice_id": 1
+      },
+      {
+        "invoice_id": 3,
+        "invoice_number": "BR03-2026-00003",
+        "invoice_year": 2026,
+        "sequence_no": 3,
+        "issued_at": "2026-11-03 11:00:00+00:00",
+        "created_at": "2026-11-03 10:00:00+00:00",
+        "status": "partially_paid",
+        "billing_responsibility": "owner",
+        "discount_type": "percentage",
+        "discount_value": "5.00",
+        "tax_total": "1.43",
+        "invoice_total": "29.93",
+        "applied_loyalty_tier": "gold",
+        "branch_id": 3,
+        "appointment_id": 3,
+        "billed_owner_id": 3,
+        "replaces_invoice_id": null
+      },
+      {
+        "invoice_id": 4,
+        "invoice_number": "BR04-2026-00004",
+        "invoice_year": 2026,
+        "sequence_no": 4,
+        "issued_at": "2026-11-04 11:00:00+00:00",
+        "created_at": "2026-11-04 10:00:00+00:00",
+        "status": "paid",
+        "billing_responsibility": "owner",
+        "discount_type": "none",
+        "discount_value": "0.00",
+        "tax_total": "1.50",
+        "invoice_total": "31.50",
+        "applied_loyalty_tier": "none",
+        "branch_id": 4,
+        "appointment_id": 4,
+        "billed_owner_id": 4,
+        "replaces_invoice_id": null
+      },
+      {
+        "invoice_id": 5,
+        "invoice_number": "BR05-2026-00005",
+        "invoice_year": 2026,
+        "sequence_no": 5,
+        "issued_at": null,
+        "created_at": "2026-11-05 10:00:00+00:00",
+        "status": "draft",
+        "billing_responsibility": "anonymous",
+        "discount_type": "none",
+        "discount_value": "0.00",
+        "tax_total": "1.50",
+        "invoice_total": "31.50",
+        "applied_loyalty_tier": "silver",
+        "branch_id": 5,
+        "appointment_id": null,
+        "billed_owner_id": null,
+        "replaces_invoice_id": null
+      },
+      {
+        "invoice_id": 6,
+        "invoice_number": "BR06-2026-00006",
+        "invoice_year": 2026,
+        "sequence_no": 6,
+        "issued_at": "2026-11-06 11:00:00+00:00",
+        "created_at": "2026-11-06 10:00:00+00:00",
+        "status": "issued",
+        "billing_responsibility": "clinic_funded",
+        "discount_type": "none",
+        "discount_value": "0.00",
+        "tax_total": "1.50",
+        "invoice_total": "31.50",
+        "applied_loyalty_tier": "gold",
+        "branch_id": 6,
+        "appointment_id": 6,
+        "billed_owner_id": null,
+        "replaces_invoice_id": null
+      },
+      {
+        "invoice_id": 7,
+        "invoice_number": "BR07-2026-00007",
+        "invoice_year": 2026,
+        "sequence_no": 7,
+        "issued_at": "2026-11-07 11:00:00+00:00",
+        "created_at": "2026-11-07 10:00:00+00:00",
+        "status": "issued",
+        "billing_responsibility": "uncollectible",
+        "discount_type": "none",
+        "discount_value": "0.00",
+        "tax_total": "1.50",
+        "invoice_total": "31.50",
+        "applied_loyalty_tier": "none",
+        "branch_id": 7,
+        "appointment_id": 7,
+        "billed_owner_id": null,
+        "replaces_invoice_id": null
+      },
+      {
+        "invoice_id": 8,
+        "invoice_number": "BR08-2026-00008",
+        "invoice_year": 2026,
+        "sequence_no": 8,
+        "issued_at": "2026-11-08 11:00:00+00:00",
+        "created_at": "2026-11-08 10:00:00+00:00",
+        "status": "partially_paid",
+        "billing_responsibility": "owner",
+        "discount_type": "none",
+        "discount_value": "0.00",
+        "tax_total": "1.50",
+        "invoice_total": "31.50",
+        "applied_loyalty_tier": "silver",
+        "branch_id": 8,
+        "appointment_id": 8,
+        "billed_owner_id": 4,
+        "replaces_invoice_id": null
+      }
+    ],
+    "invoice_line": [
+      {
+        "invoice_line_id": 1,
+        "line_type": "procedure",
+        "description": "Consultation fee",
+        "qty": "1.000",
+        "unit_price": "30.0000",
+        "line_discount": "0.00",
+        "invoice_discount_allocated": "0.00",
+        "tax_rate": "5.00",
+        "tax_amount": "1.50",
+        "line_total": "31.50",
+        "invoice_id": 1,
+        "procedure_catalog_id": 1,
+        "product_id": null
+      },
+      {
+        "invoice_line_id": 2,
+        "line_type": "medicine",
+        "description": "Antibiotic medicine",
+        "qty": "1.000",
+        "unit_price": "30.0000",
+        "line_discount": "0.00",
+        "invoice_discount_allocated": "2.00",
+        "tax_rate": "5.00",
+        "tax_amount": "1.40",
+        "line_total": "29.40",
+        "invoice_id": 2,
+        "procedure_catalog_id": null,
+        "product_id": 1
+      },
+      {
+        "invoice_line_id": 3,
+        "line_type": "product",
+        "description": "Vaccination service",
+        "qty": "1.000",
+        "unit_price": "30.0000",
+        "line_discount": "0.00",
+        "invoice_discount_allocated": "1.50",
+        "tax_rate": "5.00",
+        "tax_amount": "1.43",
+        "line_total": "29.93",
+        "invoice_id": 3,
+        "procedure_catalog_id": null,
+        "product_id": 3
+      },
+      {
+        "invoice_line_id": 4,
+        "line_type": "other",
+        "description": "Retail item",
+        "qty": "1.000",
+        "unit_price": "30.0000",
+        "line_discount": "0.00",
+        "invoice_discount_allocated": "0.00",
+        "tax_rate": "5.00",
+        "tax_amount": "1.50",
+        "line_total": "31.50",
+        "invoice_id": 4,
+        "procedure_catalog_id": null,
+        "product_id": null
+      },
+      {
+        "invoice_line_id": 5,
+        "line_type": "procedure",
+        "description": "Dental care",
+        "qty": "1.000",
+        "unit_price": "30.0000",
+        "line_discount": "0.00",
+        "invoice_discount_allocated": "0.00",
+        "tax_rate": "5.00",
+        "tax_amount": "1.50",
+        "line_total": "31.50",
+        "invoice_id": 5,
+        "procedure_catalog_id": 5,
+        "product_id": null
+      },
+      {
+        "invoice_line_id": 6,
+        "line_type": "medicine",
+        "description": "Clinical supplies",
+        "qty": "1.000",
+        "unit_price": "30.0000",
+        "line_discount": "0.00",
+        "invoice_discount_allocated": "0.00",
+        "tax_rate": "5.00",
+        "tax_amount": "1.50",
+        "line_total": "31.50",
+        "invoice_id": 6,
+        "procedure_catalog_id": null,
+        "product_id": 1
+      },
+      {
+        "invoice_line_id": 7,
+        "line_type": "product",
+        "description": "Lab service",
+        "qty": "1.000",
+        "unit_price": "30.0000",
+        "line_discount": "0.00",
+        "invoice_discount_allocated": "0.00",
+        "tax_rate": "5.00",
+        "tax_amount": "1.50",
+        "line_total": "31.50",
+        "invoice_id": 7,
+        "procedure_catalog_id": null,
+        "product_id": 7
+      },
+      {
+        "invoice_line_id": 8,
+        "line_type": "other",
+        "description": "Follow-up service",
+        "qty": "1.000",
+        "unit_price": "30.0000",
+        "line_discount": "0.00",
+        "invoice_discount_allocated": "0.00",
+        "tax_rate": "5.00",
+        "tax_amount": "1.50",
+        "line_total": "31.50",
+        "invoice_id": 8,
+        "procedure_catalog_id": null,
+        "product_id": null
+      }
+    ],
+    "payment": [
+      {
+        "payment_id": 1,
+        "paid_at": "2026-11-20 10:00:00+00:00",
+        "amount": "7.00",
+        "method": "cash",
+        "reference_number": null,
+        "invoice_id": 3,
+        "received_by_staff_id": 1
+      },
+      {
+        "payment_id": 2,
+        "paid_at": "2026-11-20 10:00:00+00:00",
+        "amount": "7.00",
+        "method": "card",
+        "reference_number": "REF-2026002",
+        "invoice_id": 3,
+        "received_by_staff_id": 2
+      },
+      {
+        "payment_id": 3,
+        "paid_at": "2026-11-20 10:00:00+00:00",
+        "amount": "7.00",
+        "method": "bank_transfer",
+        "reference_number": "REF-2026003",
+        "invoice_id": 3,
+        "received_by_staff_id": 3
+      },
+      {
+        "payment_id": 4,
+        "paid_at": "2026-11-20 10:00:00+00:00",
+        "amount": "7.00",
+        "method": "online",
+        "reference_number": "REF-2026004",
+        "invoice_id": 3,
+        "received_by_staff_id": 4
+      },
+      {
+        "payment_id": 5,
+        "paid_at": "2026-11-20 10:00:00+00:00",
+        "amount": "8.88",
+        "method": "cash",
+        "reference_number": "REF-2026005",
+        "invoice_id": 4,
+        "received_by_staff_id": 5
+      },
+      {
+        "payment_id": 6,
+        "paid_at": "2026-11-20 10:00:00+00:00",
+        "amount": "8.88",
+        "method": "card",
+        "reference_number": "REF-2026006",
+        "invoice_id": 4,
+        "received_by_staff_id": 6
+      },
+      {
+        "payment_id": 7,
+        "paid_at": "2026-11-20 10:00:00+00:00",
+        "amount": "8.88",
+        "method": "bank_transfer",
+        "reference_number": "REF-2026007",
+        "invoice_id": 4,
+        "received_by_staff_id": 7
+      },
+      {
+        "payment_id": 8,
+        "paid_at": "2026-11-20 10:00:00+00:00",
+        "amount": "8.86",
+        "method": "online",
+        "reference_number": "REF-2026008",
+        "invoice_id": 4,
+        "received_by_staff_id": 8
+      }
+    ],
+    "payment_allocation": [
+      {
+        "payment_allocation_id": 1,
+        "amount": "6.00",
+        "allocated_at": "2026-11-01 10:00:00+00:00",
+        "payment_id": 1,
+        "invoice_id": 3
+      },
+      {
+        "payment_allocation_id": 2,
+        "amount": "6.00",
+        "allocated_at": "2026-11-02 10:00:00+00:00",
+        "payment_id": 2,
+        "invoice_id": 3
+      },
+      {
+        "payment_allocation_id": 3,
+        "amount": "6.00",
+        "allocated_at": "2026-11-03 10:00:00+00:00",
+        "payment_id": 3,
+        "invoice_id": 3
+      },
+      {
+        "payment_allocation_id": 4,
+        "amount": "6.00",
+        "allocated_at": "2026-11-04 10:00:00+00:00",
+        "payment_id": 4,
+        "invoice_id": 3
+      },
+      {
+        "payment_allocation_id": 5,
+        "amount": "7.88",
+        "allocated_at": "2026-11-05 10:00:00+00:00",
+        "payment_id": 5,
+        "invoice_id": 4
+      },
+      {
+        "payment_allocation_id": 6,
+        "amount": "7.88",
+        "allocated_at": "2026-11-06 10:00:00+00:00",
+        "payment_id": 6,
+        "invoice_id": 4
+      },
+      {
+        "payment_allocation_id": 7,
+        "amount": "7.88",
+        "allocated_at": "2026-11-07 10:00:00+00:00",
+        "payment_id": 7,
+        "invoice_id": 4
+      },
+      {
+        "payment_allocation_id": 8,
+        "amount": "7.86",
+        "allocated_at": "2026-11-08 10:00:00+00:00",
+        "payment_id": 8,
+        "invoice_id": 4
+      }
+    ],
+    "financial_adjustment": [
+      {
+        "financial_adjustment_id": 1,
+        "adjustment_type": "credit",
+        "amount": "11.00",
+        "effective_at": "2026-11-01 10:00:00+00:00",
+        "reason": "Annual wellness consultation",
+        "invoice_id": 1,
+        "authorized_by_staff_id": 1
+      },
+      {
+        "financial_adjustment_id": 2,
+        "adjustment_type": "cancellation_reversal",
+        "amount": "12.00",
+        "effective_at": "2026-11-02 10:00:00+00:00",
+        "reason": "Routine follow-up",
+        "invoice_id": 2,
+        "authorized_by_staff_id": 2
+      },
+      {
+        "financial_adjustment_id": 3,
+        "adjustment_type": "other",
+        "amount": "13.00",
+        "effective_at": "2026-11-03 10:00:00+00:00",
+        "reason": "Vaccination appointment",
+        "invoice_id": 3,
+        "authorized_by_staff_id": 3
+      },
+      {
+        "financial_adjustment_id": 4,
+        "adjustment_type": "credit",
+        "amount": "14.00",
+        "effective_at": "2026-11-04 10:00:00+00:00",
+        "reason": "Skin irritation review",
+        "invoice_id": 4,
+        "authorized_by_staff_id": 4
+      },
+      {
+        "financial_adjustment_id": 5,
+        "adjustment_type": "cancellation_reversal",
+        "amount": "15.00",
+        "effective_at": "2026-11-05 10:00:00+00:00",
+        "reason": "Dental examination",
+        "invoice_id": 5,
+        "authorized_by_staff_id": 5
+      },
+      {
+        "financial_adjustment_id": 6,
+        "adjustment_type": "other",
+        "amount": "16.00",
+        "effective_at": "2026-11-06 10:00:00+00:00",
+        "reason": "Diagnostic blood test",
+        "invoice_id": 6,
+        "authorized_by_staff_id": 6
+      },
+      {
+        "financial_adjustment_id": 7,
+        "adjustment_type": "credit",
+        "amount": "17.00",
+        "effective_at": "2026-11-07 10:00:00+00:00",
+        "reason": "Ear examination",
+        "invoice_id": 7,
+        "authorized_by_staff_id": 7
+      },
+      {
+        "financial_adjustment_id": 8,
+        "adjustment_type": "cancellation_reversal",
+        "amount": "18.00",
+        "effective_at": "2026-11-08 10:00:00+00:00",
+        "reason": "Postoperative check",
+        "invoice_id": 8,
+        "authorized_by_staff_id": 8
+      }
+    ],
+    "refund": [
+      {
+        "refund_id": 1,
+        "refunded_at": "2026-11-21 10:00:00+00:00",
+        "amount": "0.50",
+        "reason": "Annual wellness consultation",
+        "payment_id": 1,
+        "authorized_by_staff_id": 1
+      },
+      {
+        "refund_id": 2,
+        "refunded_at": "2026-11-21 10:00:00+00:00",
+        "amount": "0.50",
+        "reason": "Routine follow-up",
+        "payment_id": 2,
+        "authorized_by_staff_id": 2
+      },
+      {
+        "refund_id": 3,
+        "refunded_at": "2026-11-21 10:00:00+00:00",
+        "amount": "0.50",
+        "reason": "Vaccination appointment",
+        "payment_id": 3,
+        "authorized_by_staff_id": 3
+      },
+      {
+        "refund_id": 4,
+        "refunded_at": "2026-11-21 10:00:00+00:00",
+        "amount": "0.50",
+        "reason": "Skin irritation review",
+        "payment_id": 4,
+        "authorized_by_staff_id": 4
+      },
+      {
+        "refund_id": 5,
+        "refunded_at": "2026-11-21 10:00:00+00:00",
+        "amount": "0.50",
+        "reason": "Dental examination",
+        "payment_id": 5,
+        "authorized_by_staff_id": 5
+      },
+      {
+        "refund_id": 6,
+        "refunded_at": "2026-11-21 10:00:00+00:00",
+        "amount": "0.50",
+        "reason": "Diagnostic blood test",
+        "payment_id": 6,
+        "authorized_by_staff_id": 6
+      },
+      {
+        "refund_id": 7,
+        "refunded_at": "2026-11-21 10:00:00+00:00",
+        "amount": "0.50",
+        "reason": "Ear examination",
+        "payment_id": 7,
+        "authorized_by_staff_id": 7
+      },
+      {
+        "refund_id": 8,
+        "refunded_at": "2026-11-21 10:00:00+00:00",
+        "amount": "0.50",
+        "reason": "Postoperative check",
+        "payment_id": 8,
+        "authorized_by_staff_id": 8
+      }
+    ],
+    "customer_credit": [
+      {
+        "customer_credit_id": 1,
+        "amount_available": "0.00",
+        "created_at": "2026-11-01 10:00:00+00:00",
+        "owner_id": 3,
+        "payment_id": 1
+      },
+      {
+        "customer_credit_id": 2,
+        "amount_available": "0.00",
+        "created_at": "2026-11-02 10:00:00+00:00",
+        "owner_id": 3,
+        "payment_id": 2
+      },
+      {
+        "customer_credit_id": 3,
+        "amount_available": "0.00",
+        "created_at": "2026-11-03 10:00:00+00:00",
+        "owner_id": 3,
+        "payment_id": 3
+      },
+      {
+        "customer_credit_id": 4,
+        "amount_available": "0.00",
+        "created_at": "2026-11-04 10:00:00+00:00",
+        "owner_id": 3,
+        "payment_id": 4
+      },
+      {
+        "customer_credit_id": 5,
+        "amount_available": "0.00",
+        "created_at": "2026-11-05 10:00:00+00:00",
+        "owner_id": 4,
+        "payment_id": 5
+      },
+      {
+        "customer_credit_id": 6,
+        "amount_available": "0.00",
+        "created_at": "2026-11-06 10:00:00+00:00",
+        "owner_id": 4,
+        "payment_id": 6
+      },
+      {
+        "customer_credit_id": 7,
+        "amount_available": "0.00",
+        "created_at": "2026-11-07 10:00:00+00:00",
+        "owner_id": 4,
+        "payment_id": 7
+      },
+      {
+        "customer_credit_id": 8,
+        "amount_available": "0.00",
+        "created_at": "2026-11-08 10:00:00+00:00",
+        "owner_id": 4,
+        "payment_id": 8
+      }
+    ],
+    "credit_transfer": [
+      {
+        "credit_transfer_id": 1,
+        "amount": "0.50",
+        "transferred_at": "2026-11-22 10:00:00+00:00",
+        "customer_credit_id": 1,
+        "invoice_id": 3,
+        "authorized_by_staff_id": 1
+      },
+      {
+        "credit_transfer_id": 2,
+        "amount": "0.50",
+        "transferred_at": "2026-11-22 10:00:00+00:00",
+        "customer_credit_id": 2,
+        "invoice_id": 3,
+        "authorized_by_staff_id": 2
+      },
+      {
+        "credit_transfer_id": 3,
+        "amount": "0.50",
+        "transferred_at": "2026-11-22 10:00:00+00:00",
+        "customer_credit_id": 3,
+        "invoice_id": 3,
+        "authorized_by_staff_id": 3
+      },
+      {
+        "credit_transfer_id": 4,
+        "amount": "0.50",
+        "transferred_at": "2026-11-22 10:00:00+00:00",
+        "customer_credit_id": 4,
+        "invoice_id": 3,
+        "authorized_by_staff_id": 4
+      },
+      {
+        "credit_transfer_id": 5,
+        "amount": "0.50",
+        "transferred_at": "2026-11-22 10:00:00+00:00",
+        "customer_credit_id": 5,
+        "invoice_id": 8,
+        "authorized_by_staff_id": 5
+      },
+      {
+        "credit_transfer_id": 6,
+        "amount": "0.50",
+        "transferred_at": "2026-11-22 10:00:00+00:00",
+        "customer_credit_id": 6,
+        "invoice_id": 8,
+        "authorized_by_staff_id": 6
+      },
+      {
+        "credit_transfer_id": 7,
+        "amount": "0.50",
+        "transferred_at": "2026-11-22 10:00:00+00:00",
+        "customer_credit_id": 7,
+        "invoice_id": 8,
+        "authorized_by_staff_id": 7
+      },
+      {
+        "credit_transfer_id": 8,
+        "amount": "0.50",
+        "transferred_at": "2026-11-22 10:00:00+00:00",
+        "customer_credit_id": 8,
+        "invoice_id": 8,
+        "authorized_by_staff_id": 8
+      }
+    ],
+    "loyalty_tier_rule": [
+      {
+        "loyalty_tier_rule_id": 1,
+        "tier": "silver",
+        "min_spend": "100.00",
+        "discount_percent": "5.00",
+        "effective_from": "2021-01-01",
+        "effective_to": null
+      },
+      {
+        "loyalty_tier_rule_id": 2,
+        "tier": "gold",
+        "min_spend": "500.00",
+        "discount_percent": "10.00",
+        "effective_from": "2022-01-01",
+        "effective_to": "2027-11-15"
+      },
+      {
+        "loyalty_tier_rule_id": 3,
+        "tier": "silver",
+        "min_spend": "100.00",
+        "discount_percent": "5.00",
+        "effective_from": "2023-01-01",
+        "effective_to": "2027-11-15"
+      },
+      {
+        "loyalty_tier_rule_id": 4,
+        "tier": "gold",
+        "min_spend": "500.00",
+        "discount_percent": "10.00",
+        "effective_from": "2024-01-01",
+        "effective_to": "2027-11-15"
+      },
+      {
+        "loyalty_tier_rule_id": 5,
+        "tier": "silver",
+        "min_spend": "100.00",
+        "discount_percent": "5.00",
+        "effective_from": "2025-01-01",
+        "effective_to": "2027-11-15"
+      },
+      {
+        "loyalty_tier_rule_id": 6,
+        "tier": "gold",
+        "min_spend": "500.00",
+        "discount_percent": "10.00",
+        "effective_from": "2026-01-01",
+        "effective_to": "2027-11-15"
+      },
+      {
+        "loyalty_tier_rule_id": 7,
+        "tier": "silver",
+        "min_spend": "100.00",
+        "discount_percent": "5.00",
+        "effective_from": "2027-01-01",
+        "effective_to": "2027-11-15"
+      },
+      {
+        "loyalty_tier_rule_id": 8,
+        "tier": "gold",
+        "min_spend": "500.00",
+        "discount_percent": "10.00",
+        "effective_from": "2028-01-01",
+        "effective_to": "2027-11-15"
+      }
+    ],
+    "reminder": [
+      {
+        "reminder_id": 1,
+        "reminder_type": "vaccination",
+        "scheduled_at": "2026-11-01 10:00:00+00:00",
+        "channel": "sms",
+        "status": "pending",
+        "sent_at": null,
+        "idempotency_key": "notify-2026-0001",
+        "owner_id": 1,
+        "pet_id": 1,
+        "appointment_id": null,
+        "vaccination_id": 1
+      },
+      {
+        "reminder_id": 2,
+        "reminder_type": "appointment",
+        "scheduled_at": "2026-11-02 10:00:00+00:00",
+        "channel": "email",
+        "status": "sent",
+        "sent_at": "2026-11-02 10:00:00+00:00",
+        "idempotency_key": "notify-2026-0002",
+        "owner_id": 2,
+        "pet_id": null,
+        "appointment_id": 2,
+        "vaccination_id": null
+      },
+      {
+        "reminder_id": 3,
+        "reminder_type": "vaccination",
+        "scheduled_at": "2026-11-03 10:00:00+00:00",
+        "channel": "phone",
+        "status": "failed",
+        "sent_at": "2026-11-03 10:00:00+00:00",
+        "idempotency_key": "notify-2026-0003",
+        "owner_id": 3,
+        "pet_id": 3,
+        "appointment_id": null,
+        "vaccination_id": 3
+      },
+      {
+        "reminder_id": 4,
+        "reminder_type": "appointment",
+        "scheduled_at": "2026-11-04 10:00:00+00:00",
+        "channel": "sms",
+        "status": "cancelled",
+        "sent_at": "2026-11-04 10:00:00+00:00",
+        "idempotency_key": "notify-2026-0004",
+        "owner_id": 4,
+        "pet_id": 4,
+        "appointment_id": 4,
+        "vaccination_id": null
+      },
+      {
+        "reminder_id": 5,
+        "reminder_type": "vaccination",
+        "scheduled_at": "2026-11-05 10:00:00+00:00",
+        "channel": "email",
+        "status": "manual_follow_up",
+        "sent_at": "2026-11-05 10:00:00+00:00",
+        "idempotency_key": "notify-2026-0005",
+        "owner_id": 5,
+        "pet_id": 5,
+        "appointment_id": null,
+        "vaccination_id": 5
+      },
+      {
+        "reminder_id": 6,
+        "reminder_type": "appointment",
+        "scheduled_at": "2026-11-06 10:00:00+00:00",
+        "channel": "phone",
+        "status": "completed",
+        "sent_at": "2026-11-06 10:00:00+00:00",
+        "idempotency_key": "notify-2026-0006",
+        "owner_id": 6,
+        "pet_id": 6,
+        "appointment_id": 6,
+        "vaccination_id": null
+      },
+      {
+        "reminder_id": 7,
+        "reminder_type": "vaccination",
+        "scheduled_at": "2026-11-07 10:00:00+00:00",
+        "channel": "sms",
+        "status": "delivery_unknown",
+        "sent_at": "2026-11-07 10:00:00+00:00",
+        "idempotency_key": "notify-2026-0007",
+        "owner_id": 7,
+        "pet_id": 7,
+        "appointment_id": null,
+        "vaccination_id": 7
+      },
+      {
+        "reminder_id": 8,
+        "reminder_type": "appointment",
+        "scheduled_at": "2026-11-08 10:00:00+00:00",
+        "channel": "email",
+        "status": "needs_review",
+        "sent_at": "2026-11-08 10:00:00+00:00",
+        "idempotency_key": "notify-2026-0008",
+        "owner_id": 8,
+        "pet_id": 8,
+        "appointment_id": 8,
+        "vaccination_id": null
+      }
+    ],
+    "reminder_attempt": [
+      {
+        "reminder_attempt_id": 1,
+        "attempt_no": 1,
+        "attempted_at": "2026-11-01 10:00:00+00:00",
+        "channel": "sms",
+        "outcome": "sent",
+        "external_reference": null,
+        "failure_reason": null,
+        "reminder_id": 1,
+        "staff_caller_id": null
+      },
+      {
+        "reminder_attempt_id": 2,
+        "attempt_no": 2,
+        "attempted_at": "2026-11-02 10:00:00+00:00",
+        "channel": "email",
+        "outcome": "failed",
+        "external_reference": "External Reference for clinic record 2",
+        "failure_reason": "Failure Reason for clinic record 2",
+        "reminder_id": 2,
+        "staff_caller_id": 2
+      },
+      {
+        "reminder_attempt_id": 3,
+        "attempt_no": 3,
+        "attempted_at": "2026-11-03 10:00:00+00:00",
+        "channel": "phone",
+        "outcome": "unknown",
+        "external_reference": "External Reference for clinic record 3",
+        "failure_reason": "Failure Reason for clinic record 3",
+        "reminder_id": 3,
+        "staff_caller_id": 3
+      },
+      {
+        "reminder_attempt_id": 4,
+        "attempt_no": 4,
+        "attempted_at": "2026-11-04 10:00:00+00:00",
+        "channel": "sms",
+        "outcome": "reached",
+        "external_reference": "External Reference for clinic record 4",
+        "failure_reason": "Failure Reason for clinic record 4",
+        "reminder_id": 4,
+        "staff_caller_id": 4
+      },
+      {
+        "reminder_attempt_id": 5,
+        "attempt_no": 5,
+        "attempted_at": "2026-11-05 10:00:00+00:00",
+        "channel": "email",
+        "outcome": "no_answer",
+        "external_reference": "External Reference for clinic record 5",
+        "failure_reason": "Failure Reason for clinic record 5",
+        "reminder_id": 5,
+        "staff_caller_id": 5
+      },
+      {
+        "reminder_attempt_id": 6,
+        "attempt_no": 6,
+        "attempted_at": "2026-11-06 10:00:00+00:00",
+        "channel": "phone",
+        "outcome": "unavailable",
+        "external_reference": "External Reference for clinic record 6",
+        "failure_reason": "Failure Reason for clinic record 6",
+        "reminder_id": 6,
+        "staff_caller_id": 6
+      },
+      {
+        "reminder_attempt_id": 7,
+        "attempt_no": 7,
+        "attempted_at": "2026-11-07 10:00:00+00:00",
+        "channel": "sms",
+        "outcome": "sent",
+        "external_reference": "External Reference for clinic record 7",
+        "failure_reason": "Failure Reason for clinic record 7",
+        "reminder_id": 7,
+        "staff_caller_id": 7
+      },
+      {
+        "reminder_attempt_id": 8,
+        "attempt_no": 8,
+        "attempted_at": "2026-11-08 10:00:00+00:00",
+        "channel": "email",
+        "outcome": "failed",
+        "external_reference": "External Reference for clinic record 8",
+        "failure_reason": "Failure Reason for clinic record 8",
+        "reminder_id": 8,
+        "staff_caller_id": 8
+      }
+    ],
+    "audit_event": [
+      {
+        "audit_event_id": 1,
+        "target_table": "invoice",
+        "target_id": "1",
+        "action": "view",
+        "occurred_at": "2026-11-01 10:00:00+00:00",
+        "before_snapshot": null,
+        "after_snapshot": null,
+        "actor_account_id": null
+      },
+      {
+        "audit_event_id": 2,
+        "target_table": "appointment",
+        "target_id": "2",
+        "action": "update",
+        "occurred_at": "2026-11-02 10:00:00+00:00",
+        "before_snapshot": "{\"status\": \"confirmed\", \"record_id\": 2}",
+        "after_snapshot": "{\"status\": \"confirmed\", \"record_id\": 2}",
+        "actor_account_id": 2
+      },
+      {
+        "audit_event_id": 3,
+        "target_table": "stock_movement",
+        "target_id": "3",
+        "action": "correct",
+        "occurred_at": "2026-11-03 10:00:00+00:00",
+        "before_snapshot": "{\"status\": \"confirmed\", \"record_id\": 3}",
+        "after_snapshot": "{\"status\": \"confirmed\", \"record_id\": 3}",
+        "actor_account_id": 3
+      },
+      {
+        "audit_event_id": 4,
+        "target_table": "medical_record",
+        "target_id": "4",
+        "action": "create",
+        "occurred_at": "2026-11-04 10:00:00+00:00",
+        "before_snapshot": "{\"status\": \"confirmed\", \"record_id\": 4}",
+        "after_snapshot": "{\"status\": \"confirmed\", \"record_id\": 4}",
+        "actor_account_id": 4
+      },
+      {
+        "audit_event_id": 5,
+        "target_table": "invoice",
+        "target_id": "5",
+        "action": "view",
+        "occurred_at": "2026-11-05 10:00:00+00:00",
+        "before_snapshot": "{\"status\": \"confirmed\", \"record_id\": 5}",
+        "after_snapshot": "{\"status\": \"confirmed\", \"record_id\": 5}",
+        "actor_account_id": 5
+      },
+      {
+        "audit_event_id": 6,
+        "target_table": "appointment",
+        "target_id": "6",
+        "action": "update",
+        "occurred_at": "2026-11-06 10:00:00+00:00",
+        "before_snapshot": "{\"status\": \"confirmed\", \"record_id\": 6}",
+        "after_snapshot": "{\"status\": \"confirmed\", \"record_id\": 6}",
+        "actor_account_id": 6
+      },
+      {
+        "audit_event_id": 7,
+        "target_table": "stock_movement",
+        "target_id": "7",
+        "action": "correct",
+        "occurred_at": "2026-11-07 10:00:00+00:00",
+        "before_snapshot": "{\"status\": \"confirmed\", \"record_id\": 7}",
+        "after_snapshot": "{\"status\": \"confirmed\", \"record_id\": 7}",
+        "actor_account_id": 7
+      },
+      {
+        "audit_event_id": 8,
+        "target_table": "medical_record",
+        "target_id": "8",
+        "action": "create",
+        "occurred_at": "2026-11-08 10:00:00+00:00",
+        "before_snapshot": "{\"status\": \"confirmed\", \"record_id\": 8}",
+        "after_snapshot": "{\"status\": \"confirmed\", \"record_id\": 8}",
+        "actor_account_id": 8
+      }
+    ],
+    "security_event": [
+      {
+        "security_event_id": 1,
+        "target_table": null,
+        "target_id": null,
+        "action": "view",
+        "occurred_at": "2026-11-01 10:00:00+00:00",
+        "outcome": "allowed",
+        "reason": null,
+        "actor_account_id": null
+      },
+      {
+        "security_event_id": 2,
+        "target_table": "appointment",
+        "target_id": "2",
+        "action": "update",
+        "occurred_at": "2026-11-02 10:00:00+00:00",
+        "outcome": "denied",
+        "reason": "Routine follow-up",
+        "actor_account_id": 2
+      },
+      {
+        "security_event_id": 3,
+        "target_table": "stock_movement",
+        "target_id": "3",
+        "action": "correct",
+        "occurred_at": "2026-11-03 10:00:00+00:00",
+        "outcome": "allowed",
+        "reason": "Vaccination appointment",
+        "actor_account_id": 3
+      },
+      {
+        "security_event_id": 4,
+        "target_table": "medical_record",
+        "target_id": "4",
+        "action": "create",
+        "occurred_at": "2026-11-04 10:00:00+00:00",
+        "outcome": "denied",
+        "reason": "Skin irritation review",
+        "actor_account_id": 4
+      },
+      {
+        "security_event_id": 5,
+        "target_table": "invoice",
+        "target_id": "5",
+        "action": "view",
+        "occurred_at": "2026-11-05 10:00:00+00:00",
+        "outcome": "allowed",
+        "reason": "Dental examination",
+        "actor_account_id": 5
+      },
+      {
+        "security_event_id": 6,
+        "target_table": "appointment",
+        "target_id": "6",
+        "action": "update",
+        "occurred_at": "2026-11-06 10:00:00+00:00",
+        "outcome": "denied",
+        "reason": "Diagnostic blood test",
+        "actor_account_id": 6
+      },
+      {
+        "security_event_id": 7,
+        "target_table": "stock_movement",
+        "target_id": "7",
+        "action": "correct",
+        "occurred_at": "2026-11-07 10:00:00+00:00",
+        "outcome": "allowed",
+        "reason": "Ear examination",
+        "actor_account_id": 7
+      },
+      {
+        "security_event_id": 8,
+        "target_table": "medical_record",
+        "target_id": "8",
+        "action": "create",
+        "occurred_at": "2026-11-08 10:00:00+00:00",
+        "outcome": "denied",
+        "reason": "Postoperative check",
+        "actor_account_id": 8
+      }
+    ],
+    "legacy_import": [
+      {
+        "legacy_import_id": 1,
+        "source_system": "Paper register",
+        "original_record_id": "LEGACY-000001",
+        "record_type": "Record Type for clinic record 1",
+        "validation_status": "complete",
+        "missing_fields": null,
+        "imported_at": "2026-11-01 10:00:00+00:00"
+      },
+      {
+        "legacy_import_id": 2,
+        "source_system": "Legacy billing",
+        "original_record_id": "LEGACY-000002",
+        "record_type": "Record Type for clinic record 2",
+        "validation_status": "incomplete",
+        "missing_fields": "Historical paper record lacked exact original appointment time",
+        "imported_at": "2026-11-02 10:00:00+00:00"
+      },
+      {
+        "legacy_import_id": 3,
+        "source_system": "Previous clinic register",
+        "original_record_id": "LEGACY-000003",
+        "record_type": "Record Type for clinic record 3",
+        "validation_status": "needs_review",
+        "missing_fields": "Historical paper record lacked exact original appointment time",
+        "imported_at": "2026-11-03 10:00:00+00:00"
+      },
+      {
+        "legacy_import_id": 4,
+        "source_system": "Spreadsheet archive",
+        "original_record_id": "LEGACY-000004",
+        "record_type": "Record Type for clinic record 4",
+        "validation_status": "rejected",
+        "missing_fields": "Historical paper record lacked exact original appointment time",
+        "imported_at": "2026-11-04 10:00:00+00:00"
+      },
+      {
+        "legacy_import_id": 5,
+        "source_system": "Paper register",
+        "original_record_id": "LEGACY-000005",
+        "record_type": "Record Type for clinic record 5",
+        "validation_status": "complete",
+        "missing_fields": "Historical paper record lacked exact original appointment time",
+        "imported_at": "2026-11-05 10:00:00+00:00"
+      },
+      {
+        "legacy_import_id": 6,
+        "source_system": "Legacy billing",
+        "original_record_id": "LEGACY-000006",
+        "record_type": "Record Type for clinic record 6",
+        "validation_status": "incomplete",
+        "missing_fields": "Historical paper record lacked exact original appointment time",
+        "imported_at": "2026-11-06 10:00:00+00:00"
+      },
+      {
+        "legacy_import_id": 7,
+        "source_system": "Previous clinic register",
+        "original_record_id": "LEGACY-000007",
+        "record_type": "Record Type for clinic record 7",
+        "validation_status": "needs_review",
+        "missing_fields": "Historical paper record lacked exact original appointment time",
+        "imported_at": "2026-11-07 10:00:00+00:00"
+      },
+      {
+        "legacy_import_id": 8,
+        "source_system": "Spreadsheet archive",
+        "original_record_id": "LEGACY-000008",
+        "record_type": "Record Type for clinic record 8",
+        "validation_status": "rejected",
+        "missing_fields": "Historical paper record lacked exact original appointment time",
+        "imported_at": "2026-11-08 10:00:00+00:00"
+      }
+    ]
+  }
+}
