@@ -1,0 +1,2 @@
+# Optional dependency for PostgreSQL execution bonus.
+psycopg[binary]>=3.1,<4
